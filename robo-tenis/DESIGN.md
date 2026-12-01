@@ -1,7 +1,7 @@
 ---
 name: Robô de Tênis
 description: Replay do rali. Uma trajetória verde-limão atravessa saibro, grama e quadra rápida e termina na reserva.
-status: rascunho para aprovação (fase 3). Revisar no fim da construção com o que for realmente construído.
+status: aprovado pelo cliente em 01/12/2026 e conferido com a landing construída (robo-tenis/site).
 colors:
   papel: "#F6F4EF"
   branco: "#FFFFFF"
@@ -112,6 +112,7 @@ Estratégia **comprometida por ambiente**: cada piso pinta a tela inteira com a 
 | Texto sobre foto | `sobre-foto` #FBFAF7 | Títulos e texto em cima das quadras |
 
 Regras:
+- Limão só na trajetória, na bola, no ponto de status “aqui até” e nos botões de ação. Listas, barras e ícones ficam em tinta ou branco de quadra.
 - Limão **nunca** é cor de texto sobre fundo claro (contraste insuficiente). Sobre ele, texto em `tinta`.
 - Texto sobre foto só nas áreas que a foto deixa calmas (sombra, piso liso). Cada foto é tratada para dar 4.5:1 nessa área; o escurecimento faz parte da própria foto, não de um gradiente em CSS.
 - Estados: foco = contorno 3px `tinta` com 2px de folga (sobre foto: `sobre-foto`); erro `erro` com ícone e texto; sucesso usa `grama` + texto, nunca só cor.
@@ -120,7 +121,7 @@ Regras:
 
 - **Unbounded** (títulos e números): larga e geométrica, lembra placar de transmissão, com personalidade sem ser brinquedo. Pesos 600 e 700.
 - **Geist** (texto): limpa, ótima no celular, com par mono da mesma família.
-- **Geist Mono** (rótulos de quique e coordenadas): só para os rótulos presos à trajetória, em minúsculas (“quique 01”), nunca como sobretítulo de seção.
+- **Geist Mono** (rótulos de quique e datas do rodízio): só nos rótulos presos à trajetória (“seu saque”, “ele devolve”, “reserva”…) e nas datas da linha do rodízio; preços usam Geist com números tabulares.
 - Todas hospedadas no próprio site (arquivos .woff2 via Fontsource), com `font-display: swap` e pré-carregamento só da Unbounded 700.
 
 Escala: display 44–96px · headline 32–68px · title 20–26px · numeral 56–152px · body-lg 18–21px · body 17px · label 13px. Títulos com no máximo 3 linhas no celular; texto com no máximo 60 caracteres por linha. Ênfase por peso, nunca por itálico colorido.
@@ -152,7 +153,8 @@ Escala: display 44–96px · headline 32–68px · title 20–26px · numeral 56
 - **Durações:** micro 160ms · interface 280ms · revelação 700ms · palavra a palavra 60ms entre palavras.
 - **Trajetória:** desenhada conforme a rolagem (scrub 0.6). Passa por trás dos títulos (camadas), nunca cobre texto de leitura.
 - **Transição entre pisos:** no ponto do quique, a marca na quadra se abre como um círculo que revela a foto do próximo piso; as linhas brancas continuam no lugar durante a troca. Uma por troca, cerca de 900ms de rolagem.
-- **Trechos fixos (pin):** só dois. 1) Grama: a quadra fica parada enquanto a bola vai e volta e os fatos do robô entram (só a partir de 1024px; no celular vira sequência normal). 2) Como funciona: quatro quiques, quatro passos.
+- **Trechos fixos:** só dois. 1) Grama (pin do GSAP): a quadra fica parada enquanto a bola vai e volta e os fatos do robô entram um por vez (a partir de 1024px de largura e 640px de altura; no celular vira sequência normal). 2) Como funciona (CSS sticky): a quadra azul fica parada atrás dos quatro passos e cada quique acende com o passo (reserva, senha, jogo, carregador).
+- **Caminho da linha:** passa por trás dos títulos grandes e pelas margens, nunca por cima de texto corrido. Termina no centro do botão “Reservar meu horário”.
 - **Textos:** linhas sobem 0.4em com opacidade, uma vez. O texto já existe no HTML desde o início (nada escondido para quem não rola).
 - **Movimento reduzido:** sem Lenis, sem pin, sem scrub; a trajetória aparece inteira e parada; trocas de piso viram corte simples; números já aparecem no valor final.
 - **Desempenho:** animar só transform e opacity; nada de filtros animados; desenhar a linha com `stroke-dashoffset`.

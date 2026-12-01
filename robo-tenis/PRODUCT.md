@@ -26,7 +26,7 @@ Não é um lançador de bolas parado: o robô anda pela quadra, acompanha a bola
 
 ## Operating Context
 
-- Rodízio: o robô fica duas semanas em cada academia. Blocos planejados para 2027 começando em 15/02, 01/03, 15/03, 29/03, 12/04 e 26/04. No banco hoje há 1 academia e 1 bloco cadastrados; a landing mostra só o que estiver no Supabase.
+- Rodízio: o robô fica duas semanas em cada academia. Blocos planejados para 2027 começando em 15/02, 01/03, 15/03, 29/03, 12/04 e 26/04. No banco hoje há 1 academia e 1 bloco cadastrados; disponibilidade real vem só do Supabase (a única exceção é o calendário planejado de 2027, descrito abaixo, sempre marcado como "a confirmar").
 - Reserva de 1 hora = 50 min de jogo + 10 min para recolher bolas, guardar o robô e ligar no carregador.
 - R$ 80 por hora (valor vem de `blocos.preco_centavos`). A quadra é paga à parte, direto à academia.
 - O robô fica num armário com fechadura digital; a senha chega pelo aplicativo no dia da reserva.

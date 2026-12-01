@@ -28,8 +28,8 @@ export function Problema() {
       <Foto unica="saibro-close" className="piso-foto" alt="Detalhe do saibro com a linha branca e a marca de uma bola." />
       <Trajetoria
         ref={traj}
-        desktop={{ d: "M 64 -4 Q 84 28 84 56 Q 70 52 44 104", quiques: [{ x: 84, y: 56 }] }}
-        celular={{ d: "M 60 -4 Q 90 26 86 52 Q 72 62 40 104", quiques: [{ x: 86, y: 52 }] }}
+        desktop={{ d: "M 64 -4 Q 36 4 22 30 Q 58 22 52 62 Q 50 84 44 104", quiques: [{ x: 22, y: 30 }] }}
+        celular={{ d: "M 97 -4 Q 99 14 94 32 Q 100 60 97 88 Q 70 98 40 104", quiques: [{ x: 94, y: 32 }] }}
       />
       <div className="problema-grade">
         <h2 id="titulo-problema" className="headline sobre-foto problema-palavras">

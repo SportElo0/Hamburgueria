@@ -116,7 +116,7 @@ export function Abertura() {
           ],
         }}
         celular={{
-          d: "M 98 6 Q 46 12 26 54 Q 60 40 80 70 Q 74 90 60 104",
+          d: "M 98 4 Q 100 28 96 42 Q 50 40 26 56 Q 60 46 80 70 Q 99 80 97 104",
           quiques: [
             { x: 26, y: 54, rotulo: "seu saque" },
             { x: 80, y: 70, rotulo: "ele devolve" },

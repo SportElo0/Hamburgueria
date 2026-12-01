@@ -838,12 +838,11 @@ p {
 }
 .agora-onde {
   font-size: 1.125rem;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px 10px;
 }
 .agora-ponto {
+  display: inline-block;
+  margin-right: 10px;
+  vertical-align: 0.05em;
   width: 10px;
   height: 10px;
   border-radius: 50%;
