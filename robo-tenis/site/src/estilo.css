@@ -389,7 +389,7 @@ p {
   stroke: var(--limao);
   stroke-width: 3;
   stroke-linecap: round;
-  stroke-dasharray: 1;
+  stroke-dasharray: 1 1;
   stroke-dashoffset: 1;
   filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.25));
 }
@@ -502,7 +502,8 @@ p {
   line-height: 1.45;
 }
 .abertura-preco {
-  font: 500 0.875rem/1.4 var(--f-mono);
+  font: 500 0.9375rem/1.4 var(--f-texto);
+  font-feature-settings: "tnum";
   color: var(--sobre-foto-suave);
 }
 .abertura .acoes {
@@ -598,7 +599,7 @@ p {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: var(--limao);
+  background: var(--linha-quadra);
   position: relative;
   flex: none;
   transition: transform 0.28s var(--saida);
@@ -759,11 +760,12 @@ p {
   padding: 0 18px;
 }
 .hora-jogo {
-  background: var(--limao);
-}
-.hora-fim {
   background: var(--tinta);
   color: var(--papel);
+}
+.hora-fim {
+  background: var(--fio-forte);
+  color: var(--tinta);
   justify-content: center;
   padding: 0 !important;
 }
@@ -830,29 +832,23 @@ p {
   justify-items: start;
   box-shadow: 0 18px 40px -28px rgb(21 24 27 / 0.35);
 }
-.agora-quando {
-  font: 500 0.8125rem/1.2 var(--f-mono);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--papel);
-  padding: 6px 10px;
-  border-radius: 4px;
-}
-.agora-quando::before {
-  content: "";
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--limao);
-  box-shadow: 0 0 0 1.5px var(--tinta);
-}
 .agora-nome {
   font: 600 clamp(1.75rem, 4vw, 3rem) / 1.05 var(--f-display);
   letter-spacing: -0.025em;
 }
 .agora-onde {
   font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.agora-ponto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--limao);
+  box-shadow: 0 0 0 1.5px var(--tinta);
 }
 .agora-horas {
   color: var(--tinta-suave);
@@ -1027,7 +1023,8 @@ p {
 /* ---------- academias ---------- */
 .academias {
   display: grid;
-  background: var(--branco);
+  background: var(--papel);
+  border-top: 1px solid var(--fio);
 }
 .academias-foto img {
   width: 100%;
@@ -1065,14 +1062,14 @@ p {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--limao);
-  box-shadow: 0 0 0 1.5px var(--tinta);
+  background: var(--tinta);
 }
 .academias .acoes {
   margin-top: 8px;
 }
 .whats-numero {
-  font: 500 0.875rem/1.3 var(--f-mono);
+  font-weight: 500;
+  font-feature-settings: "tnum";
 }
 @media (min-width: 1024px) {
   .academias {
@@ -1110,14 +1107,11 @@ p {
   font-size: 1.0625rem;
 }
 .fechamento-acao.chegou .botao {
-  animation: chegada 0.7s var(--saida);
+  animation: chegada 0.5s var(--saida);
 }
 @keyframes chegada {
-  0% {
-    box-shadow: 0 0 0 0 rgb(212 255 63 / 0.9);
-  }
-  100% {
-    box-shadow: 0 0 0 22px rgb(212 255 63 / 0);
+  40% {
+    transform: scale(1.04);
   }
 }
 @media (max-width: 767px) {

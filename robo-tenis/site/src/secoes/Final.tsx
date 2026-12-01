@@ -102,7 +102,13 @@ export function Fechamento() {
     medir();
     const ro = new ResizeObserver(medir);
     if (raiz.current) ro.observe(raiz.current);
-    return () => ro.disconnect();
+    if (alvo.current) ro.observe(alvo.current);
+    document.fonts?.ready.then(medir);
+    window.addEventListener("load", medir);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("load", medir);
+    };
   }, []);
 
   useEffect(() => {
@@ -127,8 +133,11 @@ export function Fechamento() {
     return () => ctx.revert();
   }, []);
 
-  const d = `M 30 -2 Q 60 10 78 ${Math.max(fim.y - 30, 20)} Q ${fim.x + 12} ${fim.y - 34} ${fim.x} ${fim.y}`;
-  const seg = { d, quiques: [{ x: 78, y: Math.max(fim.y - 30, 20) }] };
+  // entra pela direita, quica no espaço livre ao lado do botão e termina no centro dele
+  const q1 = { x: 86, y: Math.max(fim.y - 22, 18) };
+  const q2 = { x: Math.min(fim.x + 34, 92), y: fim.y + 4 };
+  const d = `M 34 -2 Q 74 4 ${q1.x} ${q1.y} Q ${q1.x - 4} ${fim.y - 10} ${q2.x} ${q2.y} Q ${fim.x + 14} ${fim.y - 8} ${fim.x} ${fim.y}`;
+  const seg = { d, quiques: [q1, q2] };
 
   return (
     <section ref={raiz} className="piso piso-rapida fechamento" aria-labelledby="titulo-fim">

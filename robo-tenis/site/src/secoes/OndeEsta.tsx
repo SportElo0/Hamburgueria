@@ -71,9 +71,11 @@ export function OndeEsta() {
         {estado.tipo === "ok" &&
           (atual ? (
             <article className="agora">
-              <p className="agora-quando">Agora, até {dataCurta(atual.fim)}</p>
               <h3 className="agora-nome">{atual.academias?.nome}</h3>
-              <p className="agora-onde">{[atual.academias?.bairro, atual.academias?.endereco].filter(Boolean).join(" · ")}</p>
+              <p className="agora-onde">
+                <span className="agora-ponto" aria-hidden="true" />
+                {[atual.academias?.bairro, atual.academias?.endereco, `aqui até ${dataCurta(atual.fim)}`].filter(Boolean).join(" · ")}
+              </p>
               <p className="agora-horas">
                 Horários das {atual.hora_abre}h às {atual.hora_fecha}h · R$ {Math.round(atual.preco_centavos / 100)} por hora
               </p>

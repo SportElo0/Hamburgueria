@@ -1,4 +1,4 @@
-import { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState, type ReactNode } from "react";
+import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 /* ---------- mídia ---------- */
 
@@ -68,62 +68,101 @@ export type Quique = { x: number; y: number; rotulo?: string };
 export type Segmento = { d: string; quiques: Quique[] };
 export type TrajetoriaApi = { progresso: (p: number) => void };
 
+/** Converte um caminho no quadro 0–100 para pixels da seção (x, y alternados). */
+function escalar(d: string, w: number, h: number): string {
+  let i = 0;
+  return d.replace(/-?\d+(\.\d+)?/g, (n) => {
+    const v = Number(n) * ((i++ % 2 === 0 ? w : h) / 100);
+    return v.toFixed(1);
+  });
+}
+
 /**
- * Um trecho do rali. O caminho fica num quadro 0–100 que estica com a seção
- * (o traço não deforma); a bola e as marcas de quique são HTML em %.
+ * Um trecho do rali. O caminho é escrito num quadro 0–100 e desenhado em pixels
+ * do tamanho real da seção (traço contínuo, sem deformar); bola e quiques são HTML em %.
  */
 export const Trajetoria = forwardRef<TrajetoriaApi, { desktop: Segmento; celular: Segmento; inicial?: number; className?: string }>(
   function Trajetoria({ desktop, celular, inicial = 0, className }, ref) {
     const largo = useMedia("(min-width: 768px)");
     const seg = largo ? desktop : celular;
+    const caixa = useRef<HTMLDivElement>(null);
     const linha = useRef<SVGPathElement>(null);
     const bola = useRef<HTMLSpanElement>(null);
     const marcas = useRef<(HTMLSpanElement | null)[]>([]);
     const atual = useRef(inicial);
+    const [tam, setTam] = useState({ w: 100, h: 100 });
 
-    // fração do caminho em que cada quique acontece
-    const fracoes = useMemo(() => ({ d: seg.d, f: [] as number[] }), [seg.d]);
+    useEffect(() => {
+      const el = caixa.current;
+      if (!el) return;
+      const medir = () => {
+        const r = el.getBoundingClientRect();
+        if (r.width && r.height) setTam((t) => (Math.abs(t.w - r.width) < 1 && Math.abs(t.h - r.height) < 1 ? t : { w: r.width, h: r.height }));
+      };
+      medir();
+      const ro = new ResizeObserver(medir);
+      ro.observe(el);
+      return () => ro.disconnect();
+    }, []);
+
+    const dPx = useMemo(() => escalar(seg.d, tam.w, tam.h), [seg.d, tam.w, tam.h]);
+    // fração do caminho em que cada quique acontece (recalculada quando o desenho muda)
+    const fracoes = useRef({ d: "", f: [] as number[] });
+    // caminho fora da tela, só para medir (a geometria do caminho desenhado pode chegar atrasada)
+    const medidor = useMemo(() => {
+      const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      p.setAttribute("d", dPx);
+      return { p, W: tam.w, H: tam.h, d: dPx };
+    }, [dPx, tam.w, tam.h]);
 
     const aplicar = (p: number) => {
       const el = linha.current;
       if (!el) return;
       atual.current = p;
-      const total = el.getTotalLength();
-      if (fracoes.f.length !== seg.quiques.length) {
-        fracoes.f = seg.quiques.map((q) => {
+      const { p: geo, W, H, d: dAtual } = medidor;
+      const total = geo.getTotalLength();
+      if (!total) return;
+      if (fracoes.current.d !== dAtual) {
+        fracoes.current.d = dAtual;
+        fracoes.current.f = seg.quiques.map((q) => {
+          const qx = (q.x / 100) * W;
+          const qy = (q.y / 100) * H;
           let melhor = 0;
           let dist = Infinity;
-          for (let i = 0; i <= 200; i++) {
-            const pt = el.getPointAtLength((total * i) / 200);
-            const dd = (pt.x - q.x) ** 2 + (pt.y - q.y) ** 2;
+          for (let i = 0; i <= 240; i++) {
+            const pt = geo.getPointAtLength((total * i) / 240);
+            const dd = (pt.x - qx) ** 2 + (pt.y - qy) ** 2;
             if (dd < dist) {
               dist = dd;
-              melhor = i / 200;
+              melhor = i / 240;
             }
           }
           return melhor;
         });
       }
-      el.style.strokeDashoffset = String(1 - p);
-      const pt = el.getPointAtLength(total * Math.min(Math.max(p, 0), 1));
+      const c = Math.min(Math.max(p, 0), 1);
+      el.style.strokeDashoffset = String(1 - c);
+      const pt = geo.getPointAtLength(total * c);
       if (bola.current) {
-        bola.current.style.left = `${pt.x}%`;
-        bola.current.style.top = `${pt.y}%`;
-        bola.current.style.opacity = p > 0.001 && p < 0.999 ? "1" : "0";
+        bola.current.style.left = `${(pt.x / W) * 100}%`;
+        bola.current.style.top = `${(pt.y / H) * 100}%`;
+        bola.current.style.opacity = c > 0.001 && c < 0.999 ? "1" : "0";
       }
-      fracoes.f.forEach((f, i) => marcas.current[i]?.classList.toggle("ativo", p >= f - 0.002));
+      fracoes.current.f.forEach((f, i) => marcas.current[i]?.classList.toggle("ativo", c >= f - 0.002));
     };
 
     useImperativeHandle(ref, () => ({ progresso: aplicar }));
-    useEffect(() => {
-      aplicar(atual.current);
-      // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [seg.d]);
+    // depois de cada desenho (mudou o tamanho da seção), reaplica o ponto atual do rali.
+    // Espera um quadro: o navegador só recalcula a geometria do caminho depois do estilo.
+    useLayoutEffect(() => {
+      const id = requestAnimationFrame(() => aplicar(atual.current));
+      return () => cancelAnimationFrame(id);
+    });
 
     return (
-      <div className={`traj ${className ?? ""}`} aria-hidden="true">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-          <path ref={linha} d={seg.d} pathLength={1} vectorEffect="non-scaling-stroke" className="traj-linha" />
+      <div ref={caixa} className={`traj ${className ?? ""}`} aria-hidden="true">
+        <svg viewBox={`0 0 ${tam.w} ${tam.h}`}>
+          <path ref={linha} d={dPx} pathLength={1} className="traj-linha" />
         </svg>
         {seg.quiques.map((q, i) => (
           <span key={`${seg.d}-${i}`} ref={(el) => (marcas.current[i] = el)} className={`quique ${q.x > 62 ? "esq" : ""}`} style={{ left: `${q.x}%`, top: `${q.y}%` }}>
