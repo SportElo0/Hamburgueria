@@ -25,7 +25,7 @@ colors:
 typography:
   display:
     fontFamily: "Unbounded, 'Arial Black', sans-serif"
-    fontSize: "clamp(2.75rem, 8.2vw, 7.5rem)"
+    fontSize: "clamp(2.75rem, 7.6vw, 6rem)"
     fontWeight: 700
     lineHeight: 0.95
     letterSpacing: "-0.03em"
@@ -123,7 +123,7 @@ Regras:
 - **Geist Mono** (rótulos de quique e coordenadas): só para os rótulos presos à trajetória, em minúsculas (“quique 01”), nunca como sobretítulo de seção.
 - Todas hospedadas no próprio site (arquivos .woff2 via Fontsource), com `font-display: swap` e pré-carregamento só da Unbounded 700.
 
-Escala: display 44–120px · headline 32–68px · title 20–26px · numeral 56–152px · body-lg 18–21px · body 17px · label 13px. Títulos com no máximo 3 linhas no celular; texto com no máximo 60 caracteres por linha. Ênfase por peso, nunca por itálico colorido.
+Escala: display 44–96px · headline 32–68px · title 20–26px · numeral 56–152px · body-lg 18–21px · body 17px · label 13px. Títulos com no máximo 3 linhas no celular; texto com no máximo 60 caracteres por linha. Ênfase por peso, nunca por itálico colorido.
 
 ## Espaço e grade
 
