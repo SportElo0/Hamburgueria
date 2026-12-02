@@ -33,7 +33,7 @@ Não é um lançador de bolas parado: o robô anda pela quadra, acompanha a bola
 - Cartão salvo. Tolerância de 10 min; depois, R$ 20 a cada 15 min até o robô voltar ao carregador.
 - Cancelamento com devolução integral até 2 horas antes.
 - Login por código no e-mail; cadastro com CPF e WhatsApp; SMS no futuro.
-- Regras confirmadas pelo cliente em 01/12/2026: com previsão de chuva para o horário, o robô não é alugado; o jogador não pode reservar dois horários seguidos. (Como fica o pagamento em caso de chuva ainda não foi definido; o sistema pode ainda não bloquear horários seguidos.)
+- Regras confirmadas pelo cliente em 01/12/2026: com previsão de chuva para o horário, o robô não é alugado; o jogador não pode reservar dois horários seguidos. Com chuva, o valor pago vira crédito para outro horário (decisão de 02/12/2026; o sistema ainda não tem crédito automático, então isso é feito pela equipe). O bloqueio de horários seguidos está na função `reservar` do Supabase desde 02/12/2026 (fonte em `supabase/functions/reservar`).
 - Para academias (texto do briefing do cliente): sem custo para a academia; equipamento sob responsabilidade da Robô de Tênis; manutenção e atendimento por conta da Robô de Tênis; duas semanas em cada academia. Contato: WhatsApp (11) 99446-3234, informado pelo cliente.
 - Calendário planejado de 2027 (briefing do cliente): blocos a partir de 15/02, 01/03, 15/03, 29/03, 12/04 e 26/04. A landing mostra esses períodos como "Academia a confirmar · período planejado" enquanto não houver academia cadastrada no Supabase para a data; disponibilidade real só vem do Supabase.
 

@@ -13,7 +13,7 @@ const DUVIDAS: [string, string][] = [
   ],
   ["Posso cancelar?", `Sim. Cancelando até ${CANCELA_ATE_HORAS} horas antes do horário, você recebe o valor integral de volta.`],
   ["Posso reservar duas horas seguidas?", "Não. Cada reserva é de uma hora, e não dá para marcar dois horários seguidos."],
-  ["E se chover?", "Se houver previsão de chuva para o horário, o robô não é alugado."],
+  ["E se chover?", "Se houver previsão de chuva para o horário, o robô não é alugado e o valor que você pagou fica como crédito para reservar outro horário."],
 ];
 
 export function Duvidas() {
