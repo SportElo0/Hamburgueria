@@ -11,6 +11,10 @@ web
 Sistema existente: React 18 + Vite 5 em JavaScript (JSX), Supabase (`robo-tenis`, ref `ceuowpzxwaqscupbibcx`, região sa-east-1), Stripe, Vercel (`prj_h4ca2CwXMaepHZjHKE46LYxV54JC`, robo-tenis-reservas.vercel.app). Rotas por hash (`#/entrar`, `#/cadastro`, `#/pagar`, `#/reservas`, `#/painel`, `#/termos`); a rota `/` hoje é a escolha de bloco, dia e horário.
 Decisão do cliente (01/12/2026): o código passa a morar nesta pasta (`robo-tenis/`) do repositório SportElo0/Hamburgueria; a landing nova é escrita em TypeScript e o resto do sistema fica em JavaScript, sem mudanças.
 
+## Publicação
+
+Landing no ar em https://robo-de-tenis.vercel.app (Vercel `prj_AKP1pZDBZG6AFbfe1VG88mKZRU98`, pasta `robo-tenis/site`, publicada em 02/12/2026 com autorização do cliente). Botões de reserva levam ao sistema em robo-tenis-reservas.vercel.app.
+
 ## Users
 
 - **Principal:** jogadores amadores e intermediários de tênis em São Paulo que querem treinar com regularidade e esbarram em parceiro do mesmo nível, cancelamento em cima da hora e agenda difícil de combinar. Chegam quase sempre pelo celular.
