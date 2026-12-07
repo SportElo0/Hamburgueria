@@ -1,0 +1,234 @@
+{
+  "id": "1-segunda-01-federer-pancador-slice",
+  "dia": 1,
+  "dia_nome": "Segunda",
+  "ordem": 1,
+  "data_post": "2026-12-14",
+  "formato": "tatica",
+  "quadra": "rapida",
+  "pauta": {
+    "fato": "Playbook, Federer #4 (p. 9–10): contra quem gosta de ritmo, Federer usava o slice baixo para quebrar a altura e o tempo do rally. Na final de Miami 2019 (31/3/2019), a ATP registrou Federer usando o slice de backhand para atrapalhar o ritmo de Isner no fundo e muitas vezes atraindo-o para a rede; venceu 6-1, 6-4.",
+    "pergunta": "O que fazer contra o rival que joga melhor quanto mais forte você bate?",
+    "tipo": "playbook",
+    "data_do_fato": "2019-03-31",
+    "data_de_corte": "",
+    "jogadores": [
+      "Roger Federer",
+      "John Isner"
+    ],
+    "torneio": "Miami 2019, final (exemplo)",
+    "angulo": "jogada do profissional + problema de clube + passo a passo"
+  },
+  "hooks": [
+    {
+      "capa": "Aquele cara do clube que só bate forte? Use a tática do Federer.",
+      "slide2": "Federer não trocava pancada. Cortava a bola: slice baixo e lento, para o rival ter que levantar a bola ou andar para a frente."
+    },
+    {
+      "capa": "A tática do Federer para ganhar de quem bate forte.",
+      "slide2": "Ele não trocava pancada. Cortava a bola: slice baixo e lento, para o rival ter que levantar a bola ou andar para a frente."
+    },
+    {
+      "capa": "Contra quem bate forte, pare de bater forte.",
+      "slide2": "Federer fazia o contrário do óbvio: slice baixo, com margem. O pancador perde o ritmo."
+    },
+    {
+      "capa": "Seu rival joga melhor quanto mais forte você bate?",
+      "slide2": "Federer tinha uma saída: bola baixa e mais lenta. O pancador precisa levantar a bola ou andar."
+    },
+    {
+      "capa": "O golpe que o Federer usou para quebrar o Isner.",
+      "slide2": "Final de Miami 2019: slice de backhand para tirar o ritmo dele no fundo. Placar: 6-1, 6-4."
+    }
+  ],
+  "hook_escolhido": 0,
+  "slides": [
+    {
+      "tipo": "capa",
+      "rotulo": "Tática do Federer",
+      "titulo": "Aquele cara do clube que só bate forte?",
+      "destaque": "Use a tática do Federer."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "A jogada",
+      "titulo": "Federer não trocava pancada.",
+      "corpo": "Ele cortava a bola: slice baixo, com margem. O rival tem que **levantar a bola** ou **andar para a frente**. Não precisa ser drop shot.",
+      "grande": "Bola baixa.",
+      "grande_rotulo": "O que muda",
+      "grande_tamanho": 170
+    },
+    {
+      "tipo": "esquema",
+      "rotulo": "O desenho",
+      "titulo": "Baixo, lento e no meio.",
+      "descricao": "Esquema da quadra: você no fundo de baixo; slice tracejado que quica pouco depois da linha de saque do rival, que está recuado no fundo de cima.",
+      "elementos": {
+        "jogadores": [
+          {
+            "x": 0.5,
+            "y": 0.97,
+            "rotulo": "Você"
+          },
+          {
+            "x": 0.55,
+            "y": 0.04,
+            "rotulo": "Rival"
+          }
+        ],
+        "trajetorias": [
+          {
+            "de": [
+              0.47,
+              0.94
+            ],
+            "para": [
+              0.46,
+              0.2
+            ],
+            "curva": 0.04
+          }
+        ]
+      },
+      "legenda": "Esquema didático, não é um ponto real."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "Gatilho na quadra",
+      "titulo": "Quando usar.",
+      "corpo": "Toda vez que você acelera fundo, ele devolve **ainda melhor**. Quando a bola chega baixa, ele precisa levantar ou andar."
+    },
+    {
+      "tipo": "lista",
+      "rotulo": "Passo a passo",
+      "titulo": "Na quadra.",
+      "itens": [
+        {
+          "titulo": "Slice baixo, com margem.",
+          "texto": "Passe a rede com folga. O que importa é o quique baixo."
+        },
+        {
+          "titulo": "Faça ele caminhar para dentro.",
+          "texto": "Bater de baixo para cima tira a força dele."
+        },
+        {
+          "titulo": "Desequilibrou? A próxima é sua.",
+          "texto": "Ataque a bola que voltar fraca."
+        },
+        {
+          "titulo": "Evite quando:",
+          "texto": "ele voleia muito bem ou seu slice flutua alto."
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "No circuito",
+      "titulo": "Miami 2019, contra Isner.",
+      "corpo": "Na final, a ATP registrou Federer usando o **slice de backhand** para atrapalhar o ritmo do Isner no fundo e muitas vezes atraí-lo para a rede. Venceu 6-1, 6-4.",
+      "grande": "6–1 6–4",
+      "grande_rotulo": "Placar da final"
+    },
+    {
+      "tipo": "pergunta",
+      "pergunta": "Quem é o pancador da sua academia?",
+      "apoio": "Marca ele aqui. Ou não.",
+      "cta_marca": "Salve para o próximo jogo contra ele."
+    }
+  ],
+  "legenda": "Aquele cara do clube que só bate forte? Use a tática do Federer: ele não trocava pancada.\n\nSlice baixo, com margem. A bola chega baixa e mais lenta, e o pancador tem que levantar a bola ou andar para a frente.\n\nUse quando, a cada aceleração sua, ele devolve ainda melhor. Evite contra quem voleia muito bem.\n\nNa final de Miami 2019, a ATP registrou Federer usando o slice de backhand para quebrar o ritmo do Isner. Placar: 6-1, 6-4.\n\nSalve para o próximo jogo contra o pancador da sua academia.\n\nFontes: Playbook SmartBall (Federer, jogada 4) e ATP Tour (31/3/2019). Desenho didático, não é um ponto real.",
+  "hashtags": [
+    "tenis",
+    "federer",
+    "taticadetenis",
+    "tenisbrasil",
+    "smartballai"
+  ],
+  "alt": [
+    "Capa azul de quadra rápida: 'Tática do Federer. Aquele cara do clube que só bate forte? Use a tática do Federer.' Bola lima e trajetória tracejada.",
+    "Texto: Federer não trocava pancada. Cortava a bola com slice baixo e margem; o rival tem que levantar a bola ou andar para a frente. Em destaque: bola baixa.",
+    "Esquema da quadra vista de cima: você no fundo de baixo, slice tracejado quicando logo depois da linha de saque do rival, que está recuado. Rótulo: esquema didático.",
+    "Texto: gatilho na quadra. Quando você acelera fundo, ele devolve ainda melhor; com bola baixa, ele precisa levantar ou andar.",
+    "Passo a passo: slice baixo com margem, fazer o rival caminhar para dentro, atacar a bola que voltar fraca; evitar contra bom voleador ou slice alto.",
+    "Texto: na final de Miami 2019, Federer usou o slice de backhand para atrapalhar o ritmo de Isner e venceu 6-1, 6-4.",
+    "Pergunta final: quem é o pancador da sua academia? Marca SmartBall AI e convite para salvar o post."
+  ],
+  "fontes": [
+    {
+      "titulo": "Playbook_Completo_19_Jogadores.pdf, Roger Federer, jogada 4",
+      "url": "",
+      "data": "",
+      "usado_para": "jogada, gatilho, passos e evite quando (p. 9–10)"
+    },
+    {
+      "titulo": "ATP Tour: Federer x Isner, final de Miami 2019",
+      "url": "https://www.atptour.com/en/news/federer-isner-2019-miami-final",
+      "data": "2019-03-31",
+      "usado_para": "slice de backhand para atrapalhar o ritmo de Isner, atraí-lo à rede, placar 6-1 6-4"
+    }
+  ],
+  "replay": {
+    "url": "",
+    "minuto": ""
+  },
+  "status": "concluido",
+  "smartball": {
+    "pauta": "T01",
+    "piloto": "Tática",
+    "palavra": "TATICA",
+    "campanha": "sb-s51-t01",
+    "link_com_origem": "LINK_DA_BIO/lista?origem=ig-s51-t01"
+  },
+  "render": {
+    "em": "2026-12-07T19:10:55+00:00",
+    "slides": [
+      {
+        "slide": 1,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 2,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 3,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 4,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 5,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 6,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      },
+      {
+        "slide": 7,
+        "ok": true,
+        "escala": 1,
+        "fora": 0
+      }
+    ]
+  },
+  "checagem": {
+    "em": "2026-12-07T16:10:55-03:00",
+    "erros": [],
+    "avisos": []
+  }
+}

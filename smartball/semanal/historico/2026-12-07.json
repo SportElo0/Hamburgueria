@@ -1,0 +1,639 @@
+{
+  "semana": "2026-12-07",
+  "artifact_url": "https://claude.ai/artifact/Y5AfbcC9noYutK1wEvF7ab",
+  "artifact_slug": "Y5AfbcC9noYutK1wEvF7ab",
+  "piloto": false,
+  "posts": [
+    {
+      "dia": "Segunda",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Fonseca jogou de joelheira com Federer.",
+      "fato": "Segundo o Estadão (citado por Tennis365 e Brasil Tênis em 7/12/2026), João Fonseca sente o joelho e deve ficar fora da exibição contra Carlos Alcaraz em 12/12, às 17h, no Nubank Parque, em São Paulo; Guto Miguel, 17, seria o substituto. Até a manhã de 7/12 não havia nota oficial da equipe. Em 5/12, no Pacaembu, Fonseca jogou com Federer usando proteção no joelho esquerdo; a equipe disse que era precaução. A última partida oficial dele foi em 14/9, na Copa Davis; encerrou 2026 antes por lesão abdominal.",
+      "jogadores": [
+        "João Fonseca",
+        "Carlos Alcaraz",
+        "Roger Federer",
+        "Guto Miguel"
+      ],
+      "torneio": "Exibições em São Paulo, dezembro de 2026",
+      "angulo": "detalhe visível (joelheira) + o que ainda não está confirmado",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/tennis-news/carlos-alcaraz-new-opponent-joao-fonseca-pulls-out-exhibition-event",
+        "https://brasiltenis.com.br/2026/12/07/alcaraz-exibicao-sao-paulo-12-de-dezembro-joao-fonseca-duvida/",
+        "https://www.itatiaia.com.br/esportes/tenis/federer-e-alcaraz-veja-a-agenda-de-exibicoes-de-joao-fonseca-no-brasil-em-dezembro/",
+        "https://exame.com/esporte/joao-fonseca-encerra-temporada-de-2026-para-priorizar-recuperacao-de-lesao/",
+        "https://www.tennis365.com/tennis-news/roger-federer-sends-clear-warning-most-exciting-players-atp-tour"
+      ]
+    },
+    {
+      "dia": "Segunda",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "Lob do Djokovic. Federer de costas.",
+      "fato": "Semifinal do US Open 2009: Federer vencia por 7-6(3), 7-5 e 6-5, com Djokovic sacando em 0-30. Djokovic deu uma curtinha, Federer devolveu, Djokovic encobriu com um lob; Federer correu de costas para a rede e passou com uma bola entre as pernas, vencedora: 0-40, três match points. Federer fechou no ponto seguinte com outra bola vencedora: 7-6(3), 7-5, 7-5. Ele chamou de o melhor golpe da vida.",
+      "jogadores": [
+        "Roger Federer",
+        "Novak Djokovic"
+      ],
+      "torneio": "US Open 2009, semifinal",
+      "angulo": "sequência da jogada + placar",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/rivalries-djokovic-federer-11-to-20",
+        "https://essentiallysports.com/tennis-news-atp-watch-when-roger-federer-stunned-novak-djokovic-with-his-tweener",
+        "https://www.si.com/tennis/2009/09/15/15the-shot-of-roger-federers-life"
+      ]
+    },
+    {
+      "dia": "Segunda",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "Agassi lia o saque pela língua.",
+      "fato": "Agassi contou (série Legends of Tennis, viral em 2021) que Becker, antes de lançar a bola, deixava a ponta da língua à mostra: reta, no meio da boca, quando ia sacar no meio ou no corpo; no canto da boca, quando ia sacar aberto. Agassi perdeu os três primeiros jogos para Becker, estudou os vídeos e passou a devolver melhor; o confronto terminou 10 a 4 para Agassi. Ele só usava a leitura nos momentos decisivos, para Becker não desconfiar, e só contou anos depois de se aposentar, na Oktoberfest de Munique.",
+      "jogadores": [
+        "Andre Agassi",
+        "Boris Becker"
+      ],
+      "torneio": "Agassi x Becker, anos 1980 e 1990",
+      "angulo": "detalhe visível + decisão de quando usar a informação",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennisnet.com/en/news/agassi-becker-and-the-hint-with-the-tongue",
+        "https://balls.ie/tennis/watch-andre-agassi-explains-ingenious-solution-for-solving-boris-beckers-serve-468406"
+      ]
+    },
+    {
+      "dia": "Segunda",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Adivinhe o saque antes do quique.",
+      "fato": "Agassi descobriu um sinal no saque do Becker (a ponta da língua antes do lançamento) e passou a ler a direção do saque: o confronto terminou 10 a 4 para ele. O treino propõe procurar pistas no sacador e decidir a direção da devolução antes do quique.",
+      "jogadores": [
+        "Andre Agassi",
+        "Boris Becker"
+      ],
+      "torneio": "Treino de devolução",
+      "angulo": "situação que o leitor vive: devolver saque sem saber a direção",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennisnet.com/en/news/agassi-becker-and-the-hint-with-the-tongue",
+        "https://balls.ie/tennis/watch-andre-agassi-explains-ingenious-solution-for-solving-boris-beckers-serve-468406"
+      ]
+    },
+    {
+      "dia": "Segunda",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "A estreia do Federer no Brasil.",
+      "fato": "Em dezembro de 2012, na Gillette Federer Tour, Federer jogou pela primeira vez no Brasil, em quadra dura coberta em São Paulo, e perdeu para Thomaz Bellucci por 7-5, 3-6, 6-4 (placar pelo Bellucci). Entrou ao som de 'Mas que Nada', de Sergio Mendes, e disse: 'É um sonho realizado pra mim, poder estar jogando no Brasil.' Na mesma noite, os irmãos Bryan venceram Bruno Soares e Marcelo Melo. Ele voltou ao Brasil 14 anos depois, em dezembro de 2026, para o evento com João Fonseca.",
+      "jogadores": [
+        "Roger Federer",
+        "Thomaz Bellucci"
+      ],
+      "torneio": "Gillette Federer Tour, São Paulo 2012",
+      "angulo": "consequência inesperada no placar + ligação com a semana",
+      "status": "concluido",
+      "fontes": [
+        "https://jornaldebrasilia.com.br/mais-esportes/roger-federer-e-derrotado-por-thomaz-bellucci-na-sua-estreia-no-brasil/",
+        "https://www.si.com/tennis/2012/12/07/daily-bagel-roger-federer",
+        "https://www.dgabc.com.br/Noticia/4365760/federer-vira-ao-brasil-apos-14-anos-para-evento-com-joao-fonseca-em-sao-paulo",
+        "https://www.itatiaia.com.br/esportes/tenis/federer-e-alcaraz-veja-a-agenda-de-exibicoes-de-joao-fonseca-no-brasil-em-dezembro/"
+      ]
+    },
+    {
+      "dia": "Terça",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Zverev ganhou só dois títulos.",
+      "fato": "Zverev terminou 2026 como número 1 do ranking ATP, com 10.350 pontos, e só dois títulos no ano, ambos de Grand Slam: Roland Garros e US Open, os primeiros Slams da carreira. Segundo a OptaAce (via Tennis365, 4/12/2026), é o primeiro na Era Aberta a ganhar mais de um título num ano com todos sendo Slams. Perdeu cinco finais, entre elas Madri e Wimbledon (para Sinner) e o ATP Finals (para Alcaraz, 6-2, 7-6). Sinner fechou em 2º (7.950) e Alcaraz em 3º (7.600); os dois tiveram lesões (joelho e punho). Sinner operou o joelho e está fora do Australian Open 2027.",
+      "jogadores": [
+        "Alexander Zverev",
+        "Jannik Sinner",
+        "Carlos Alcaraz"
+      ],
+      "torneio": "Ranking ATP de fim de 2026",
+      "angulo": "consequência inesperada no placar (no ranking)",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/tennis-news/alexander-zverev-achieved-open-era-history",
+        "https://www.tennis365.com/atp-tour/when-could-carlos-alcaraz-overtake-alexander-zverev-at-no-1-in-atp-rankings",
+        "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis"
+      ]
+    },
+    {
+      "dia": "Terça",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "Segundo saque? Federer corria para dentro.",
+      "fato": "Em Cincinnati 2015, Federer começou a avançar enquanto o sacador lançava a bola no segundo saque e a devolver de meia-volta, perto da linha de saque, tirando tempo do sacador: o SABR (sneak attack by Roger, ataque surpresa do Roger). Disse que começou treinando contra o jet lag, correndo para dentro nas devoluções. Venceu Anderson, Murray e, na final, Djokovic por 7-6, 6-3. Djokovic disse que era um golpe empolgante para ele, mas nem tanto para quem está do outro lado; Becker sugeriu que era desrespeitoso.",
+      "jogadores": [
+        "Roger Federer",
+        "Novak Djokovic",
+        "Andy Murray"
+      ],
+      "torneio": "Cincinnati 2015 e US Open 2015",
+      "angulo": "jogada explicada + reação dos rivais",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/tennis-news/roger-federer-sabr-rattled-novak-djokovic"
+      ]
+    },
+    {
+      "dia": "Terça",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "7 de cada 10 pontos acabam rápido.",
+      "fato": "Na análise de Craig O'Shannessy (Brain Game Tennis) sobre o Australian Open 2015, 70% dos pontos terminaram com 0 a 4 golpes, 20% com 5 a 8 e 10% com 9 ou mais. Ele defende priorizar no treino os quatro primeiros golpes (saque, devolução, bola do sacador depois do saque e bola de quem devolveu), que chama de os menos treinados e os que mais pesam, e critica o excesso de trocas longas de fundo ('baseline overkill').",
+      "jogadores": [],
+      "torneio": "Australian Open 2015 (dados de duração dos pontos)",
+      "angulo": "dado que muda a decisão de treino",
+      "status": "concluido",
+      "fontes": [
+        "https://www.braingametennis.com/2016-us-open-analysis-the-first-4-shots/"
+      ]
+    },
+    {
+      "dia": "Terça",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Pontos de 4 golpes, valendo.",
+      "fato": "No Australian Open 2015, 70% dos pontos terminaram com até 4 golpes (Brain Game Tennis). O treino propõe jogar pontos que acabam no 4º golpe: saque, devolução, bola do sacador e bola de quem devolveu.",
+      "jogadores": [],
+      "torneio": "Treino dos quatro primeiros golpes",
+      "angulo": "situação que o leitor já viveu: treino só de trocas longas",
+      "status": "concluido",
+      "fontes": [
+        "https://www.braingametennis.com/2016-us-open-analysis-the-first-4-shots/"
+      ]
+    },
+    {
+      "dia": "Terça",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "A um ponto da eliminação.",
+      "fato": "Roland Garros 2001, 4ª rodada, 3/6/2001: Gustavo Kuerten perdia por 2 sets a 0 para o qualifier Michael Russell (122º), esteve 2-5 no terceiro set e enfrentou match point depois de um lob que saiu; salvou com um forehand no fim de uma troca longa (26 golpes, segundo a Tennis Majors), com a bola caindo na linha. Venceu 3-6, 4-6, 7-6, 6-3, 6-1 e desenhou um coração no saibro com a raquete, ajoelhou-se no meio e mandou beijos. Uma semana depois foi tricampeão: 6-7, 7-5, 6-2, 6-0 sobre Alex Corretja.",
+      "jogadores": [
+        "Gustavo Kuerten",
+        "Michael Russell",
+        "Alex Corretja"
+      ],
+      "torneio": "Roland Garros 2001, 4ª rodada",
+      "angulo": "consequência inesperada no placar + gesto histórico",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennismajors.com/toto-news/june-3-2001-the-day-gustavo-kuerten-saved-match-point-and-gave-his-heart-to-roland-garros-261746.html",
+        "https://assets.espn.com/tennis/french01/news/2001/0603/1208961.html"
+      ]
+    },
+    {
+      "dia": "Quarta",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Set até 4 games. Sem vantagem.",
+      "fato": "O Next Gen ATP Finals 2026 vai de 9 a 13/12 no Pala Calafiore, em Reggio Calabria (Itália), depois de sair de Jidá. Oito jogadores em dois grupos de quatro; os dois melhores de cada grupo vão à semifinal. Regras (ATP, 30/11/2026): melhor de cinco sets, cada set até 4 games com tie-break no 3-3; sem vantagem, com o sacador escolhendo o lado no ponto decisivo; até 8 segundos entre o primeiro e o segundo saque, com relógio; 15 segundos entre pontos quando o anterior teve menos de três golpes; troca de bolas a cada 7 games. Jogadores: Landaluce, Kouame, Sakamoto, Cina, Blanch, Kumstat, Schwaerzler e o convidado Basile.",
+      "jogadores": [
+        "Martin Landaluce",
+        "Moise Kouame",
+        "Rei Sakamoto",
+        "Federico Cina",
+        "Darwin Blanch",
+        "Jan Kumstat",
+        "Joel Schwaerzler",
+        "Pierluigi Basile"
+      ],
+      "torneio": "Next Gen ATP Finals 2026",
+      "angulo": "regras novas que o leitor pode testar",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/next-gen-atp-finals-2026-rules",
+        "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
+        "https://www.tennisnerd.net/?p=70858"
+      ]
+    },
+    {
+      "dia": "Quarta",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "Com cãibra, Chang sacou por baixo.",
+      "fato": "Roland Garros 1989, 4ª rodada: Michael Chang, 17 anos, venceu Ivan Lendl por 4-6, 4-6, 6-3, 6-3, 6-3. Com cãibra desde o início do quinto set (depois de abrir 2-0), sacou por baixo em 4-3, 15-30, e o forehand de devolução do Lendl parou na rede. No segundo match point, Chang foi devolver a poucos passos da linha de saque; o Lendl errou o primeiro saque e o segundo bateu na fita e saiu: dupla falta. Chang foi campeão do torneio, virando contra Stefan Edberg na final.",
+      "jogadores": [
+        "Michael Chang",
+        "Ivan Lendl"
+      ],
+      "torneio": "Roland Garros 1989, 4ª rodada",
+      "angulo": "decisão inesperada sob pressão física",
+      "status": "concluido",
+      "fontes": [
+        "https://www.rolandgarros.com/en-us/article/rg-archives-epic-match-chang-lendl-1989-fourth-round"
+      ]
+    },
+    {
+      "dia": "Quarta",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "Medvedev devolvia 5,5 m atrás da linha.",
+      "fato": "Com dados Hawk-Eye analisados por Craig O'Shannessy (tennisnet, 12/12/2020): no ATP Finals 2020, Medvedev devolveu o primeiro saque do Zverev, em média, 5,51 m atrás da linha de base; ele ocupa os cinco primeiros lugares numa amostra de 88 jogos (entre 4,51 e 5,51 m). Federer teve média de 1,9 m e, contra Nishikori em 2018, 22 cm. O SABR do Federer mostra o outro extremo: avançar tira tempo do sacador.",
+      "jogadores": [
+        "Daniil Medvedev",
+        "Roger Federer",
+        "Alexander Zverev"
+      ],
+      "torneio": "ATP Finals 2020 (dados Hawk-Eye)",
+      "angulo": "decisão de posição com dado verificável",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennisnet.com/en/news/daniil-medvedev-returns-from-a-different-postcode-area",
+        "https://www.tennis365.com/tennis-news/roger-federer-sabr-rattled-novak-djokovic"
+      ]
+    },
+    {
+      "dia": "Quarta",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Jogue um Next Gen no seu clube.",
+      "fato": "No Next Gen ATP Finals 2026 (9 a 13/12), os sets vão até 4 games com tie-break no 3-3 e o game em iguais é decidido em um ponto, com o sacador escolhendo o lado (ATP, 30/11/2026). O treino adapta o formato para o clube, para treinar pontos decisivos.",
+      "jogadores": [],
+      "torneio": "Treino com regras do Next Gen ATP Finals",
+      "angulo": "situação que o leitor vive: o iguais",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/next-gen-atp-finals-2026-rules"
+      ]
+    },
+    {
+      "dia": "Quarta",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "Fonseca, 145º, campeão invicto.",
+      "fato": "Em 22/12/2024, em Jidá, João Fonseca, 18 anos, venceu Learner Tien por 2-4, 4-3(8), 4-0, 4-2 na final do Next Gen ATP Finals. Perdeu o primeiro set e enfrentou set point no tie-break do segundo. Terminou invicto (5-0), com prêmio recorde de US$ 526.480, e Rafael Nadal assistiu da arquibancada. Ganhou 83% dos pontos com o primeiro saque (34/41) e 68% com o segundo (15/22). Era o 145º do ranking: o campeão de menor ranking da história do torneio.",
+      "jogadores": [
+        "João Fonseca",
+        "Learner Tien"
+      ],
+      "torneio": "Next Gen ATP Finals 2024, final",
+      "angulo": "virada com set point contra",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/tien-fonseca-next-gen-2024-final",
+        "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+      ]
+    },
+    {
+      "dia": "Quinta",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Guto Miguel começou 2026 em 1.587º.",
+      "fato": "Guto Miguel (Luis Augusto Queiroz Miguel), 17 anos, de Goiânia, começou 2026 em 1.587º do ranking ATP, entrou no top 1000 em maio e estava em 496º quando a Tennis365 publicou o perfil (2/12/2026). Em 2026 foi o primeiro brasileiro campeão de simples juvenil em Roland Garros, chegou a número 1 do ranking juvenil da ITF, foi vice no US Open juvenil e campeão de duplas juvenil em Wimbledon com Ziga Sesko. Foi sparring dos finalistas do ATP Finals e recebeu convite de Alcaraz para a pré-temporada ('O Carlos é meu ídolo'). Segundo o Estadão (via Tennis365, 7/12), deve substituir Fonseca na exibição contra Alcaraz em 12/12.",
+      "jogadores": [
+        "Guto Miguel",
+        "Carlos Alcaraz"
+      ],
+      "torneio": "Juvenil e ranking ATP 2026",
+      "angulo": "número que mostra o salto + ligação com o sábado",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/tennis-features/guto-miguel-carlos-alcaraz-invited-17-year-old-pre-season-training",
+        "https://www.tennis365.com/tennis-news/carlos-alcaraz-new-opponent-joao-fonseca-pulls-out-exhibition-event",
+        "https://espndeportes.espn.com/tenis/nota/_/id/16812896/quien-es-luis-guto-miguel-el-brasileno-que-se-consagro-campeon-en-roland-garros-junior-2026-y-alcanzo-el-numero-1-del-mundo-ranking-itf"
+      ]
+    },
+    {
+      "dia": "Quinta",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "0–40 no saque, três match points contra.",
+      "fato": "Final de Roland Garros 2025: Sinner vencia por 2 sets a 1 e teve três match points em 5-3 no 4º set, com Alcaraz sacando em 0-40 (depois de uma dupla falta e um forehand para fora). No 1º, o forehand do Sinner, na corrida, saiu longo; no 2º, Alcaraz errou o primeiro saque e, com um segundo saque com efeito, o backhand do Sinner, que avançava, saiu; no 3º, Sinner jogou um forehand na rede. Alcaraz fechou o game com ace e forehand vencedor, quebrou para 5-5, venceu o tie-break do 4º set e o do 5º por 10-2: 4-6, 6-7(4), 6-4, 7-6(3), 7-6(10-2). Foi a final mais longa da história do torneio e o 3º homem a ganhar um Slam salvando match point na final, depois de Gaudio (RG 2004) e Djokovic (Wimbledon 2019).",
+      "jogadores": [
+        "Carlos Alcaraz",
+        "Jannik Sinner"
+      ],
+      "torneio": "Roland Garros 2025, final",
+      "angulo": "leitura de placar ponto a ponto",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/alcaraz-roland-garros-2025-final-championship-points",
+        "https://www.atptour.com/en/news/roland-garros-2025-final-championship-point-saves"
+      ]
+    },
+    {
+      "dia": "Quinta",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "Segundo saque no forehand? Funciona.",
+      "fato": "Estudo da TDI/Golden Set Analytics publicado pela ATP (17/12/2022), com cerca de 150 destros e 10 anos de segundos saques contra destros: no geral, sacar no canto do forehand rende 51% dos pontos contra 49% no backhand; no lado dos iguais, segundos saques bem colocados no forehand ganham 8,5% mais pontos que os bem colocados no backhand e geram 8% mais saques sem devolução. O uso subiu de 15% (2012) para 22% (2022); Djokovic e Medvedev usam muito; o estudo sugere algo perto de 25%. Para os autores, a surpresa ajuda, e sacar mais no forehand quase não reduz o rendimento.",
+      "jogadores": [
+        "Novak Djokovic",
+        "Daniil Medvedev",
+        "Grigor Dimitrov"
+      ],
+      "torneio": "Circuito ATP 2012 a 2022 (dados)",
+      "angulo": "decisão entre dois alvos com dado",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/players-find-success-serving-to-forehand"
+      ]
+    },
+    {
+      "dia": "Quinta",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Zverev fazia 5,7 duplas faltas por jogo.",
+      "fato": "Segundo a análise Infosys ATP Beyond The Numbers (28/8/2026), Zverev ganhou 57,7% dos pontos com o segundo saque em 2026 (3º do circuito), contra 44,3% em 2019, quando foi o último entre os jogadores avaliados. As duplas faltas por jogo caíram de 5,7 (2019) para 2,1 (2026). O treino propõe medir o próprio segundo saque em três cestas.",
+      "jogadores": [
+        "Alexander Zverev"
+      ],
+      "torneio": "Treino de segundo saque",
+      "angulo": "número de antes e depois + treino mensurável",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/zverev-infosys-atp-beyond-the-numbers-august-2026"
+      ]
+    },
+    {
+      "dia": "Quinta",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "A única sul-americana campeã de Wimbledon.",
+      "fato": "Em 1959, aos 19 anos, Maria Esther Bueno venceu Darlene Hard por 6-4, 6-3 na final de Wimbledon. Até hoje é a única pessoa da América do Sul a ganhar o simples de Wimbledon. No mesmo ano ganhou o Campeonato dos EUA (6-1, 6-4 sobre Christine Truman), terminou como número 1 do mundo e foi eleita atleta do ano pela Associated Press. Somou 19 títulos de Grand Slam (7 em simples, 11 em duplas femininas e 1 em mistas), foi número 1 em 1959 e 1960, entrou no Hall da Fama em 1978 e morreu em São Paulo em 8/6/2018.",
+      "jogadores": [
+        "Maria Esther Bueno",
+        "Darlene Hard"
+      ],
+      "torneio": "Wimbledon 1959, final",
+      "angulo": "recorde que dura até hoje",
+      "status": "concluido",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Maria_Bueno",
+        "https://en.wikipedia.org/wiki/1959_Wimbledon_Championships_%E2%80%93_Women%27s_singles"
+      ]
+    },
+    {
+      "dia": "Sexta",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Eala passou 117 horas em quadra.",
+      "fato": "Segundo a OptaAce (via Tennis365, 4/12/2026), Alex Eala foi quem passou mais tempo em quadra em torneios do WTA em 2026: 117 horas e 10 minutos. Depois vieram Mirra Andreeva (115h56), Elena Rybakina (114h58), Jessica Pegula (113h26) e Elina Svitolina (112h25).",
+      "jogadores": [
+        "Alex Eala",
+        "Mirra Andreeva",
+        "Elena Rybakina",
+        "Jessica Pegula",
+        "Elina Svitolina"
+      ],
+      "torneio": "Temporada WTA 2026",
+      "angulo": "número que o leitor compara com a própria rotina",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/facts-stats/alex-eala-holds-record-wta-stat-mirra-andreeva-elena-rybakina-elina-svitolina"
+      ]
+    },
+    {
+      "dia": "Sexta",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "Um game de 15 minutos.",
+      "fato": "Final da Copa Davis 2026, Bolonha, 29/11/2026, primeiro jogo: Lorenzo Musetti venceu Rafael Jódar por 6-7(4), 6-2, 6-1, em 3h02. Jódar abriu 4-1 no 1º set e venceu o tie-break; Musetti virou o 2º set depois de estar 0-2, com três quebras; no 3º, precisou de 15 minutos, cinco break points e sete iguais para quebrar e abrir 1-0. A Itália venceu a Espanha e conquistou o quarto título seguido, a primeira seleção a fazer isso desde os EUA (1968-72). Musetti, que tinha 2 vitórias e 5 derrotas em simples na Davis antes da semana, venceu os três jogos de simples.",
+      "jogadores": [
+        "Lorenzo Musetti",
+        "Rafael Jódar"
+      ],
+      "torneio": "Copa Davis 2026, final",
+      "angulo": "leitura de placar: o game longo e o que veio depois",
+      "status": "concluido",
+      "fontes": [
+        "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+        "https://www.timeslive.co.za/sport/2026-11-30-magical-musetti-leads-italy-to-fourth-successive-davis-cup-crown/"
+      ]
+    },
+    {
+      "dia": "Sexta",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "A curtinha do Alcaraz começa antes.",
+      "fato": "Análise da TDI/Golden Set Analytics para a ATP (16/2/2023): Alcaraz usava 2,83 curtinhas de forehand por jogo e ganhava 67,7% desses pontos; a média do circuito era 0,85 por jogo e 51,5%. No saibro, 3,81 por jogo. Antes da curtinha, ele batia bolas fortes, em média 134 km/h, e o rival ficava a 14,5 m da rede (12,9 m nas trocas normais). A curtinha ia ao lado da vantagem, perto da rede; o rival tinha de correr 10,9 m em cerca de 2,1 s, com cerca de 1,1 s para reagir. A raquete subia como se fosse bater fundo.",
+      "jogadores": [
+        "Carlos Alcaraz"
+      ],
+      "torneio": "Circuito ATP (dados de 2022-2023)",
+      "angulo": "decisão: quando usar a curtinha",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/forehand-drop-shot-success-alcaraz"
+      ]
+    },
+    {
+      "dia": "Sexta",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Duas bolas fundas, depois a curta.",
+      "fato": "Nos dados da ATP (TDI/Golden Set Analytics, 2023), a curtinha de forehand do Alcaraz vinha depois de bolas fortes que deixavam o rival a 14,5 m da rede, e ele ganhava 67,7% desses pontos. O treino copia a ordem: duas bolas fundas, depois a curtinha com a mesma preparação.",
+      "jogadores": [
+        "Carlos Alcaraz"
+      ],
+      "torneio": "Treino de curtinha",
+      "angulo": "situação que o leitor vive: curtinha que vira bola fácil",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/forehand-drop-shot-success-alcaraz"
+      ]
+    },
+    {
+      "dia": "Sexta",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "70–68 no quinto set de Wimbledon.",
+      "fato": "Primeira rodada de Wimbledon 2010, de 22 a 24/6: John Isner venceu Nicolas Mahut por 6-4, 3-6, 6-7(7), 7-6(3), 70-68, em 11 horas e 5 minutos, com 183 games. O quinto set durou 8 horas e 11 minutos. Isner fez 113 aces; Mahut, 103. Na rodada seguinte, Thiemo de Bakker venceu Isner por 6-0, 6-3, 6-2 em 74 minutos. De 2019 a 2021, Wimbledon passou a ter tie-break no 12-12 do último set; em 2022, os Grand Slams adotaram em teste um tie-break de 10 pontos no 6-6.",
+      "jogadores": [
+        "John Isner",
+        "Nicolas Mahut"
+      ],
+      "torneio": "Wimbledon 2010, 1ª rodada",
+      "angulo": "número absurdo + consequência na regra",
+      "status": "concluido",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "O campeão mais velho de 2026 tem 39.",
+      "fato": "Segundo a Tennis365 (5/12/2026), Djokovic foi o campeão mais velho do circuito ATP em 2026: venceu o China Open, em Pequim, em outubro, com 39 anos e 4 meses. O segundo mais velho a ganhar título no ano foi Medvedev, com 30 anos e 8 meses, em Almaty. Foi o 7º título dele em Pequim, onde está invicto (34-0), e o 102º da carreira. Na final, venceu o primeiro set de Alex de Minaur no tie-break (7-3), e o australiano abandonou no começo do segundo set com dor na virilha (Tennis Majors).",
+      "jogadores": [
+        "Novak Djokovic",
+        "Daniil Medvedev",
+        "Alex de Minaur"
+      ],
+      "torneio": "Temporada ATP 2026 / China Open",
+      "angulo": "número inesperado: a distância para o segundo mais velho",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis365.com/tennis-news/novak-djokovic-feat-2026",
+        "https://tennismajors.com/atp/djokovic-wins-seventh-beijing-title-and-102nd-career-crown-as-injured-de-minaur-retires-862702.html"
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "Coria abriu 6–0, 6–3 na final de Paris.",
+      "fato": "Final de Roland Garros 2004: Gastón Gaudio, 44º do ranking, venceu Guillermo Coria por 0-6, 3-6, 6-4, 6-1, 8-6 numa final argentina. No começo do terceiro set, Coria sentiu cãibra na perna e mal se movia. No quinto set, Coria sacou duas vezes para o título e teve dois match points, perdidos com bolas na paralela que saíram por centímetros. Gaudio: 'Imagine perder para mim.' (Tennis.com). A ATP o cita entre os homens que ganharam um Slam salvando match point na final.",
+      "jogadores": [
+        "Gastón Gaudio",
+        "Guillermo Coria"
+      ],
+      "torneio": "Roland Garros 2004, final",
+      "angulo": "consequência inesperada no placar",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis.com/news/articles/french-open-memories-7-gaston-gaudio-d-guillermo-coria-2004",
+        "https://www.atptour.com/en/news/roland-garros-2025-final-championship-point-saves"
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "O parceiro agachado no meio da quadra.",
+      "fato": "Na formação em I, descrita pelos irmãos Bryan à Australian Tennis Magazine (Tennis Australia, 2014), o jogador da rede fica agachado no meio da área de saque e a dupla combina antes do ponto quem cobre a paralela e quem cobre a cruzada. Bob Bryan troca para o I quando os rivais estão devolvendo bem; Mike diz que a formação obriga a devolver na paralela, o que incomoda muita gente. É uma aposta: o corredor fica aberto e pode confundir a própria dupla; para reduzir o risco, eles sacam no T dos dois lados. Usam muito no saibro, principalmente no segundo saque. Para quem devolve: decidir cedo e devolver na direção do sacador.",
+      "jogadores": [
+        "Bob Bryan",
+        "Mike Bryan"
+      ],
+      "torneio": "Duplas: formação em I",
+      "angulo": "detalhe visível da quadra + decisão",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis.com.au/news/2014/07/30/the-i-formation-when-why-and-how-to-use-it"
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Ensaie a formação em I antes do jogo.",
+      "fato": "Na formação em I, segundo os irmãos Bryan (Tennis Australia, 2014), a dupla combina antes do ponto quem cobre cada lado, e o jogador da rede, agachado no meio, cruza ou volta para cobrir o corredor; o saque vai no T. Para quem devolve, o conselho é decidir cedo e devolver na direção do sacador. O treino propõe ensaiar o sinal e o movimento antes de usar em jogo.",
+      "jogadores": [
+        "Bob Bryan",
+        "Mike Bryan"
+      ],
+      "torneio": "Treino de duplas",
+      "angulo": "situação que o leitor vive: dupla sem combinação",
+      "status": "concluido",
+      "fontes": [
+        "https://www.tennis.com.au/news/2014/07/30/the-i-formation-when-why-and-how-to-use-it"
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "Uma final de Wimbledon sem perder um game.",
+      "fato": "Final de Wimbledon, 12/7/2025: Iga Swiatek venceu Amanda Anisimova por 6-0, 6-0, em 57 minutos. Foi só a segunda final de Grand Slam de simples na Era Aberta com 6-0, 6-0; a outra foi de Steffi Graf contra Natasha Zvereva em Roland Garros 1988. Anisimova fez 14 erros não forçados em cada set e teve só uma chance de ganhar game, no terceiro game, com quatro game points. Swiatek foi a primeira campeã polonesa de simples em Wimbledon na Era Aberta. Anisimova disse que ficou 'um pouco congelada' com os nervos.",
+      "jogadores": [
+        "Iga Swiatek",
+        "Amanda Anisimova"
+      ],
+      "torneio": "Wimbledon 2025, final feminina",
+      "angulo": "consequência extrema no placar",
+      "status": "concluido",
+      "fontes": [
+        "https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title"
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "ordem": 1,
+      "formato": "circuito",
+      "capa": "Seis convites, ganhos na quadra.",
+      "fato": "Segundo a Tennis Majors (6/12/2026), os seis primeiros convites para a chave principal do Australian Open 2027 foram ganhos em disputas: Dane Sweeny (Austrália), que venceu a corrida de torneios australianos e a final em Playford contra Tristan Schoolkate; Sho Shimabukuro (Japão) e Han Shi (China), campeões do classificatório Ásia-Pacífico em Chengdu; Nishesh Basavareddy e Reese Brantmeier (EUA), pelo desafio da federação americana (USTA); e Emerson Jones (Austrália), melhor australiana na corrida local pelo segundo ano seguido. A chave principal começa em 17/1/2027, em Melbourne Park.",
+      "jogadores": [
+        "Dane Sweeny",
+        "Sho Shimabukuro",
+        "Nishesh Basavareddy",
+        "Emerson Jones",
+        "Han Shi",
+        "Reese Brantmeier"
+      ],
+      "torneio": "Australian Open 2027, convites",
+      "angulo": "bastidor que o fã não vê: o caminho do convite",
+      "status": "concluido",
+      "fontes": [
+        "https://tennismajors.com/atp/emerson-jones-sweeny-basavareddy-the-first-six-australian-open-2027-wildcards-868132.html",
+        "https://www.tennis365.com/australian-open/serena-williams-australian-open-wildcards-mix-emma-raducanu-need-one"
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "ordem": 2,
+      "formato": "jogada",
+      "capa": "O título do Federer saiu no desafio.",
+      "fato": "Final do Australian Open 2017, 29/1/2017: Federer venceu Nadal por 6-4, 3-6, 6-1, 3-6, 6-3, em 3h38. Nadal quebrou no primeiro game do quinto set e abriu 3-1; Federer devolveu a quebra (3-3), confirmou (4-3) e quebrou de novo depois de uma troca de 26 golpes no iguais. Sacando em 5-3, salvou um break point em 15-40 e, no segundo match point, acertou um forehand na linha do lado dos iguais; Nadal pediu o desafio e o Hawk-Eye confirmou. Era o 18º Slam do Federer, aos 35 anos e 174 dias.",
+      "jogadores": [
+        "Roger Federer",
+        "Rafael Nadal"
+      ],
+      "torneio": "Australian Open 2017, final",
+      "angulo": "leitura de placar do quinto set + último ponto",
+      "status": "concluido",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/2017_Australian_Open_%E2%80%93_Men%27s_singles_final"
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "ordem": 3,
+      "formato": "tatica",
+      "capa": "O primeiro saque vale mais que o dobro.",
+      "fato": "Pelo índice de eficiência do saque da ATP (5/10/2023), em média 58% dos primeiros saques no circuito deixam o sacador na frente do ponto (16% aces, 22% saques sem devolução e 20% primeira bola para atacar); no segundo saque, 23%. Poucos passam de 70% no primeiro saque, como Kyrgios, Hurkacz e Auger-Aliassime.",
+      "jogadores": [
+        "Nick Kyrgios",
+        "Hubert Hurkacz",
+        "Felix Auger-Aliassime"
+      ],
+      "torneio": "Circuito ATP (índice de eficiência do saque)",
+      "angulo": "dado que muda a decisão de força x acerto",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/insights-serve-effectiveness"
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "ordem": 4,
+      "formato": "treino",
+      "capa": "Saque 30 bolas e conte as boas.",
+      "fato": "Pelo índice de eficiência do saque da ATP (2023), 58% dos primeiros saques deixam o sacador na frente do ponto, contra 23% dos segundos. O treino propõe medir a porcentagem de primeiro saque em 30 bolas, dividida em três alvos.",
+      "jogadores": [],
+      "torneio": "Treino de primeiro saque",
+      "angulo": "medir antes de mudar",
+      "status": "concluido",
+      "fontes": [
+        "https://www.atptour.com/en/news/insights-serve-effectiveness"
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "ordem": 5,
+      "formato": "historia",
+      "capa": "Uma dupla 100% brasileira campeã.",
+      "fato": "Em 27/1/2023, na Rod Laver Arena, Luisa Stefani e Rafael Matos venceram Sania Mirza e Rohan Bopanna por 7-6(2), 6-2, em 1h27, na final de duplas mistas do Australian Open. Foi o primeiro título de Grand Slam dos dois e a primeira dupla só de brasileiros campeã de Grand Slam. Stefani tinha rompido o ligamento do joelho na semifinal de duplas do US Open 2021 e ficado quase um ano fora. Disse: 'Um sonho realizado.'",
+      "jogadores": [
+        "Luisa Stefani",
+        "Rafael Matos",
+        "Sania Mirza",
+        "Rohan Bopanna"
+      ],
+      "torneio": "Australian Open 2023, duplas mistas",
+      "angulo": "volta de lesão + marca histórica",
+      "status": "concluido",
+      "fontes": [
+        "https://www.wtatennis.com/news/3039107/stefani-matos-defeat-mirza-bopanna-for-australian-open-mixed-title"
+      ]
+    }
+  ],
+  "observacao": "Marca antiga (Quadra Futura). Não publicar; substituída pela SmartBall AI em 7/12/2026."
+}
