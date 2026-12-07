@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { timingSafeEqual } from 'node:crypto';
+import { createHash, timingSafeEqual } from 'node:crypto';
 import { runAgenda } from '@/lib/agenda';
 import { publicOrigin } from '@/lib/origem';
 import { storage, ConflictError } from '@/lib/storage';
@@ -32,7 +32,9 @@ export async function GET(request: NextRequest) {
             ? 'a senha do cabeçalho não confere com a da Vercel'
             : '';
     if (motivo) {
-      console.warn('publicador: não autorizado,', motivo);
+      // Lengths and short hash prefixes tell which side differs without ever logging a secret.
+      const h = (b: Buffer) => createHash('sha256').update(b).digest('hex').slice(0, 8);
+      console.warn('publicador: não autorizado,', motivo, JSON.stringify({ cabecalho: { tamanho: got.length, hash: h(got), bearer: /^bearer\s/i.test(header) }, vercel: { tamanho: want.length, hash: h(want), fonte: process.env.PUBLICADOR_SECRET ? 'PUBLICADOR_SECRET' : 'CRON_SECRET' } }));
       return new NextResponse(`Não autorizado: ${motivo}.`, { status: 401 });
     }
   }
