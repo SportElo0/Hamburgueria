@@ -96,8 +96,9 @@ const ID = /^\d{5,25}$/;
 /** The connected account (cached after the first call). */
 export async function account(): Promise<{ userId: string; username: string }> {
   const { doc, etag } = await auth();
-  const fixed = process.env.INSTAGRAM_USER_ID?.trim() ?? '';
-  if (fixed && !ID.test(fixed)) throw new InstagramError('INSTAGRAM_USER_ID inválido: deve ser só o número da conta do Instagram.');
+  // Accepts the number with extra text around it ("ID: 1784…"); anything without a number is ignored and the account is
+  // looked up through the token instead.
+  const fixed = (process.env.INSTAGRAM_USER_ID ?? '').match(/\d{5,25}/)?.[0] ?? '';
   const wanted = fixed || doc.userId || '';
   if (wanted && doc.userId === wanted && doc.username !== undefined) return { userId: wanted, username: doc.username };
 
@@ -132,8 +133,23 @@ async function findAccount(token: string): Promise<{ userId: string; username: s
     return { data: [] as { instagram_business_account?: Acc }[] };
   });
   const accounts = (pages.data ?? []).map((p) => p.instagram_business_account).filter((a): a is Acc => Boolean(a?.id));
-  const pick = accounts.find((a) => a.username === (process.env.INSTAGRAM_USERNAME || 'smartball.ai')) ?? accounts[0];
+  const wantedName = process.env.INSTAGRAM_USERNAME || 'smartball.ai';
+  const pick = accounts.find((a) => a.username === wantedName) ?? accounts[0];
   if (pick) return { userId: String(pick.id), username: pick.username ?? '' };
+  // Unified Login tokens (business system user) have no Page: the Instagram accounts they cover are listed in the
+  // token's own granular scopes.
+  if (isFacebookToken(token)) {
+    type Debug = { data?: { granular_scopes?: { scope: string; target_ids?: string[] }[] } };
+    const dbg = await call<Debug>('GET', '/debug_token', { input_token: token }, token).catch(() => ({}) as Debug);
+    const ids = [...new Set((dbg.data?.granular_scopes ?? []).filter((g) => g.scope.startsWith('instagram')).flatMap((g) => g.target_ids ?? []))].filter((x) => ID.test(x));
+    const found: Acc[] = [];
+    for (const id of ids.slice(0, 10)) {
+      const u = await call<{ id?: string; username?: string }>('GET', `/${id}`, { fields: 'id,username' }, token).catch(() => null);
+      if (u?.id) found.push({ id: String(u.id), username: u.username });
+    }
+    const hit = found.find((a) => a.username === wantedName) ?? found[0];
+    if (hit) return { userId: hit.id, username: hit.username ?? '' };
+  }
   throw new InstagramError(
     `Não achei a conta do Instagram por este token${detail ? ` (${detail})` : ''}. Coloque o número da conta na variável INSTAGRAM_USER_ID da Vercel (ele aparece na página do app, no passo "Gerar tokens de acesso").`,
   );
