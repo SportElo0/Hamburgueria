@@ -67,6 +67,14 @@ def decor(q, tipo, tema):
             f'<path d="M1140 60 C 1040 90, 960 120, 905 150" fill="none" stroke="{LIMA}" stroke-width="5" '
             f'stroke-dasharray="16 20" opacity="0.75"></path>' + bola(860, 170, 58)
         )
+    else:
+        # Slides internos: linha de fundo da quadra no alto e a bola lima saindo pelo canto, para o slide não ficar "documento".
+        partes.append(
+            f'<g fill="none" stroke="{q["texto"]}" stroke-width="4" opacity="0.22">'
+            f'<line x1="0" y1="56" x2="{W}" y2="56"></line><line x1="{W-150}" y1="0" x2="{W-150}" y2="56"></line></g>'
+            f'<path d="M{W-330} 40 C {W-250} 70, {W-170} 110, {W-110} 150" fill="none" stroke="{LIMA}" stroke-width="5" '
+            f'stroke-dasharray="14 18" opacity="0.7"></path>' + bola(W - 70, 170, 46)
+        )
     return f'<svg aria-hidden="true" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position:absolute;left:0;top:0">{"".join(partes)}</svg>'
 
 
@@ -158,6 +166,10 @@ def s_capa(d, q, n, total):
 
 def s_texto(d, q, n, total):
     titulo = f'<h2 data-fit class="titulo">{fmt(d["titulo"])}</h2>' if d.get("titulo") else ""
+    # Texto curto sem número grande: letra maior, para o slide não ficar vazio.
+    corpo_txt = d.get("corpo") or ""
+    curto = len(corpo_txt if isinstance(corpo_txt, str) else " ".join(corpo_txt)) < 240
+    tamanho_corpo = 58 if (curto and not d.get("grande")) else 46
     grande = ""
     if d.get("grande"):
         grande = (f'<div style="margin-top:auto;padding-top:40px"><p style="margin:0;font-size:28px;font-weight:800;letter-spacing:.12em;'
@@ -167,7 +179,7 @@ def s_texto(d, q, n, total):
     return f"""{rotulo(d.get('rotulo'))}
 <div class="conteudo" style="padding-top:44px">
 {titulo}
-<div data-fit class="corpo" style="font-size:{d.get('tamanho_corpo', 46)}px">{paragrafos(d.get('corpo'))}</div>
+<div data-fit class="corpo" style="font-size:{d.get('tamanho_corpo', tamanho_corpo)}px">{paragrafos(d.get('corpo'))}</div>
 {grande}
 </div>
 {rodape_padrao(n, total)}"""
@@ -336,9 +348,9 @@ TIPOS = {
 def tema_do_slide(i, total, s):
     if s.get("tema") in ("claro", "escuro"):
         return s["tema"]
-    if s["tipo"] in ("capa", "pergunta"):
-        return "escuro"
-    return "claro" if i % 2 == 0 else "escuro"
+    # Todos os slides na cor da quadra: os slides claros ficavam fracos no feed (pedido do Tony, 7/12/2026).
+    # Um slide só fica claro se o post pedir com "tema": "claro".
+    return "escuro"
 
 
 def html_do_slide(post, i, raiz_rel):
