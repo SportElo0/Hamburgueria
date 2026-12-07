@@ -7,8 +7,9 @@ import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
  */
 
 const MAX_TTL_S = 24 * 3600;
-const strong = () => (process.env.SESSION_SECRET ?? '').length >= 32;
-const secret = () => createHash('sha256').update('smartball-publico:' + (process.env.SESSION_SECRET ?? '')).digest();
+const sessionSecret = () => (process.env.SESSION_SECRET ?? '').trim();
+const strong = () => sessionSecret().length >= 32;
+const secret = () => createHash('sha256').update('smartball-publico:' + sessionSecret()).digest();
 const sign = (rel: string, exp: number) => createHmac('sha256', secret()).update(`${rel}|${exp}`).digest('base64url');
 
 export function signedContentUrl(origin: string, rel: string, opts: { ttlMinutes?: number } = {}, now = Date.now()) {

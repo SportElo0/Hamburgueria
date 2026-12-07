@@ -24,7 +24,7 @@ Nada sai sem aprovação. "Voltar para aprovar" desfaz o agendamento enquanto o 
 | `SESSION_SECRET` | texto aleatório com 32+ caracteres (assina o login e os links das imagens) |
 | `POSTGRES_URL` | conexão do Supabase `robo-tenis` (Connect → Transaction pooler). O painel cria sozinho o schema `smartball` |
 | `PAINEL_URL` | endereço do painel em produção, ex. `https://smartball-painel.vercel.app` |
-| `CRON_SECRET` | texto aleatório com 32+ caracteres (protege o publicador) |
+| `PUBLICADOR_SECRET` | texto aleatório com 32+ caracteres (protege o publicador; não use o nome CRON_SECRET, que a Vercel recusa com espaço no fim) |
 | `INSTAGRAM_TOKEN` | token de longa duração da conta @smartball.ai (começa com IG ou EAA) |
 | `INSTAGRAM_USER_ID` | opcional: número da conta, se o painel não achar sozinho |
 
@@ -32,10 +32,10 @@ Depois de colocar ou trocar variáveis, publique de novo (Redeploy).
 
 ## Publicador a cada 10 minutos
 
-O plano gratuito da Vercel só roda o cron uma vez por dia. Crie no cron-job.org (grátis) uma chamada a cada 10 minutos:
+O painel não usa o cron da Vercel. Crie no cron-job.org (grátis) uma chamada a cada 10 minutos:
 
 - URL: `https://<seu-painel>/api/instagram/tick`
-- Cabeçalho: `Authorization: Bearer <o mesmo CRON_SECRET>`
+- Cabeçalho: `Authorization: Bearer <o mesmo PUBLICADOR_SECRET>`
 
 Chamar mais vezes não posta em dobro: cada post é reservado antes de sair. Abrir o painel também empurra o publicador.
 

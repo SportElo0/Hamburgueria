@@ -11,18 +11,21 @@ import { redirect } from 'next/navigation';
 const COOKIE = 'sb_sessao';
 const DAYS = 30;
 
-const secretOk = () => (process.env.SESSION_SECRET ?? '').length >= 32;
-const key = () => createHash('sha256').update('smartball-sessao:' + (process.env.SESSION_SECRET ?? '')).digest();
+// Values pasted into Vercel often carry a stray space or line break at the end: trim them all.
+const sessionSecret = () => (process.env.SESSION_SECRET ?? '').trim();
+const painelSenha = () => (process.env.PAINEL_SENHA ?? '').trim();
+const secretOk = () => sessionSecret().length >= 32;
+const key = () => createHash('sha256').update('smartball-sessao:' + sessionSecret()).digest();
 const sign = (payload: string) => createHmac('sha256', key()).update(payload).digest('base64url');
 
 export function senhaConfigurada() {
-  return (process.env.PAINEL_SENHA ?? '').length >= 8 && secretOk();
+  return painelSenha().length >= 8 && secretOk();
 }
 
 /** Constant-time comparison of the typed password with PAINEL_SENHA (both hashed first, so lengths never leak). */
 export function senhaConfere(digitada: string) {
-  const want = createHash('sha256').update(process.env.PAINEL_SENHA ?? '').digest();
-  const got = createHash('sha256').update(digitada).digest();
+  const want = createHash('sha256').update(painelSenha()).digest();
+  const got = createHash('sha256').update(digitada.trim()).digest();
   return senhaConfigurada() && timingSafeEqual(want, got);
 }
 

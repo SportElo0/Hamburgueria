@@ -8,15 +8,16 @@ export const runtime = 'nodejs';
 export const maxDuration = 60;
 
 /**
- * The agenda's publisher, called every ~10 minutes by a scheduler (Supabase pg_cron, Vercel Cron or cron-job.org).
+ * The agenda's publisher, called every ~10 minutes by a scheduler (cron-job.org).
  * It only publishes posts someone already approved whose time has come, and each post is claimed before it is sent,
- * so calling it more often can never post twice. With CRON_SECRET set, the call must carry `Authorization: Bearer …`;
+ * so calling it more often can never post twice. With PUBLICADOR_SECRET set (CRON_SECRET also works), the call must
+ * carry `Authorization: Bearer …`;
  * without it, the route is open but runs at most once a minute.
  */
 export async function GET(request: NextRequest) {
-  const secret = process.env.CRON_SECRET ?? '';
+  const secret = (process.env.PUBLICADOR_SECRET || process.env.CRON_SECRET || '').trim();
   if (secret) {
-    const got = Buffer.from(request.headers.get('authorization') ?? '');
+    const got = Buffer.from((request.headers.get('authorization') ?? '').trim());
     const want = Buffer.from(`Bearer ${secret}`);
     if (secret.length < 32 || got.length !== want.length || !timingSafeEqual(got, want)) return new NextResponse('Não autorizado', { status: 401 });
   }
