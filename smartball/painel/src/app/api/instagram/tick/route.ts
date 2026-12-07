@@ -17,9 +17,24 @@ export const maxDuration = 60;
 export async function GET(request: NextRequest) {
   const secret = (process.env.PUBLICADOR_SECRET || process.env.CRON_SECRET || '').trim();
   if (secret) {
-    const got = Buffer.from((request.headers.get('authorization') ?? '').trim());
-    const want = Buffer.from(`Bearer ${secret}`);
-    if (secret.length < 32 || got.length !== want.length || !timingSafeEqual(got, want)) return new NextResponse('Não autorizado', { status: 401 });
+    // Accepts "Bearer <secret>" (any case) or the bare secret, so a small slip in the scheduler's form still works.
+    const header = (request.headers.get('authorization') ?? '').trim();
+    const token = header.replace(/^bearer\s+/i, '').trim();
+    const got = Buffer.from(token);
+    const want = Buffer.from(secret);
+    // The reason helps set up the scheduler; it never reveals the secret.
+    const motivo =
+      secret.length < 32
+        ? 'a senha do publicador na Vercel tem menos de 32 caracteres'
+        : !header
+          ? 'falta o cabeçalho Authorization'
+          : got.length !== want.length || !timingSafeEqual(got, want)
+            ? 'a senha do cabeçalho não confere com a da Vercel'
+            : '';
+    if (motivo) {
+      console.warn('publicador: não autorizado,', motivo);
+      return new NextResponse(`Não autorizado: ${motivo}.`, { status: 401 });
+    }
   }
   const now = Date.now();
   const doc = await storage().readJSON<{ at: number }>('instagram/ultimo-tick.json');
