@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:45:55+00:00",
+ "atualizado": "2026-12-08T00:51:37+00:00",
  "itens": [
   {
    "id": "2026-12-08-01-borg-rally-longo",
@@ -138,6 +138,278 @@
    "formato": "tatica",
    "palavra": "TATICA",
    "fontes": "Playbook SmartBall, pressão (Federer), p. 13; ATP Tour: Federer Beats Nadal, Sets Sights On Ninth Wimbledon Title; Chicago Sun-Times (AP): Federer bests Nadal at Wimbledon"
+  },
+  {
+   "id": "2026-12-09-01-murray-passada-lob",
+   "titulo": "O cara do clube subiu à rede? Passada primeiro, lob depois.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-murray-passada-lob/01.jpg",
+    "posts/2026-12-07/01-murray-passada-lob/02.jpg",
+    "posts/2026-12-07/01-murray-passada-lob/03.jpg",
+    "posts/2026-12-07/01-murray-passada-lob/04.jpg",
+    "posts/2026-12-07/01-murray-passada-lob/05.jpg",
+    "posts/2026-12-07/01-murray-passada-lob/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Tática do Murray. O cara do clube subiu à rede? Passada primeiro, lob depois.'",
+    "Texto: os dois, nessa ordem. Passadas firmes fazem o voleador fechar a rede; depois o lob passa por cima. Em destaque: por cima.",
+    "Esquema da quadra vista de cima: rival na rede, você no fundo; passada baixa na paralela e lob em arco por cima.",
+    "Texto: quando usar. Ele chegou perto da rede e está fechando para cortar a passada.",
+    "Passo a passo: não anuncie o lob, mostre a passada, lob por cima do ombro, não precisa ser winner. Evite quando está atrasado.",
+    "Pergunta final: você é do lob ou da passada? Marca SmartBall AI."
+   ],
+   "legenda": "O cara do clube subiu à rede? Passada primeiro, lob depois.\n\nUma ou duas passadas firmes fazem o voleador fechar a rede. Quando ele cola, o lob passa por cima e cai no espaço que ele deixou.\n\nNão anuncie o lob levantando o corpo cedo. E ele não precisa ser winner: se o rival alcançar, prepare a próxima.\n\nEvite quando você está atrasado ou quando ele ainda está longe da rede e pode recuar.\n\nVocê é do lob ou da passada? Salve para o próximo jogo.\n\nFonte: Playbook SmartBall (Murray, jogada 3, p. 126–127). Desenho didático, não é um ponto real.\n\n#tenis #murray #taticadetenis #tenisbrasil #voleio #smartballai",
+   "quando": "2026-12-09T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "VOLEIO",
+   "fontes": "Playbook SmartBall, Andy Murray, jogada 3"
+  },
+  {
+   "id": "2026-12-09-02-chang-saque-por-baixo",
+   "titulo": "Cansou no 3º set do jogo do clube? O Chang, com cãibra, sacou por baixo.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-chang-saque-por-baixo/01.jpg",
+    "posts/2026-12-07/02-chang-saque-por-baixo/02.jpg",
+    "posts/2026-12-07/02-chang-saque-por-baixo/03.jpg",
+    "posts/2026-12-07/02-chang-saque-por-baixo/04.jpg",
+    "posts/2026-12-07/02-chang-saque-por-baixo/05.jpg",
+    "posts/2026-12-07/02-chang-saque-por-baixo/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Roland-Garros 1989. Cansou no 3º set do jogo do clube? O Chang, com cãibra, sacou por baixo.'",
+    "Texto: Chang, 17 anos, contra Lendl nas oitavas de Roland-Garros 1989; com cãibra no 5º set, seguiu com bolas altas. Em destaque: 17 anos.",
+    "Texto: 5º set, 4–3, 15–30. Chang sacou por baixo, Lendl devolveu sem profundidade e Chang fez a passada. Em destaque: por baixo.",
+    "Texto: no match point, Chang ficou perto da linha de saque e o segundo saque do Lendl bateu na fita e saiu. Em destaque: 3 sets a 2.",
+    "Lista para o clube: mude o ritmo, mude a cara do saque, saque por baixo vale pela regra.",
+    "Pergunta final: qual foi o ponto mais estranho que você já ganhou? Marca SmartBall AI."
+   ],
+   "legenda": "Cansou no 3º set do jogo do clube? O Chang, com cãibra, sacou por baixo.\n\nRoland-Garros 1989, oitavas de final: Michael Chang, 17 anos, contra Ivan Lendl. No 5º set, com cãibra, ele seguiu com bolas altas e comendo banana nas trocas de lado.\n\nNo 4-3, 15-30, sacou por baixo. Lendl devolveu sem profundidade e o ponto acabou numa passada do Chang. No match point, ele foi para perto da linha de saque e o segundo saque do Lendl bateu na fita e saiu: 4-6, 4-6, 6-3, 6-3, 6-3.\n\nNo clube: quando o corpo não deixa jogar o plano A, mude o ritmo e a cara do saque (proposta SmartBall). E sim, o saque por baixo é permitido.\n\nQual foi o ponto mais estranho que você já ganhou? Envie para quem sempre cansa no 3º set.\n\nFonte: Roland-Garros (arquivo do torneio, 31/5/2020).\n\n#tenis #rolandgarros #historiadotenis #tenisbrasil #saibro #smartballai",
+   "quando": "2026-12-09T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "SAQUE",
+   "fontes": "Roland-Garros: RG Archives, Chang x Lendl 1989 (4ª rodada)"
+  },
+  {
+   "id": "2026-12-09-03-roddick-saque-mais-um",
+   "titulo": "Seu saque entra e a próxima bola sai torta? Treine saque + 1, como o Roddick.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-roddick-saque-mais-um/01.jpg",
+    "posts/2026-12-07/03-roddick-saque-mais-um/02.jpg",
+    "posts/2026-12-07/03-roddick-saque-mais-um/03.jpg",
+    "posts/2026-12-07/03-roddick-saque-mais-um/04.jpg",
+    "posts/2026-12-07/03-roddick-saque-mais-um/05.jpg",
+    "posts/2026-12-07/03-roddick-saque-mais-um/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Exercício, saque. Seu saque entra e a próxima bola sai torta? Treine saque + 1, como o Roddick.'",
+    "Texto: o saque cria, a +1 confirma. O jogo do Roddick era saque + forehand. Em destaque: saque + 1.",
+    "Esquema da quadra: 1 saque aberto, 2 devolução no meio, 3 bola +1 na quadra vazia.",
+    "Lista: saque aberto, parceiro devolve no meio, bola +1 na quadra vazia, conte as que caíram dentro.",
+    "Texto: a +1 é decidida antes do saque; se pensou depois, não conta. Em destaque: meta 7 de 10.",
+    "Pergunta final: quantas +1 caíram na quadra vazia? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "Seu saque entra e a próxima bola sai torta? Treine saque + 1, como o Roddick.\n\nO jogo dele era saque + forehand: a primeira bola do rally já vinha pensada. O saque cria, a bola +1 confirma.\n\nO teste: 10 saques abertos do mesmo lado. O parceiro devolve no meio e você manda a +1 para a quadra vazia, com margem. Conta a +1 que caiu dentro. Meta para começar: 7 de 10.\n\nSó vale se você decidiu a +1 antes de sacar.\n\nQuantas caíram na quadra vazia? Salve para o próximo treino.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFonte: Playbook SmartBall (Roddick, jogada 1, p. 173–174). Desenho didático.\n\n#tenis #roddick #saque #treinodetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-09T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "SAQUE",
+   "fontes": "Playbook SmartBall, Andy Roddick, jogada 1; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-09-04-wawrinka-slice-curto",
+   "titulo": "O cara só corta baixo no seu backhand? Entre na bola curta e mude a zona.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-wawrinka-slice-curto/01.jpg",
+    "posts/2026-12-07/04-wawrinka-slice-curto/02.jpg",
+    "posts/2026-12-07/04-wawrinka-slice-curto/03.jpg",
+    "posts/2026-12-07/04-wawrinka-slice-curto/04.jpg",
+    "posts/2026-12-07/04-wawrinka-slice-curto/05.jpg",
+    "posts/2026-12-07/04-wawrinka-slice-curto/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Wawrinka. O cara só corta baixo no seu backhand? Entre na bola curta e mude a zona.'",
+    "Texto: slice curto é convite. O slicer quer você parado no fundo. Em destaque: entre.",
+    "Esquema da quadra: slice do rival quica curto no seu lado; você entra e bate cruzado.",
+    "Texto: quando usar. O slice quica antes da metade entre a linha de saque e a de fundo e você chega equilibrado.",
+    "Passo a passo: vá até a bola, controle e não força, abra a quadra. Evite quando o slice é fundo e rasteiro.",
+    "Pergunta final: quem é o rei do slice no seu clube? Marca SmartBall AI."
+   ],
+   "legenda": "O cara só corta baixo no seu backhand? Entre na bola curta e mude a zona.\n\nO slicer quer que você fique parado no fundo, tentando gerar força de uma bola sem peso. Slice curto é convite.\n\nGatilho: o slice quica antes da metade entre a linha de saque e a de fundo e você chega equilibrado. Vá até a bola, contato na frente, controle em vez de força, e abra a quadra.\n\nEvite quando o slice vem fundo e rasteiro, nos seus pés: primeiro neutralize e espere a curta.\n\nQuem é o rei do slice no seu clube? Marca ele aqui.\n\nFonte: Playbook SmartBall (Wawrinka, jogada 4, p. 145–146). Desenho didático, não é um ponto real.\n\n#tenis #wawrinka #taticadetenis #tenisbrasil #backhand #smartballai",
+   "quando": "2026-12-09T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Stan Wawrinka, jogada 4"
+  },
+  {
+   "id": "2026-12-09-05-robo-sem-parceiro",
+   "titulo": "Quer treinar às 7h e ninguém topa? Estamos montando um jeito.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-robo-sem-parceiro/01.jpg",
+    "posts/2026-12-07/05-robo-sem-parceiro/02.jpg",
+    "posts/2026-12-07/05-robo-sem-parceiro/03.jpg",
+    "posts/2026-12-07/05-robo-sem-parceiro/04.jpg",
+    "posts/2026-12-07/05-robo-sem-parceiro/05.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Treino sem parceiro. Quer treinar às 7h e ninguém topa? Estamos montando um jeito.'",
+    "Texto: sem parceiro, sem treino. Bater na parede não tem alvo nem contagem.",
+    "Texto: estamos montando um piloto de robô lançador em quadra parceira em São Paulo. Ainda não está em quadra.",
+    "Lista da ideia: você escolhe o golpe, o robô manda as bolas, você conta o que caiu no alvo.",
+    "Pergunta final: que horário você treinaria? Comente ROBO e o horário. Piloto em montagem, ainda não está em quadra."
+   ],
+   "legenda": "Quer treinar às 7h e ninguém topa? Estamos montando um jeito.\n\nO horário que você tem livre quase nunca é o do seu parceiro. E bater na parede não tem alvo nem contagem.\n\nEstamos montando um piloto de robô lançador em quadra parceira em São Paulo, para treinar com alvo e contagem no seu horário. Ainda não está em quadra, e ainda não temos data nem preço.\n\nQue horário você treinaria? Comente ROBO e o horário: é assim que medimos o interesse no piloto.\n\n#tenis #treinodetenis #tenisbrasil #tenissp #tenisamador #smartballai",
+   "quando": "2026-12-09T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "ROBO",
+   "fontes": "Piloto do robô SmartBall (em planejamento)"
+  },
+  {
+   "id": "2026-12-10-01-alcaraz-bola-curta",
+   "titulo": "Bola curta: você bate forte e volta para o fundo? Continue para a frente.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-alcaraz-bola-curta/01.jpg",
+    "posts/2026-12-07/01-alcaraz-bola-curta/02.jpg",
+    "posts/2026-12-07/01-alcaraz-bola-curta/03.jpg",
+    "posts/2026-12-07/01-alcaraz-bola-curta/04.jpg",
+    "posts/2026-12-07/01-alcaraz-bola-curta/05.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Tática do Alcaraz. Bola curta: você bate forte e volta para o fundo? Continue para a frente.'",
+    "Texto: o erro é recuar por hábito depois de atacar; o rival devolve defensivo. Em destaque: para a frente.",
+    "Esquema da quadra: bola curta do rival, você ataca cruzado numa zona grande e segue para perto da rede.",
+    "Passo a passo: reconheça cedo a bola curta, ataque uma zona grande, continue para a frente, simplifique. Evite quando a bola está funda.",
+    "Pergunta final: depois de atacar, você sobe ou volta? Marca SmartBall AI."
+   ],
+   "legenda": "Bola curta: você bate forte e volta para o fundo? Continue para a frente.\n\nRecuar por hábito devolve a vantagem que você acabou de criar: o rival devolve defensivo e você recebe a bola lá de trás.\n\nReconheça cedo a bola curta (é onde você faz contato andando para a frente), ataque uma zona grande, fundo e longe do rival, e continue dentro da quadra. Se a bola voltar, simplifique.\n\nEvite quando a bola ainda está funda ou quando você precisa bater correndo para trás.\n\nDepois de atacar, você sobe ou volta? Salve para o próximo jogo.\n\nFonte: Playbook SmartBall (Alcaraz, jogada 5, p. 198–199). Desenho didático, não é um ponto real.\n\n#tenis #alcaraz #taticadetenis #tenisbrasil #forehand #smartballai",
+   "quando": "2026-12-10T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Carlos Alcaraz, jogada 5"
+  },
+  {
+   "id": "2026-12-10-02-agassi-lingua-becker",
+   "titulo": "O saque do seu rival entrega o lado? O Agassi lia o do Becker pela língua.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-agassi-lingua-becker/01.jpg",
+    "posts/2026-12-07/02-agassi-lingua-becker/02.jpg",
+    "posts/2026-12-07/02-agassi-lingua-becker/03.jpg",
+    "posts/2026-12-07/02-agassi-lingua-becker/04.jpg",
+    "posts/2026-12-07/02-agassi-lingua-becker/05.jpg",
+    "posts/2026-12-07/02-agassi-lingua-becker/06.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Agassi x Becker. O saque do seu rival entrega o lado? O Agassi lia o do Becker pela língua.'",
+    "Texto: numa entrevista em 2017, Agassi contou que viu Becker pôr a ponta da língua para fora antes de jogar a bola para o saque.",
+    "Lista: língua no meio do lábio, saque no meio ou no corpo; no canto da boca, saque aberto.",
+    "Texto: o difícil era esconder que sabia; depois de 3 derrotas, Agassi venceu os 8 jogos seguintes. Em destaque: 8 seguidas.",
+    "Lista para o clube: olhe o lançamento da bola, anote 3 saques, use a leitura nos pontos grandes.",
+    "Pergunta final: qual tique do seu rival entrega o saque dele? Marca SmartBall AI."
+   ],
+   "legenda": "O saque do seu rival entrega o lado antes de sair? O Agassi lia o do Becker pela língua.\n\nNuma entrevista em 2017, Agassi contou que, estudando vídeos, viu o Becker pôr a ponta da língua para fora logo antes de jogar a bola. No meio do lábio, o saque ia no meio ou no corpo. No canto da boca, aberto.\n\nO difícil, disse ele, era esconder que sabia: usava a leitura nos pontos importantes. Depois de perder os 3 primeiros jogos para o Becker, venceu os 8 seguintes. Só contou o segredo depois de aposentado.\n\nNo clube: olhe o lançamento da bola, anote 3 saques e para onde foram, e use a leitura nos pontos grandes (proposta SmartBall).\n\nQual tique do seu rival entrega o saque dele? Envie para quem joga com você.\n\nFontes: entrevista de Agassi ao Unscriptd (2017), via Business Insider, Sportskeeda e The Independent.\n\n#tenis #agassi #historiadotenis #tenisbrasil #devolucao #smartballai",
+   "quando": "2026-12-10T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "SAQUE",
+   "fontes": "Business Insider: Agassi learned to beat Becker by watching his tongue (entrevista Unscriptd, 2017); Sportskeeda: Agassi on predicting Becker's serve; The Independent (via inkl): Agassi reveals he looked at Becker's tongue"
+  },
+  {
+   "id": "2026-12-10-03-tsitsipas-primeiro-voleio",
+   "titulo": "Seu primeiro voleio sai na rede ou volta fácil? Mire grande, como o Tsitsipas.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/01.jpg",
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/02.jpg",
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/03.jpg",
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/04.jpg",
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/05.jpg",
+    "posts/2026-12-07/03-tsitsipas-primeiro-voleio/06.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Exercício, voleio. Seu primeiro voleio sai na rede ou volta fácil? Mire grande, como o Tsitsipas.'",
+    "Texto: o primeiro voleio prepara; mande para o espaço grande, fundo e longe do rival. Em destaque: fundo.",
+    "Esquema da quadra: você perto da rede, voleio caindo na metade de trás da quadra, longe do rival.",
+    "Lista: saque e suba, parceiro devolve na sua direção, primeiro voleio no espaço grande.",
+    "Texto: voleio na rede ou curto não conta, só o fundo e longe. Em destaque: meta 7 de 10.",
+    "Pergunta final: quantos dos 10 foram fundos? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "Seu primeiro voleio sai na rede ou volta fácil? Mire grande, como o Tsitsipas.\n\nO primeiro voleio não precisa ganhar o ponto. Precisa ir para o espaço grande, fundo e longe do rival, para o segundo ser fácil.\n\nO teste: 10 subidas à rede. O parceiro devolve na sua direção e você manda o primeiro voleio para a metade de trás da quadra. Conta só o que cai fundo e longe dele. Meta para começar: 7 de 10.\n\nQuantos foram fundos? Salve para o próximo treino.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFonte: Playbook SmartBall (Tsitsipas, jogada 4, p. 264–265). Desenho didático.\n\n#tenis #tsitsipas #voleio #treinodetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-10T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "VOLEIO",
+   "fontes": "Playbook SmartBall, Stefanos Tsitsipas, jogada 4; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-10-04-sinner-lado-que-falha",
+   "titulo": "'O backhand dele é fraco.' E se hoje não for? Ataque o lado que está errando.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-sinner-lado-que-falha/01.jpg",
+    "posts/2026-12-07/04-sinner-lado-que-falha/02.jpg",
+    "posts/2026-12-07/04-sinner-lado-que-falha/03.jpg",
+    "posts/2026-12-07/04-sinner-lado-que-falha/04.jpg",
+    "posts/2026-12-07/04-sinner-lado-que-falha/05.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Tática do Sinner. O backhand dele é fraco. E se hoje não for? Ataque o lado que está errando.'",
+    "Texto: o erro é jogar contra a fama do rival, mesmo vendo o forehand dele errar.",
+    "Texto: na final do Australian Open 2025, Zverev fez 3 winners e 35 erros de forehand; Sinner venceu 6-3, 7-6, 6-3. Em destaque: 35.",
+    "Passo a passo: teste os dois lados cedo, escolha o problema de hoje, repita com margem, só troque quando ele resolver.",
+    "Pergunta final: qual lado fraco do seu rival é só fama? Marca SmartBall AI."
+   ],
+   "legenda": "'O backhand dele é fraco.' E se hoje não for? Ataque o lado que está errando.\n\nO erro comum é jogar o jogo inteiro contra a fama do rival, mesmo vendo o outro lado errar.\n\nNa final do Australian Open 2025, a análise da ATP mostra o Zverev com só 3 winners e 35 erros de forehand. O Sinner venceu por 6-3, 7-6, 6-3.\n\nTeste os dois lados cedo, escolha o que já entregou 3 ou 4 bolas ruins e repita com margem até ele resolver. Dois erros soltos não são padrão.\n\nQual 'lado fraco' do seu rival é só fama? Salve para o próximo jogo.\n\nFontes: Playbook SmartBall (Sinner, jogada 5, p. 215–216) e ATP Tour, Brain Game (26/1/2025).\n\n#tenis #sinner #taticadetenis #tenisbrasil #australianopen #smartballai",
+   "quando": "2026-12-10T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Jannik Sinner, jogada 5; ATP Tour, Brain Game: onde Sinner achou a vantagem na final do Australian Open; Bleacher Report: Sinner beats Zverev, 6-3 7-6(4) 6-3"
+  },
+  {
+   "id": "2026-12-10-05-segundo-saque-no-corpo",
+   "titulo": "Seu 2º saque é um presente para quem devolve? Mire o corpo.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-segundo-saque-no-corpo/01.jpg",
+    "posts/2026-12-07/05-segundo-saque-no-corpo/02.jpg",
+    "posts/2026-12-07/05-segundo-saque-no-corpo/03.jpg",
+    "posts/2026-12-07/05-segundo-saque-no-corpo/04.jpg",
+    "posts/2026-12-07/05-segundo-saque-no-corpo/05.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Segundo saque. Seu 2º saque é um presente para quem devolve? Mire o corpo.'",
+    "Texto: o erro é só pensar em não errar; a bola entra sem direção e o rival bate solto.",
+    "Texto: alvo no corpo, com rotação e margem; ele devolve preso. Em destaque: no quadril.",
+    "Passo a passo: escolha a zona do corpo, rotação e margem, espere a devolução presa, ataque o espaço na +1. Evite contra quem devolve recuado.",
+    "Pergunta final: para onde vai o seu segundo saque hoje? Marca SmartBall AI."
+   ],
+   "legenda": "Seu 2º saque é um presente para quem devolve? Mire o corpo.\n\nO erro comum: no segundo saque você só pensa em não errar, a bola entra sem direção e o devolvedor começa o ponto batendo solto.\n\nEscolha um alvo: o corpo, de preferência o quadril do lado do forehand dele, com rotação e margem. Sem espaço para abrir os braços, ele devolve preso e a +1 é sua.\n\nEvite quando ele devolve muito recuado e tem tempo de sair do corpo. Corpo é alvo, não saque sem intenção.\n\nPara onde vai o seu segundo saque hoje? Salve para o próximo jogo.\n\nFonte: Playbook SmartBall (Sinner, jogada 3, p. 211–212).\n\n#tenis #saque #taticadetenis #tenisbrasil #tenisamador #smartballai",
+   "quando": "2026-12-10T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "SAQUE",
+   "fontes": "Playbook SmartBall, Jannik Sinner, jogada 3"
   },
   {
    "id": "2026-12-14-01-federer-pancador-slice",
