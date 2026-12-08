@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:51:37+00:00",
+ "atualizado": "2026-12-08T00:57:26+00:00",
  "itens": [
   {
    "id": "2026-12-08-01-borg-rally-longo",
@@ -410,6 +410,278 @@
    "formato": "tatica",
    "palavra": "SAQUE",
    "fontes": "Playbook SmartBall, Jannik Sinner, jogada 3"
+  },
+  {
+   "id": "2026-12-11-01-guga-cruzada-paralela",
+   "titulo": "Você troca para a paralela cedo demais? Espere o rival acreditar na cruzada.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-guga-cruzada-paralela/01.jpg",
+    "posts/2026-12-07/01-guga-cruzada-paralela/02.jpg",
+    "posts/2026-12-07/01-guga-cruzada-paralela/03.jpg",
+    "posts/2026-12-07/01-guga-cruzada-paralela/04.jpg",
+    "posts/2026-12-07/01-guga-cruzada-paralela/05.jpg",
+    "posts/2026-12-07/01-guga-cruzada-paralela/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Guga. Você troca para a paralela cedo demais? Espere o rival acreditar na cruzada.'",
+    "Texto: repita, depois mude. Cruzadas fundas fazem o rival se antecipar e a paralela abre. Em destaque: 3 cruzadas.",
+    "Esquema da quadra: duas cruzadas para o mesmo canto e uma paralela para o lado vazio.",
+    "Texto: quando mudar. O rival recupera para a cruzada antes do seu contato e a bola chega na sua frente.",
+    "Passo a passo: cruzadas fundas, paralela com contato à frente, margem, prepare a próxima. Evite com bola baixa ou atrasada.",
+    "Pergunta final: você muda de direção por plano ou por ansiedade? Marca SmartBall AI."
+   ],
+   "legenda": "Você troca para a paralela cedo demais? Faça como o Guga: espere o rival acreditar na cruzada.\n\nDuas ou três cruzadas fundas fazem ele começar a voltar para a cruzada antes de você bater. É aí que a paralela abre.\n\nMude com contato à frente e margem para dentro da linha. Não mude porque cansou de repetir.\n\nEvite quando a bola chega baixa, funda, atrasada ou quando você está correndo: aí repetir a cruzada ainda é a melhor decisão.\n\nVocê muda de direção por plano ou por ansiedade? Salve para o próximo rally longo.\n\nFonte: Playbook SmartBall (Kuerten, jogada 2, p. 311–312). Desenho didático, não é um ponto real.\n\n#tenis #guga #taticadetenis #tenisbrasil #saibro #smartballai",
+   "quando": "2026-12-11T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Gustavo Kuerten, jogada 2"
+  },
+  {
+   "id": "2026-12-11-02-fonseca-next-gen-2024",
+   "titulo": "Perdeu o primeiro set e desanimou? O Fonseca perdeu o dele na final de Jeddah.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-fonseca-next-gen-2024/01.jpg",
+    "posts/2026-12-07/02-fonseca-next-gen-2024/02.jpg",
+    "posts/2026-12-07/02-fonseca-next-gen-2024/03.jpg",
+    "posts/2026-12-07/02-fonseca-next-gen-2024/04.jpg",
+    "posts/2026-12-07/02-fonseca-next-gen-2024/05.jpg",
+    "posts/2026-12-07/02-fonseca-next-gen-2024/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'João Fonseca, 2024. Perdeu o primeiro set e desanimou? O Fonseca perdeu o dele na final de Jeddah.'",
+    "Texto: no Next Gen ATP Finals 2024, Fonseca, 18 anos, ganhou os 5 jogos; na final perdeu o 1º set e virou. Em destaque: 5 de 5.",
+    "Placar da final: Fonseca 2, 4 (10), 4, 4; Tien 4, 3 (8), 0, 2. Sets de 4 games. 22/12/2024, Jeddah.",
+    "Texto: começou 2024 fora do top 700 e chegou a Jeddah como 145º. Em destaque: 145º.",
+    "Lista para o clube: placar não é sentença, mude uma coisa e não tudo, comece o 2º set pelo saque mais seguro.",
+    "Pergunta final: qual foi a sua maior virada? Marca SmartBall AI."
+   ],
+   "legenda": "Perdeu o primeiro set e desanimou? O Fonseca perdeu o dele na final de Jeddah.\n\nNo Next Gen ATP Finals 2024, João Fonseca, 18 anos, ganhou os 5 jogos da semana. Na final, em 22/12/2024, perdeu o 1º set para Learner Tien e virou: 2-4, 4-3, 4-0, 4-2 (no Next Gen, o set vai até 4 games).\n\nEle começou 2024 fora do top 700 e chegou a Jeddah como 145º do mundo. Saiu como o segundo campeão mais jovem da história do torneio.\n\nNo clube: perdeu o 1º set? Mude uma coisa, não tudo, e comece o 2º pelo seu saque mais seguro (proposta SmartBall).\n\nQual foi a sua maior virada? Envie para quem desanima depois do 1º set.\n\nFontes: ATP Tour (22/12/2024), Tennis Majors e Dawn.\n\n#tenis #joaofonseca #tenisbrasil #nextgen #historiadotenis #smartballai",
+   "quando": "2026-12-11T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "",
+   "fontes": "ATP Tour: Fonseca tops Tien to complete perfect Jeddah journey; Tennis Majors: Fonseca fights back against Tien; ATP Tour (es): ¿Sólo el principio para Fonseca?; Dawn: Fonseca follows Sinner as NextGen champion"
+  },
+  {
+   "id": "2026-12-11-03-sabr-segundo-saque",
+   "titulo": "O rival do clube só coloca o 2º saque? Roube o tempo dele, como o Federer.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-sabr-segundo-saque/01.jpg",
+    "posts/2026-12-07/03-sabr-segundo-saque/02.jpg",
+    "posts/2026-12-07/03-sabr-segundo-saque/03.jpg",
+    "posts/2026-12-07/03-sabr-segundo-saque/04.jpg",
+    "posts/2026-12-07/03-sabr-segundo-saque/05.jpg",
+    "posts/2026-12-07/03-sabr-segundo-saque/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Exercício, devolução. O rival do clube só coloca o 2º saque? Roube o tempo dele, como o Federer.'",
+    "Texto: em Cincinnati 2015, Federer avançava e devolvia o segundo saque dentro da quadra; chamaram de SABR. Em destaque: SABR.",
+    "Texto: sua versão é um passo à frente no segundo saque lento e devolução cedo e funda, no meio.",
+    "Lista: o parceiro saca 10 segundos saques lentos, você entra um passo e devolve fundo, conta as que passam da linha de saque.",
+    "Texto: devolução curta ou na rede não conta. Em destaque: meta 6 de 10.",
+    "Pergunta final: quantas das 10 foram fundas? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "O rival do clube só coloca o 2º saque? Roube o tempo dele, como o Federer.\n\nEm Cincinnati 2015, Federer passou a avançar durante o saque do rival e devolver o segundo saque já dentro da quadra. Chamaram de SABR, Sneak Attack By Roger. A ideia nasceu num treino com Benoît Paire.\n\nSua versão: um passo à frente no segundo saque lento e devolução cedo e funda, no meio. Não precisa colar na linha.\n\nO teste: o parceiro saca 10 segundos saques lentos; você entra um passo e devolve fundo. Conta a que cai depois da linha de saque. Meta para começar: 6 de 10.\n\nEvite com segundo saque de kick alto, saque muito rápido ou quando você chega atrasado.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFontes: Playbook SmartBall (Federer, jogada 1, p. 3–4), CBS/AP (2015) e Toronto Star (6/9/2015).\n\n#tenis #federer #devolucao #treinodetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-11T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "DEVOLUCAO",
+   "fontes": "Playbook SmartBall, Roger Federer, jogada 1 (SABR); CBS/AP: Federer and the SABR return (US Open 2015); Toronto Star: Sublime Federer adds new weapon to arsenal; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-11-04-nadal-fundo-depois-curta",
+   "titulo": "O paredão do clube corre em tudo? Fundo primeiro, curta depois.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/01.jpg",
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/02.jpg",
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/03.jpg",
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/04.jpg",
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/05.jpg",
+    "posts/2026-12-07/04-nadal-fundo-depois-curta/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Nadal. O paredão do clube corre em tudo? Fundo primeiro, curta depois.'",
+    "Texto: mude a distância, não a força; empurre o rival para trás e use a curta de dentro da quadra. Em destaque: fundo, frente.",
+    "Esquema da quadra: rival bem atrás da linha de fundo, você dentro da quadra, curta caindo perto da rede.",
+    "Texto: quando usar. Ele faz contato bem atrás da linha e você recebe bola confortável dentro da quadra.",
+    "Passo a passo: prenda fundo, entre junto com a curta, curta no espaço, prepare a próxima. Evite atrás da linha ou correndo.",
+    "Pergunta final: a sua curta é plano ou desespero? Marca SmartBall AI."
+   ],
+   "legenda": "O paredão do clube corre em tudo? Fundo primeiro, curta depois.\n\nBater mais forte não fura quem corre em tudo. Empurre ele para bem atrás da linha; quando você estiver dentro da quadra, puxe para a frente com a curta.\n\nGatilho: ele faz contato bem atrás da linha e você recebe uma bola confortável dentro da quadra, com tempo para tocar. Entre junto com a curta e prepare a próxima.\n\nEvite quando você está atrás da linha, correndo ou recebeu bola pesada: curta da defesa vira presente.\n\nA sua curta é plano ou desespero? Salve para o próximo jogo contra o paredão.\n\nFonte: Playbook SmartBall (Nadal, jogada 3, p. 24–25). Desenho didático, não é um ponto real.\n\n#tenis #nadal #taticadetenis #tenisbrasil #dropshot #smartballai",
+   "quando": "2026-12-11T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Rafael Nadal, jogada 3"
+  },
+  {
+   "id": "2026-12-11-05-robo-monte-o-treino",
+   "titulo": "1 hora com uma máquina de bolas: treinaria o quê? Ajude a montar o nosso piloto.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-robo-monte-o-treino/01.jpg",
+    "posts/2026-12-07/05-robo-monte-o-treino/02.jpg",
+    "posts/2026-12-07/05-robo-monte-o-treino/03.jpg",
+    "posts/2026-12-07/05-robo-monte-o-treino/04.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Piloto do robô. 1 hora com uma máquina de bolas: treinaria o quê? Ajude a montar o nosso piloto.'",
+    "Texto: um piloto de robô lançador em quadra parceira em São Paulo, com alvo e contagem. Ainda não está em quadra.",
+    "Lista de blocos: devolução, backhand, voleio e saque + 1.",
+    "Pergunta final: qual bloco você escolheria primeiro? Comente ROBO e o bloco. Piloto em montagem."
+   ],
+   "legenda": "Se você tivesse 1 hora com uma máquina de bolas, treinaria o quê? Ajude a montar o nosso piloto.\n\nEstamos montando um piloto de robô lançador em quadra parceira em São Paulo, para treinar com alvo e contagem. Ainda não está em quadra, e ainda não temos data nem preço.\n\nOs blocos que estamos pensando: devolução, backhand, voleio e saque + 1.\n\nQual você escolheria primeiro? Comente ROBO e o bloco: isso define o piloto.\n\n#tenis #treinodetenis #tenisbrasil #tenissp #tenisamador #smartballai",
+   "quando": "2026-12-11T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "ROBO",
+   "fontes": "Piloto do robô SmartBall (em planejamento)"
+  },
+  {
+   "id": "2026-12-12-01-fonseca-canhoto-diagonal",
+   "titulo": "Canhoto te prende no backhand? Aguente a diagonal.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/01.jpg",
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/02.jpg",
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/03.jpg",
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/04.jpg",
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/05.jpg",
+    "posts/2026-12-07/01-fonseca-canhoto-diagonal/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Capítulo Fonseca. Canhoto te prende no backhand? Aguente a diagonal.'",
+    "Texto: sobreviva, depois ataque; não fuja pela paralela cedo. Em destaque: diagonal.",
+    "Esquema da quadra: o canhoto cruza no seu backhand e você devolve cruzado e fundo.",
+    "Texto: quando sair da diagonal. Espere a bola mais curta ou central e entre com o forehand.",
+    "Passo a passo: cruzado fundo ou no meio, não encurte, entre na curta. Evite quando seu backhand cai curto.",
+    "Pergunta final: tem canhoto no seu clube que você não consegue ganhar? Marca SmartBall AI."
+   ],
+   "legenda": "Canhoto te prende no backhand? Aguente a diagonal.\n\nO erro comum é fugir pela paralela cedo demais. Primeiro mostre que a diagonal não te quebra: backhand cruzado fundo ou no meio, sem tentar provar nada.\n\nDepois de 2 ou 3 rallies com o mesmo desenho, espere a bola mais curta ou mais central e entre com o seu forehand.\n\nEvite quando seu backhand já está caindo curto: primeiro suba a bola e ganhe margem.\n\nTem canhoto no seu clube que você não consegue ganhar? Marca ele aqui.\n\nFonte: Playbook SmartBall (capítulo Fonseca, jogada 3, p. 296–297). Desenho didático, não é um ponto real.\n\n#tenis #joaofonseca #taticadetenis #tenisbrasil #backhand #smartballai",
+   "quando": "2026-12-12T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, João Fonseca, jogada 3"
+  },
+  {
+   "id": "2026-12-12-02-bia-roland-garros-2023",
+   "titulo": "Qual a sua meta no torneio do clube? A da Bia em Paris era a 3ª rodada.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-bia-roland-garros-2023/01.jpg",
+    "posts/2026-12-07/02-bia-roland-garros-2023/02.jpg",
+    "posts/2026-12-07/02-bia-roland-garros-2023/03.jpg",
+    "posts/2026-12-07/02-bia-roland-garros-2023/04.jpg",
+    "posts/2026-12-07/02-bia-roland-garros-2023/05.jpg",
+    "posts/2026-12-07/02-bia-roland-garros-2023/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Bia em Roland-Garros. Qual a sua meta no torneio do clube? A da Bia em Paris era a 3ª rodada.'",
+    "Texto: Bia nunca tinha passado da 2ª rodada de um Grand Slam; a primeira meta em 2023 era a 3ª rodada.",
+    "Texto: nas oitavas, venceu Sorribes Tormo em 3h51, o jogo mais longo do circuito feminino em 2023. Em destaque: 3h51.",
+    "Placar das quartas: Bia 3, 7 (7), 6; Jabeur 6, 6 (5), 1. Primeira brasileira numa semi de Grand Slam desde 1968.",
+    "Lista para o clube: escolha a próxima rodada como meta, tenha uma meta de jogo, bateu a meta escolha a próxima.",
+    "Pergunta final: qual é a sua meta no próximo torneio? Marca SmartBall AI."
+   ],
+   "legenda": "Qual a sua meta no torneio do clube? A da Bia em Roland-Garros era a 3ª rodada.\n\nBeatriz Haddad Maia chegou a Paris em 2023 sem nunca ter passado da 2ª rodada de um Grand Slam. Nas oitavas, venceu Sara Sorribes Tormo em 3h51, o jogo mais longo do circuito feminino naquele ano. Nas quartas, virou contra Ons Jabeur: 3-6, 7-6, 6-1.\n\nFoi a primeira brasileira numa semifinal de Grand Slam desde Maria Bueno, em 1968.\n\nNo clube: escolha a próxima rodada como meta, não o título, e tenha também uma meta de jogo (proposta SmartBall).\n\nQual é a sua meta no próximo torneio? Envie para quem vai jogar com você.\n\nFontes: WTA (6 e 7/6/2023), ESPN (7/6/2023) e Reuters via The Star (7/6/2023).\n\n#tenis #biahaddadmaia #rolandgarros #tenisbrasil #historiadotenis #smartballai",
+   "quando": "2026-12-12T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "",
+   "fontes": "WTA: Haddad Maia upsets Jabeur; first Brazilian in French Open semis in Open Era; WTA: Haddad Maia becomes first Brazilian in French Open quarters since 1968; The Star (Reuters): Haddad Maia's patience rewarded; ESPN: Haddad Maia upsets Jabeur"
+  },
+  {
+   "id": "2026-12-12-03-suba-a-bola-exercicio",
+   "titulo": "O rival bate solto na altura da cintura? Treine a bola que sobe.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-suba-a-bola-exercicio/01.jpg",
+    "posts/2026-12-07/03-suba-a-bola-exercicio/02.jpg",
+    "posts/2026-12-07/03-suba-a-bola-exercicio/03.jpg",
+    "posts/2026-12-07/03-suba-a-bola-exercicio/04.jpg",
+    "posts/2026-12-07/03-suba-a-bola-exercicio/05.jpg",
+    "posts/2026-12-07/03-suba-a-bola-exercicio/06.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Exercício, altura. O rival bate solto na altura da cintura? Treine a bola que sobe.'",
+    "Texto: mude a altura antes da direção; bola alta e pesada empurra o contato do rival para cima. Em destaque: altura.",
+    "Esquema da quadra: trajetória em arco alto caindo entre a linha de saque e a de fundo.",
+    "Lista: parceiro manda bola na cintura, você responde alto e com spin, conta as que caem fundas.",
+    "Texto: alta e curta não conta; cuidado com quem gosta de bola acima do ombro. Em destaque: meta 7 de 10.",
+    "Pergunta final: quantas das 10 caíram fundas? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "O rival bate solto na altura da cintura? Treine a bola que sobe.\n\nBola reta na cintura deixa ele bater solto. Uma bola mais alta e pesada empurra o contato dele para cima, e a resposta volta menor. Primeiro mude a altura, depois a direção.\n\nO teste: o parceiro manda 10 bolas na sua cintura e você responde alto, com spin, passando bem acima da rede. Conta a que cai depois da linha de saque dele. Meta para começar: 7 de 10.\n\nAlta e curta não conta. E contra quem adora bola acima do ombro, a altura vira presente.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFonte: Playbook SmartBall (Tsitsipas, jogada 2, p. 260–261). Desenho didático.\n\n#tenis #topspin #treinodetenis #tenisbrasil #tenisamador #smartballai",
+   "quando": "2026-12-12T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Stefanos Tsitsipas, jogada 2; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-12-04-alcaraz-jogue-atras",
+   "titulo": "Abriu o rival e ele chegou na bola mesmo assim? Jogue atrás dele.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-alcaraz-jogue-atras/01.jpg",
+    "posts/2026-12-07/04-alcaraz-jogue-atras/02.jpg",
+    "posts/2026-12-07/04-alcaraz-jogue-atras/03.jpg",
+    "posts/2026-12-07/04-alcaraz-jogue-atras/04.jpg",
+    "posts/2026-12-07/04-alcaraz-jogue-atras/05.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Alcaraz. Abriu o rival e ele chegou na bola mesmo assim? Jogue atrás dele.'",
+    "Texto: o erro é trocar de canto no automático; o rival já correu para lá. Em destaque: contrapé.",
+    "Esquema da quadra: rival correndo para o centro; a bola volta para o canto de onde ele está saindo.",
+    "Passo a passo: abra com margem, olhe o corpo dele, correu para o centro jogue atrás, ficou parado use o lado aberto.",
+    "Pergunta final: você já ganhou um ponto no contrapé de propósito? Marca SmartBall AI."
+   ],
+   "legenda": "Abriu o rival e ele chegou na bola mesmo assim? Jogue atrás dele.\n\nO erro comum: você abre o rival e já mira o canto oposto, mas ele já saiu correndo para lá e chega equilibrado.\n\nAbra com margem, olhe o corpo dele antes do próximo contato e jogue contra o movimento: se ele correu para o centro, a bola vai para o canto de onde ele está saindo. Se ele ficou parado, aí sim use o lado aberto.\n\nEvite quando a primeira bola não deslocou de verdade.\n\nVocê já ganhou um ponto no contrapé de propósito? Salve para o próximo jogo.\n\nFonte: Playbook SmartBall (Alcaraz, jogada 4, p. 196–197). Desenho didático, não é um ponto real.\n\n#tenis #alcaraz #taticadetenis #tenisbrasil #saibro #smartballai",
+   "quando": "2026-12-12T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Carlos Alcaraz, jogada 4"
+  },
+  {
+   "id": "2026-12-12-05-treino-com-placar",
+   "titulo": "Joga bem no treino e trava no jogo? Seu treino não tem 30–40.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-treino-com-placar/01.jpg",
+    "posts/2026-12-07/05-treino-com-placar/02.jpg",
+    "posts/2026-12-07/05-treino-com-placar/03.jpg",
+    "posts/2026-12-07/05-treino-com-placar/04.jpg",
+    "posts/2026-12-07/05-treino-com-placar/05.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Treino x jogo. Joga bem no treino e trava no jogo? Seu treino não tem 30–40.'",
+    "Texto: no treino nenhum ponto vale nada; no jogo o 30–40 parece outro esporte. Em destaque: 30–40.",
+    "Lista: escolha o placar que te trava, comece cada ponto nele, use a jogada do jogo, anote quantos ganhou.",
+    "Texto: o placar vira costume quando aparece no treino. Em destaque: meta 6 de 10.",
+    "Pergunta final: em qual placar você mais trava? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "Joga bem no treino e trava no jogo? Seu treino não tem 30–40.\n\nNo treino nenhum ponto vale nada, então você bate solto. No jogo, o 30–40 aparece e parece outro esporte.\n\nO teste: escolha o placar que te trava (30–40, 5–5, tie-break 5–5) e jogue 10 pontos começando nele, com a mesma jogada que você quer usar no jogo. Anote quantos ganhou. Meta para começar: 6 de 10.\n\nQuanto mais vezes o 30–40 aparece no treino, menos estranho ele fica no jogo.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nEm qual placar você mais trava?\n\nFonte: Playbook SmartBall (bloco 'Como usar', p. 19).\n\n#tenis #treinodetenis #mentalidade #tenisbrasil #tenisamador #smartballai",
+   "quando": "2026-12-12T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, bloco 'Como usar', p. 19; Exercício e meta: proposta SmartBall"
   },
   {
    "id": "2026-12-14-01-federer-pancador-slice",
