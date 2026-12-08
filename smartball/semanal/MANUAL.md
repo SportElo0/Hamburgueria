@@ -4,7 +4,7 @@ Este manual é a instrução completa para produzir o lote semanal de carrosséi
 
 ## Onde as coisas ficam
 
-- Código e referências: repositório GitHub `SportElo0/Hamburgueria`, branch `smartball`, pasta `smartball/semanal/` (este manual, `run.py`, `tenis_semanal/`, `referencia/` e `historico/`). `referencia/playbook_indice.json` tem as 95 jogadas dos 19 capítulos do playbook (página, gatilho, passos e frase); `referencia/calendario_s51.json` tem as 35 pautas de 14 a 20/12/2026.
+- Código e referências: repositório GitHub `SportElo0/Hamburgueria`, branch `smartball`, pasta `smartball/semanal/` (este manual, `run.py`, `tenis_semanal/`, `referencia/` e `historico/`). `referencia/playbook_indice.json` tem as 95 jogadas dos 19 capítulos do playbook (página, gatilho, passos e frase); `referencia/calendario_s51.json` tem as 35 pautas planejadas para 14 a 20/12/2026, que acabaram usadas de 8 a 13/12; `referencia/usados_s50.md` lista o que já foi ao ar ou está agendado.
 - Painel de postagem: `smartball/painel/` (projeto Vercel `smartball-painel`). Ele lê `smartball/social/agenda.json` e os JPEGs de `smartball/social/posts/`. Veja `smartball/README.md`.
 - Cada semana também vira um artifact próprio, "SmartBall AI · Carrosséis DD/MM/AAAA", com o índice visual, os posts editáveis e as imagens. A página central (hub, slug `05fee79e-1476-491c-9150-4db1b0f5dad8`) lista as semanas.
 - Quem posta é o painel, pela API do Instagram, e só os posts que o Tony aprovar lá. Você nunca aprova, nunca posta, nunca ativa automação e nunca manda mensagem para ninguém.
@@ -30,7 +30,7 @@ Grade por dia: tática, história, exercício, tática e, no 5º horário, dific
 
 1. A semana é a segunda-feira seguinte ao domingo de hoje, no fuso de São Paulo: `python3 run.py lote-init --segunda AAAA-MM-DD` (a data de amanhã).
 2. Veja `historico/AAAA-MM-DD.json` dessa semana. Se já tiver `artifact_slug`, retome: baixe os `*/post.json` desse artifact, coloque nos mesmos caminhos e rode `python3 run.py post PASTA` em cada um. Só produza o que faltar. Nunca crie um segundo artifact para a mesma semana nem duplique post.
-3. Semana de 14 a 20/12/2026: use as pautas de `referencia/calendario_s51.json`. Os 5 pilotos aprovados (T01, E1, D1, H2 e R1) já estão na agenda do painel (`smartball/social/agenda.json`, nas vagas segunda 1, 3 e 5 e terça 2 e 5): não refaça esses cinco, produza os outros 30. As capas do calendário foram escritas antes das regras do Passo 3: reescreva-as.
+3. Semana de 14 a 20/12/2026: as pautas de `referencia/calendario_s51.json` já foram usadas, na semana de 8 a 13/12 (lote `2026-12-07-smartball`, lista em `referencia/usados_s50.md`). Os 5 pilotos aprovados (T01, E1, D1, H2 e R1) já estão na agenda do painel (`smartball/social/agenda.json`, nas vagas segunda 1, 3 e 5 e terça 2 e 5): não refaça esses cinco. Crie pautas novas para as outras 30 vagas, sem repetir jogada, história ou exercício de `referencia/usados_s50.md` nem dos pilotos. Jogadas do playbook ainda não usadas estão em `referencia/playbook_indice.json`.
 
 ## Passo 2: pesquisar antes de escolher as pautas
 
