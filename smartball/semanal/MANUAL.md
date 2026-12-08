@@ -19,7 +19,7 @@ Distribuição da semana (meta, ajustável pela qualidade dos temas):
 - 7 histórias verificadas de jogadores e partidas (`historia`);
 - 4 dificuldades comuns do amador (`tatica`, com `smartball.categoria` = "dificuldade");
 - 3 desafios de treino com interesse pelo robô (`treino`, `smartball.categoria` = "robo").
-Grade por dia: tática, história, exercício, tática e, no 5º horário, dificuldade ou robô. Horários sugeridos (hipótese): 07:30, 11:30, 13:30, 18:30 e 21:00.
+Grade por dia: tática, história, exercício, tática e, no 5º horário, dificuldade ou robô. Horários (hipótese, pesquisa de 7/12/2026): 07:00, 12:00, 18:00, 20:00 e 21:30, na ordem dos 5 posts do dia. Conferir no Insights depois de 4 a 6 semanas.
 
 ## Passo 0: preparar o ambiente
 

@@ -16,7 +16,7 @@ from pathlib import Path
 
 from PIL import Image
 
-HORARIOS = {1: "07:30", 2: "11:30", 3: "13:30", 4: "18:30", 5: "21:00"}  # hipótese de teste, ajustar pelos dados
+HORARIOS = {1: "07:00", 2: "12:00", 3: "18:00", 4: "20:00", 5: "21:30"}  # pesquisa de 7/12/2026 (Opinion Box, Buffer, Sprout); conferir no Insights depois de 4 a 6 semanas
 LIMITE_LEGENDA = 2200
 LIMITE_CARROSSEL = 10
 
