@@ -1,6 +1,144 @@
 {
- "atualizado": "2026-12-08T00:30:02+00:00",
+ "atualizado": "2026-12-08T00:45:55+00:00",
  "itens": [
+  {
+   "id": "2026-12-08-01-borg-rally-longo",
+   "titulo": "Aquele cara da academia que devolve tudo? Use a paciência do Borg.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-borg-rally-longo/01.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/02.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/03.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/04.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/05.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/06.jpg",
+    "posts/2026-12-07/01-borg-rally-longo/07.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Borg. Aquele cara da academia que devolve tudo? Use a paciência do Borg.' Bola lima e trajetória tracejada.",
+    "Texto: rally longo não é rally passivo. Borg repetia altura, spin e profundidade. Em destaque: mais uma.",
+    "Esquema da quadra vista de cima: você no fundo de baixo, três trajetórias cruzadas e fundas até o canto do rival. Rótulo: esquema didático.",
+    "Texto: quando usar. O rally passou de 6 a 8 bolas, ninguém saiu do lugar e não veio bola curta. Não mate o ponto.",
+    "Passo a passo: suba a margem, escolha uma diagonal, peça mais uma, ataque só a curta. Evite quando sua bola cai curta.",
+    "Texto: Roland-Garros, final de 1978. Borg e Vilas jogaram um ponto de 2 minutos e 20 segundos; Borg venceu por 6-1, 6-1, 6-3.",
+    "Pergunta final: quantas bolas teve o seu rally mais longo? Marca SmartBall AI e convite para salvar."
+   ],
+   "legenda": "Aquele cara da academia que devolve tudo? Use a paciência do Borg: rally longo não é rally passivo.\n\nRepita altura, spin e profundidade na mesma diagonal. Quem tem que arriscar é ele.\n\nGatilho: o rally passou de 6 a 8 bolas, ninguém saiu do lugar e você não recebeu bola curta. Só mude de direção quando vier a curta clara.\n\nEvite quando a sua bola está caindo curta e ele já entrou na quadra: aí consistência vira convite para ataque.\n\nNa final de Roland-Garros de 1978, Borg e Vilas jogaram um ponto de 2 minutos e 20 segundos. Borg venceu por 6-1, 6-1, 6-3.\n\nQuantas bolas teve o seu rally mais longo?\n\nFontes: Playbook SmartBall (Borg, jogada 3, p. 92–93) e Roland-Garros (site oficial). Desenho didático, não é um ponto real.\n\n#tenis #borg #taticadetenis #tenisbrasil #saibro #smartballai",
+   "quando": "2026-12-08T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Björn Borg, jogada 3; Roland-Garros: 'Un jour, un point culte : l'échange de 2'20'' de Borg et Vilas'; Wikipedia: 1978 French Open – Men's singles"
+  },
+  {
+   "id": "2026-12-08-02-federer-estreia-brasil",
+   "titulo": "Perdeu a estreia no torneio do clube? O Federer também perdeu a dele no Brasil.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-federer-estreia-brasil/01.jpg",
+    "posts/2026-12-07/02-federer-estreia-brasil/02.jpg",
+    "posts/2026-12-07/02-federer-estreia-brasil/03.jpg",
+    "posts/2026-12-07/02-federer-estreia-brasil/04.jpg",
+    "posts/2026-12-07/02-federer-estreia-brasil/05.jpg",
+    "posts/2026-12-07/02-federer-estreia-brasil/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Federer no Brasil, 2012. Perdeu a estreia no torneio do clube? O Federer também perdeu a dele no Brasil.'",
+    "Texto: 6 de dezembro de 2012, Ibirapuera. Federer, então nº 2 do mundo, perdeu uma exibição para Thomaz Bellucci. Em destaque: 7-5, 3-6, 6-4.",
+    "Placar: Bellucci 7, 3, 6; Federer 5, 6, 4. Selo: exibição, sem pontos no ranking. Quadra dura coberta no Ginásio do Ibirapuera.",
+    "Texto: no mesmo evento, Federer venceu Jo-Wilfried Tsonga por 7-6, 6-4.",
+    "Lista: anote uma coisa que funcionou, uma que não funcionou e comece o próximo jogo pela que funcionou.",
+    "Pergunta final: como foi a sua última estreia? Marca SmartBall AI e convite para enviar a quem estava no Ibirapuera."
+   ],
+   "legenda": "Perdeu a estreia no torneio do clube? O Federer também perdeu a dele no Brasil.\n\nEm 6/12/2012, na primeira vinda ao país, ele jogou uma exibição no Ginásio do Ibirapuera contra Thomaz Bellucci. Placar: 7-5, 3-6, 6-4 para o brasileiro.\n\nEra exibição, sem pontos no ranking. No mesmo evento, Federer voltou à quadra e venceu Jo-Wilfried Tsonga por 7-6, 6-4.\n\nNo clube: perdeu a estreia? Anote uma coisa que funcionou e uma que não funcionou, e comece o próximo jogo pela que funcionou (proposta SmartBall).\n\nComo foi a sua última estreia? Envie para quem estava no Ibirapuera.\n\nFontes: Jornal de Brasília (7/12/2012 e 8/12/2012) e Sports Illustrated (7/12/2012).\n\n#tenis #federer #bellucci #tenisbrasil #historiadotenis #smartballai",
+   "quando": "2026-12-08T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "",
+   "fontes": "Jornal de Brasília: Roger Federer é derrotado por Thomaz Bellucci na sua estreia no Brasil; Sports Illustrated: Daily Bagel (Federer x Bellucci, quadra dura coberta em São Paulo); Sportskeeda/IANS: Federer loses to Bellucci in Brazilian debut; Jornal de Brasília: Federer dá o seu show, vence Tsonga"
+  },
+  {
+   "id": "2026-12-08-03-delpotro-backhand-slice",
+   "titulo": "Seu rival manda tudo no seu backhand? Treine a bola-ponte do Del Potro.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-delpotro-backhand-slice/01.jpg",
+    "posts/2026-12-07/03-delpotro-backhand-slice/02.jpg",
+    "posts/2026-12-07/03-delpotro-backhand-slice/03.jpg",
+    "posts/2026-12-07/03-delpotro-backhand-slice/04.jpg",
+    "posts/2026-12-07/03-delpotro-backhand-slice/05.jpg",
+    "posts/2026-12-07/03-delpotro-backhand-slice/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Exercício, backhand. Seu rival manda tudo no seu backhand? Treine a bola-ponte do Del Potro.'",
+    "Texto: compre tempo, não risco. Depois das cirurgias no punho, Del Potro usou o slice baixo como solução. Em destaque: slice baixo.",
+    "Esquema da quadra vista de cima: você no lado do backhand, slice baixo caindo entre a linha de saque e a de fundo do rival.",
+    "Lista: o parceiro manda 10 no seu backhand, você responde só com slice, conta as que caem no alvo.",
+    "Texto: slice curto não conta, só a bola baixa e funda. Em destaque: meta 7 de 10.",
+    "Pergunta final: quantas das 10 caíram no alvo? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "Seu rival manda tudo no seu backhand? Treine a bola-ponte do Del Potro.\n\nDepois das cirurgias no punho, ele usou o slice baixo para proteger o backhand, mudar o ritmo e esperar a bola do forehand. Compre tempo, não risco.\n\nO teste: o parceiro manda 10 bolas no seu backhand e você responde só com slice baixo. Conta a bola que passa a rede e cai entre a linha de saque e a de fundo. Meta para começar: 7 de 10.\n\nSlice que flutua ou cai curto não conta: vira convite para ataque.\n\nQuantas das 10 caíram no alvo? Salve para o próximo treino.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFonte: Playbook SmartBall (Del Potro, jogada 3, p. 160–161). Desenho didático.\n\n#tenis #delpotro #backhand #treinodetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-08T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Juan Martín del Potro, jogada 3; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-08-04-mcenroe-tres-games",
+   "titulo": "Entra no jogo do clube com o plano pronto? Leia o rival nos 3 primeiros games.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-mcenroe-tres-games/01.jpg",
+    "posts/2026-12-07/04-mcenroe-tres-games/02.jpg",
+    "posts/2026-12-07/04-mcenroe-tres-games/03.jpg",
+    "posts/2026-12-07/04-mcenroe-tres-games/04.jpg",
+    "posts/2026-12-07/04-mcenroe-tres-games/05.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Capítulo McEnroe. Entra no jogo do clube com o plano pronto? Leia o rival nos 3 primeiros games.'",
+    "Texto: três games para ler o rival. Você compete, mas observa antes de escolher a jogada. Em destaque: 3 games.",
+    "Lista: game 1, onde ele devolve; game 2, onde ele quebra; game 3, o que faz sob pressão.",
+    "Texto: depois do 3º game, escolha uma jogada e repita. Cuidado: ler não é jogar sem vontade.",
+    "Pergunta final: no último jogo, você leu o rival ou jogou no automático? Marca SmartBall AI."
+   ],
+   "legenda": "Entra no jogo do clube com o plano pronto? Leia o rival nos 3 primeiros games.\n\nUma pergunta por game. Game 1: onde ele devolve? Game 2: onde ele quebra? Game 3: o que faz sob pressão?\n\nDepois do 3º game, as respostas escolhem a jogada que você vai repetir. Pare de jogar contra o rival que você imaginou no aquecimento.\n\nCuidado: ler não é jogar sem vontade. Você continua competindo, só observa dentro de jogadas seguras.\n\nNo último jogo, você leu o rival ou jogou no automático? Salve antes do próximo jogo.\n\nFonte: Playbook SmartBall (capítulo McEnroe, jogada 4, p. 111–112).\n\n#tenis #mcenroe #taticadetenis #tenisbrasil #tenisamador #smartballai",
+   "quando": "2026-12-08T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, John McEnroe, jogada 4"
+  },
+  {
+   "id": "2026-12-08-05-trava-no-30-40",
+   "titulo": "Você trava no 30–40 no jogo do clube? Faça estes 3 passos.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-trava-no-30-40/01.jpg",
+    "posts/2026-12-07/05-trava-no-30-40/02.jpg",
+    "posts/2026-12-07/05-trava-no-30-40/03.jpg",
+    "posts/2026-12-07/05-trava-no-30-40/04.jpg",
+    "posts/2026-12-07/05-trava-no-30-40/05.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Ponto importante. Você trava no 30–40 no jogo do clube? Faça estes 3 passos.'",
+    "Texto: no ponto grande você muda tudo e entra uma jogada que nunca treinou. Em destaque: 30–40.",
+    "Lista: o rival ainda faz o mesmo? Escolha o que já funcionou. Primeira bola em alvo grande.",
+    "Texto: Federer em Wimbledon 2019 continuou indo à rede sob pressão; salvou break points com smash e voleio. Em destaque: 25 de 33 pontos ganhos na rede.",
+    "Pergunta final: em qual placar você trava? Marca SmartBall AI e convite para salvar."
+   ],
+   "legenda": "Você trava no 30–40 no jogo do clube? Faça estes 3 passos.\n\nO erro comum: no ponto grande, o que funcionou o jogo inteiro sai da cabeça e entra uma jogada nova.\n\n1. Confira se o rival ainda faz o mesmo.\n2. Escolha a direção que já funcionou.\n3. Primeira bola em alvo grande: ponto importante não é hora de mirar a linha.\n\nNa semifinal de Wimbledon 2019 contra Nadal, Federer, pressionado no começo do 2º set, continuou indo à rede: salvou um break point com smash e o outro com voleio de backhand. No jogo, ganhou 25 dos 33 pontos na rede.\n\nEm qual placar você trava? Salve para o próximo ponto grande.\n\nFontes: Playbook SmartBall (p. 13), ATP Tour (12/7/2019) e AP via Chicago Sun-Times (12/7/2019).\n\n#tenis #federer #taticadetenis #tenisbrasil #mentalidade #smartballai",
+   "quando": "2026-12-08T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, pressão (Federer), p. 13; ATP Tour: Federer Beats Nadal, Sets Sights On Ninth Wimbledon Title; Chicago Sun-Times (AP): Federer bests Nadal at Wimbledon"
+  },
   {
    "id": "2026-12-14-01-federer-pancador-slice",
    "titulo": "Aquele cara do clube que só bate forte? Use a tática do Federer.",
