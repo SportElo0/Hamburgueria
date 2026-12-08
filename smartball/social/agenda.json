@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:57:26+00:00",
+ "atualizado": "2026-12-08T00:59:58+00:00",
  "itens": [
   {
    "id": "2026-12-08-01-borg-rally-longo",
@@ -682,6 +682,146 @@
    "formato": "tatica",
    "palavra": "TATICA",
    "fontes": "Playbook SmartBall, bloco 'Como usar', p. 19; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-13-01-guga-nao-recue",
+   "titulo": "O paredão te manda para a cerca? Não entregue a linha.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/01-guga-nao-recue/01.jpg",
+    "posts/2026-12-07/01-guga-nao-recue/02.jpg",
+    "posts/2026-12-07/01-guga-nao-recue/03.jpg",
+    "posts/2026-12-07/01-guga-nao-recue/04.jpg",
+    "posts/2026-12-07/01-guga-nao-recue/05.jpg",
+    "posts/2026-12-07/01-guga-nao-recue/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Guga. O paredão te manda para a cerca? Não entregue a linha.'",
+    "Texto: você recua sozinho; o paredão manda bola alta e espera você dar dois passos para trás. Em destaque: cerca.",
+    "Texto: quando segurar a posição. A bola quica dentro ou perto da linha de base e você recua mesmo tendo tempo.",
+    "Passo a passo: não recue antes do quique, ganhe meio metro, agressivo não é winner, não devolva o terreno.",
+    "Texto: evite com bola realmente funda, alta na sua zona ruim ou desequilibrado. Não recue por hábito.",
+    "Pergunta final: tem paredão no seu clube? Marca SmartBall AI."
+   ],
+   "legenda": "O paredão te manda para a cerca? Não entregue a linha.\n\nEle manda bola alta e média e espera você dar dois passos para trás. Rally a rally, você vai parar na cerca e ele controla a quadra sem bater forte.\n\nGatilho: a bola quica dentro ou perto da linha de base e você está recuando mesmo tendo tempo. Não decida recuar antes do quique, ganhe meio metro e fique nele. Agressivo aqui não é winner: é tirar tempo dele pegando a bola mais cedo.\n\nEvite com bola realmente funda, muito alta na sua zona ruim ou quando você está desequilibrado.\n\nTem paredão no seu clube? Marca ele aqui.\n\nFonte: Playbook SmartBall (Kuerten, jogada 5, p. 317–318).\n\n#tenis #guga #taticadetenis #tenisbrasil #saibro #smartballai",
+   "quando": "2026-12-13T07:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Gustavo Kuerten, jogada 5"
+  },
+  {
+   "id": "2026-12-13-02-djokovic-federer-us-open-2011",
+   "titulo": "Já perdeu com 5-3 e 40-15 sacando? O Federer também.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/01.jpg",
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/02.jpg",
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/03.jpg",
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/04.jpg",
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/05.jpg",
+    "posts/2026-12-07/02-djokovic-federer-us-open-2011/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'US Open 2011. Já perdeu com 5-3 e 40-15 sacando? O Federer também.'",
+    "Texto: semifinal do US Open 2011, Federer sacou em 5-3 e 40-15 no 5º set. Em destaque: 40-15.",
+    "Texto: no primeiro match point, winner de forehand cruzado do Djokovic; no segundo, o forehand de Federer bateu na fita e saiu.",
+    "Placar: Djokovic 6 (7), 4, 6, 6, 7; Federer 7 (9), 6, 3, 2, 5. 10/9/2011, Nova York, 3h51.",
+    "Lista para o clube: o próximo game é outro jogo, rotina completa entre os pontos, próximo ponto com margem.",
+    "Pergunta final: qual foi a chance que você deixou escapar? Marca SmartBall AI."
+   ],
+   "legenda": "Já perdeu com 5-3 e 40-15 sacando? O Federer também.\n\nSemifinal do US Open 2011: Federer venceu os dois primeiros sets e, no 5º, sacou em 5-3 e 40-15. No primeiro match point, Djokovic devolveu com um winner de forehand cruzado. No segundo, o forehand de Federer bateu na fita e saiu. Depois veio uma dupla falta.\n\nDjokovic ganhou os quatro últimos games: 6-7, 4-6, 6-3, 6-2, 7-5, em 3h51.\n\nNo clube (proposta SmartBall): perdeu a chance? O próximo game é outro jogo. Rotina completa entre os pontos e próximo ponto com margem.\n\nQual foi a chance que você deixou escapar? Envie para quem ainda pensa naquele jogo.\n\nFontes: tennis.com, Sky Sports, Time e Sports Illustrated (setembro de 2011).\n\n#tenis #federer #djokovic #usopen #historiadotenis #tenisbrasil #smartballai",
+   "quando": "2026-12-13T12:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "historia",
+   "palavra": "",
+   "fontes": "tennis.com: Federer says Djokovic's winner on match point was lucky; Sky Sports: Djokovic ends Fed challenge; Sports Illustrated: Bold play pays off for Djokovic in comeback; Time: Djokovic survived two straight match points"
+  },
+  {
+   "id": "2026-12-13-03-segundo-saque-rotina",
+   "titulo": "Errou o primeiro e o segundo sai empurrado? Recomece a rotina.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/03-segundo-saque-rotina/01.jpg",
+    "posts/2026-12-07/03-segundo-saque-rotina/02.jpg",
+    "posts/2026-12-07/03-segundo-saque-rotina/03.jpg",
+    "posts/2026-12-07/03-segundo-saque-rotina/04.jpg",
+    "posts/2026-12-07/03-segundo-saque-rotina/05.jpg",
+    "posts/2026-12-07/03-segundo-saque-rotina/06.jpg"
+   ],
+   "alt": [
+    "Capa azul de quadra rápida: 'Exercício, 2º saque. Errou o primeiro e o segundo sai empurrado? Recomece a rotina.'",
+    "Texto: em 2019 Zverev foi o último do circuito em pontos ganhos no 2º saque; mudou o lançamento; em 2026 é o 3º. Em destaque: 44,3%.",
+    "Texto: o erro do clube é mudar tudo depois do primeiro saque; a ideia é repetir uma rotina.",
+    "Lista: 20 segundos saques, rotina completa, alvo no corpo ou backhand, braço solto, conte os que entram.",
+    "Texto: saque empurrado não conta; técnica se treina fora do jogo. Em destaque: meta 16 de 20.",
+    "Pergunta final: quantos dos 20 entraram com a rotina completa? Proposta SmartBall, revise com o professor. Marca SmartBall AI."
+   ],
+   "legenda": "Errou o primeiro saque e o segundo sai empurrado? Recomece a rotina.\n\nEm 2019, Zverev foi o último do circuito em pontos ganhos com o 2º saque (44,3%). Ele mudou o lançamento da bola e buscou um segundo saque mais consistente. Em 2026, é o 3º do circuito.\n\nA ideia não é copiar a técnica dele. É ter uma rotina e repetir depois do erro, em vez de acelerar e empurrar.\n\nO teste: 20 segundos saques, rotina completa em cada um (mesmos quiques, respiração e lançamento), alvo no corpo ou no backhand, braço solto. Saque empurrado não conta. Meta para começar: 16 de 20.\n\nExercício, contagem e meta são proposta SmartBall: revise com o seu professor.\n\nFontes: ATP Tour (Beyond The Numbers, 28/8/2026 e 24/2/2025) e Playbook SmartBall (Zverev, jogada 3, p. 245–246).\n\n#tenis #zverev #saque #treinodetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-13T18:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "treino",
+   "palavra": "SAQUE",
+   "fontes": "ATP Tour: Inside Zverev's jaw-dropping second-serve surge (Infosys ATP Beyond The Numbers); ATP Tour: El secreto del juego de Zverev, a la vista de todos; Playbook SmartBall, Alexander Zverev, jogada 3; Exercício e meta: proposta SmartBall"
+  },
+  {
+   "id": "2026-12-13-04-nadal-repita-a-altura",
+   "titulo": "Achou o backhand fraco dele? Repita antes de mudar.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/04-nadal-repita-a-altura/01.jpg",
+    "posts/2026-12-07/04-nadal-repita-a-altura/02.jpg",
+    "posts/2026-12-07/04-nadal-repita-a-altura/03.jpg",
+    "posts/2026-12-07/04-nadal-repita-a-altura/04.jpg",
+    "posts/2026-12-07/04-nadal-repita-a-altura/05.jpg",
+    "posts/2026-12-07/04-nadal-repita-a-altura/06.jpg"
+   ],
+   "alt": [
+    "Capa laranja de saibro: 'Tática do Nadal. Achou o backhand fraco dele? Repita antes de mudar.'",
+    "Texto: o erro comum é mudar depois da primeira bola boa; repita enquanto ainda incomoda. Em destaque: repita.",
+    "Esquema da quadra: forehand de dentro para fora, alto e pesado, no backhand do rival destro, duas vezes.",
+    "Texto: a bola que libera o ataque. Duas respostas seguidas do backhand chegam curtas ou altas; aí ataque o espaço.",
+    "Passo a passo: altura e profundidade, repita enquanto incomoda, reconheça a resposta curta, ataque o espaço.",
+    "Pergunta final: quantas bolas você manda no ponto fraco antes de mudar? Marca SmartBall AI."
+   ],
+   "legenda": "Achou o backhand fraco dele e mudou cedo demais? Repita, como o Nadal.\n\nO backhand do rival sofre com bola alta, você manda uma boa e já muda de direção. O ponto volta ao neutro. Repita enquanto ainda incomoda.\n\nGatilho: duas respostas seguidas do backhand chegam mais altas, curtas ou sem profundidade, e ele começa a defender de trás. Aí ataque o espaço com o seu golpe forte.\n\nCanhoto como o Nadal faz isso na cruzada. Destro: forehand de dentro para fora ou na paralela.\n\nEvite quando o backhand dele está confortável com altura ou quando ele começa a entrar cedo na bola.\n\nQuantas bolas você manda no ponto fraco antes de mudar?\n\nFonte: Playbook SmartBall (Nadal, jogada 1, p. 20–21). Desenho didático, não é um ponto real.\n\n#tenis #nadal #taticadetenis #tenisbrasil #forehand #smartballai",
+   "quando": "2026-12-13T20:00:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "Playbook SmartBall, Rafael Nadal, jogada 1"
+  },
+  {
+   "id": "2026-12-13-05-borg-mude-uma-peca",
+   "titulo": "Seu jogo de sempre não funciona hoje? Mude uma peça.",
+   "tipo": "carrossel",
+   "arquivos": [
+    "posts/2026-12-07/05-borg-mude-uma-peca/01.jpg",
+    "posts/2026-12-07/05-borg-mude-uma-peca/02.jpg",
+    "posts/2026-12-07/05-borg-mude-uma-peca/03.jpg",
+    "posts/2026-12-07/05-borg-mude-uma-peca/04.jpg",
+    "posts/2026-12-07/05-borg-mude-uma-peca/05.jpg",
+    "posts/2026-12-07/05-borg-mude-uma-peca/06.jpg"
+   ],
+   "alt": [
+    "Capa verde de grama: 'Tática do Borg. Seu jogo de sempre não funciona hoje? Mude uma peça.'",
+    "Texto: Borg era de fundo, treinou duas semanas de saque-e-voleio antes de Wimbledon 1976 e ganhou sem perder set. Em destaque: 0 sets.",
+    "Texto: ele não virou voleador; trocou uma peça. Mantenha sua melhor primeira bola e mude só a continuação.",
+    "Texto: quando trocar. Depois de 2 ou 3 games, seu padrão entra mas não cria vantagem.",
+    "Passo a passo do Plano B: preserve a bola 1, mude a continuação, use pouco, volte ao Plano A. Evite golpe que não domina.",
+    "Pergunta final: qual peça você mudaria no seu jogo? Marca SmartBall AI."
+   ],
+   "legenda": "Seu jogo de sempre não funciona hoje? Mude uma peça, como o Borg.\n\nBorg era jogador de fundo e ainda não tinha brilhado na grama. Antes de Wimbledon 1976, treinou duas semanas de saque-e-voleio e ganhou o título aos 20 anos, sem perder um set.\n\nEle não virou voleador. Trocou uma peça do padrão. No clube: mantenha a sua melhor primeira bola e mude só a continuação. Use poucas vezes primeiro e, quando abrir espaço, volte ao Plano A.\n\nGatilho: depois de 2 ou 3 games, seu padrão entra, mas não cria bola curta nem deslocamento. Evite mudar para um golpe que você não domina.\n\nQual peça você mudaria no seu jogo?\n\nFontes: ATP Tour (biografia de Björn Borg; 'Borg begins his dynasty', 10/7/2026) e Playbook SmartBall (Borg, jogada 4, p. 94–95).\n\n#tenis #borg #wimbledon #taticadetenis #tenisbrasil #smartballai",
+   "quando": "2026-12-13T21:30:00-03:00",
+   "ia": false,
+   "semana": "2026-12-07",
+   "formato": "tatica",
+   "palavra": "TATICA",
+   "fontes": "ATP Tour: Björn Borg, biografia; ATP Tour: Borg begins his dynasty! 50 years since Swede's first Wimbledon triumph; Playbook SmartBall, Björn Borg, jogada 4"
   },
   {
    "id": "2026-12-14-01-federer-pancador-slice",
