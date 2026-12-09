@@ -8,14 +8,18 @@ export const runtime = 'nodejs';
 export const maxDuration = 60;
 
 /**
- * The agenda's publisher, called every ~10 minutes by a scheduler (cron-job.org).
+ * The agenda's publisher. A pg_cron job in the panel's own Supabase calls it every 5 minutes (see README,
+ * "Agendador"); cron-job.org can still call it too.
  * It only publishes posts someone already approved whose time has come, and each post is claimed before it is sent,
- * so calling it more often can never post twice. With PUBLICADOR_SECRET set (CRON_SECRET also works), the call must
- * carry `Authorization: Bearer …`;
- * without it, the route is open but runs at most once a minute.
+ * so calling it more often can never post twice. The call must carry `Authorization: Bearer …` with either
+ * PUBLICADOR_SECRET (or CRON_SECRET) from Vercel, or the scheduler's key kept in the database
+ * (instagram/chave-agendador.json, made by the database itself, so no person ever copies it).
+ * With neither set, the route is open but runs at most once a minute.
  */
 export async function GET(request: NextRequest) {
   const secret = (process.env.PUBLICADOR_SECRET || process.env.CRON_SECRET || '').trim();
+  const chave = (await storage().readJSON<{ chave?: string }>('instagram/chave-agendador.json'))?.data.chave?.trim() ?? '';
+  if (chave.length >= 32 && iguais(tokenOf(request), chave)) return publicar(request);
   if (secret) {
     // Accepts "Bearer <secret>" (any case) or the bare secret, so a small slip in the scheduler's form still works.
     const header = (request.headers.get('authorization') ?? '').trim();
@@ -38,6 +42,21 @@ export async function GET(request: NextRequest) {
       return new NextResponse(`Não autorizado: ${motivo}.`, { status: 401 });
     }
   }
+  return publicar(request);
+}
+
+/** The token after "Bearer " (any case), or the bare header. */
+function tokenOf(request: NextRequest): string {
+  return (request.headers.get('authorization') ?? '').trim().replace(/^bearer\s+/i, '').trim();
+}
+
+function iguais(a: string, b: string): boolean {
+  const x = Buffer.from(a);
+  const y = Buffer.from(b);
+  return x.length === y.length && timingSafeEqual(x, y);
+}
+
+async function publicar(request: NextRequest) {
   const now = Date.now();
   const doc = await storage().readJSON<{ at: number }>('instagram/ultimo-tick.json');
   if (doc && now - doc.data.at < 60_000) return NextResponse.json({ skipped: 'chamado-ha-menos-de-1-minuto' }, { headers: { 'Cache-Control': 'no-store' } });

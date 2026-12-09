@@ -30,14 +30,15 @@ Nada sai sem aprovação. "Voltar para aprovar" desfaz o agendamento enquanto o 
 
 Depois de colocar ou trocar variáveis, publique de novo (Redeploy).
 
-## Publicador a cada 10 minutos
+## Agendador (publicador a cada 5 minutos)
 
-O painel não usa o cron da Vercel. Crie no cron-job.org (grátis) uma chamada a cada 10 minutos:
+Desde 09/12/2026, quem chama o publicador é o próprio Supabase do painel (projeto `robo-tenis`), com `pg_cron` e `pg_net`: o job `smartball-publicador` chama `https://smartball-painel.vercel.app/api/instagram/tick` a cada 5 minutos. A chave vai no cabeçalho `Authorization: Bearer …` e fica só no banco (`smartball.documentos`, chave `instagram/chave-agendador.json`), criada pelo próprio banco: ninguém copia senha.
 
-- URL: `https://<seu-painel>/api/instagram/tick`
-- Cabeçalho: `Authorization: Bearer <o mesmo PUBLICADOR_SECRET>`
+- Ver se está rodando: `select * from cron.job_run_details where jobid = (select jobid from cron.job where jobname = 'smartball-publicador') order by start_time desc limit 5;` e a resposta em `net._http_response`.
+- Pausar: `select cron.unschedule('smartball-publicador');`
+- Trocar a chave: atualizar o JSON `instagram/chave-agendador.json` com outro valor aleatório de 64 caracteres; o job lê a chave a cada chamada.
 
-Chamar mais vezes não posta em dobro: cada post é reservado antes de sair. Abrir o painel também empurra o publicador.
+O cron-job.org (com `Authorization: Bearer <PUBLICADOR_SECRET>`) ainda funciona, se quiser deixar os dois. Chamar mais vezes não posta em dobro: cada post é reservado antes de sair. Abrir o painel também empurra o publicador.
 
 ## Rodar no computador
 
