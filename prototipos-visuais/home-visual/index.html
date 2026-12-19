@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrowLift — mockup da nova home (rascunho para aprovação)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#0865fe; --azul-esc:#0449c4; --tinta:#0b1220; --cinza:#5b6475; --linha:#e6e9f0;
+  --fundo:#ffffff; --suave:#f5f8ff; --wpp:#e7f7ee; --wpp-borda:#c9ebd8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tinta);background:var(--fundo);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--azul);color:#fff;font-weight:700;font-size:17px;padding:16px 26px;border-radius:12px}
+.btn:hover{background:var(--azul-esc)}
+.btn.ghost{background:transparent;color:var(--tinta);border:1.5px solid var(--linha)}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+
+/* topo */
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha);z-index:5}
+.top{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;letter-spacing:-.02em}
+.marca img{width:36px;height:36px;border-radius:9px}
+.top nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px;color:var(--cinza)}
+.top .btn{font-size:15px;padding:11px 18px;color:#fff}
+
+/* hero */
+.hero{padding:88px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:60px;margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--azul)}
+.hero p.lead{font-size:21px;color:var(--cinza);max-width:520px}
+.hero .acoes{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.nichos{margin-top:30px;font-size:15px;color:var(--cinza)}
+.nichos b{color:var(--tinta)}
+
+/* celular */
+.fone{width:300px;margin:0 auto;background:#0b1220;border-radius:42px;padding:11px;position:relative}
+.fone .tela{background:#efeae2;border-radius:32px;overflow:hidden;min-height:520px;display:flex;flex-direction:column}
+.fone .barra{background:#0b6b57;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
+.fone .barra i{width:32px;height:32px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal;color:#0b6b57;font-size:13px;font-weight:800}
+.fone .barra small{display:block;font-weight:500;font-size:11px;opacity:.85}
+.chat{padding:16px 12px;display:flex;flex-direction:column;gap:9px;font-size:13.5px;line-height:1.4}
+.b{max-width:82%;padding:9px 12px;border-radius:12px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.b.eu{align-self:flex-end;background:#d9fdd3}
+.b time{display:block;text-align:right;font-size:10px;color:#7a8794;margin-top:2px}
+.selo{align-self:center;font-size:11px;font-weight:700;color:#5b6475;background:#e1ddd2;padding:3px 10px;border-radius:8px}
+.legenda{text-align:center;font-size:12.5px;color:var(--cinza);margin-top:14px}
+
+/* faixa tese */
+.tese{background:var(--tinta);color:#fff;padding:56px 0}
+.tese p{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.15;max-width:760px}
+.tese p span{color:#6aa3ff}
+
+/* pilares */
+.pilares{padding:104px 0 40px}
+.pilares .cab{max-width:680px;margin-bottom:56px}
+.pilares .cab h2{font-size:44px;margin:14px 0 16px}
+.pilares .cab p{font-size:19px;color:var(--cinza)}
+.pilar{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:64px 0;border-top:1px solid var(--linha)}
+.pilar.inv .texto{order:2}
+.num{font-size:15px;font-weight:800;color:var(--azul);letter-spacing:.06em}
+.pilar h3{font-size:34px;margin:10px 0 14px}
+.pilar p{font-size:18px;color:var(--cinza);max-width:460px}
+.pilar ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:16.5px}
+.pilar li{padding-left:26px;position:relative}
+.pilar li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2.5px solid var(--azul);border-bottom:2.5px solid var(--azul);transform:rotate(-45deg) translateY(-50%)}
+.destaque{background:var(--suave);border:1px solid #dbe7ff;border-radius:28px;padding:56px;margin-bottom:8px;border-top:1px solid #dbe7ff}
+.destaque .tag{display:inline-block;background:var(--azul);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-left:10px;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}
+
+/* navegador */
+.nav{background:#fff;border:1px solid var(--linha);border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(11,18,32,.07)}
+.nav .bar{display:flex;gap:6px;padding:11px 14px;background:#f3f5f9;border-bottom:1px solid var(--linha);align-items:center}
+.nav .bar i{width:9px;height:9px;border-radius:50%;background:#d3d8e2}
+.nav .bar span{margin-left:10px;font-size:11.5px;color:var(--cinza);background:#fff;border-radius:6px;padding:3px 12px;flex:1;max-width:260px}
+.nav .corpo{padding:26px 26px 30px}
+.nav .corpo .mini-h{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1;max-width:280px}
+.nav .corpo .mini-p{font-size:12.5px;color:var(--cinza);margin:8px 0 14px;max-width:290px}
+.nav .corpo .mini-b{display:inline-block;background:var(--azul);color:#fff;font-size:12px;font-weight:700;padding:8px 14px;border-radius:8px}
+.nav .linhas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.nav .linhas div{height:58px;border-radius:8px;background:var(--suave);border:1px solid #e3ecff;font-size:11px;font-weight:600;color:var(--cinza);padding:9px}
+.nav .wa-flutuante{position:absolute;right:16px;bottom:16px;background:#25d366;color:#fff;font-size:12px;font-weight:700;padding:9px 14px;border-radius:999px}
+
+/* busca */
+.busca{display:grid;gap:14px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px 22px}
+.card .url{font-size:12px;color:var(--cinza)}
+.card .tit{font-size:18px;color:#1a0dab;font-weight:600;margin:2px 0 4px}
+.card .desc{font-size:13.5px;color:var(--cinza)}
+.card .rot{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--azul);margin-bottom:8px}
+.ia{background:var(--suave);border-color:#dbe7ff}
+.ia .resp{font-size:14.5px;line-height:1.5}
+.ia .fonte{margin-top:10px;font-size:12px;color:var(--cinza);display:flex;align-items:center;gap:8px}
+.ia .fonte img{width:18px;height:18px;border-radius:5px}
+
+/* avaliações + follow-up (mensagens) */
+.msgs{display:grid;gap:12px;max-width:430px;margin-left:auto}
+.msgs.esq{margin-left:0}
+.m{background:var(--wpp);border:1px solid var(--wpp-borda);border-radius:16px;padding:14px 16px;font-size:14.5px;line-height:1.45}
+.m small{display:block;font-size:11px;font-weight:700;color:#3b7a57;margin-bottom:4px;letter-spacing:.04em}
+.m.cli{background:#fff;border-color:var(--linha);margin-left:44px}
+.m.cli small{color:var(--cinza)}
+.estrelas{display:flex;gap:6px;margin-top:8px}
+.estrelas span{width:26px;height:26px;border:1.5px solid #c4cada;border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--cinza)}
+.estrelas span.on{background:var(--azul);border-color:var(--azul);color:#fff}
+
+/* passos */
+.passos{padding:96px 0;background:var(--suave);border-top:1px solid #e3ecff;border-bottom:1px solid #e3ecff;margin-top:56px}
+.passos h2{font-size:40px;margin:12px 0 40px}
+.p3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.p3 div{border-top:3px solid var(--azul);padding-top:18px}
+.p3 b{display:block;font-size:22px;letter-spacing:-.01em;margin-bottom:6px}
+.p3 span{color:var(--cinza);font-size:16.5px}
+
+/* final */
+.final{padding:112px 0 104px;text-align:center}
+.final h2{font-size:48px;max-width:760px;margin:14px auto 18px}
+.final p{font-size:19px;color:var(--cinza);margin-bottom:34px}
+footer{border-top:1px solid var(--linha);padding:30px 0;font-size:14px;color:var(--cinza)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{margin-left:20px}
+
+.nota{position:fixed;left:12px;bottom:12px;background:#0b1220;color:#fff;font-size:11.5px;padding:6px 10px;border-radius:8px;opacity:.85;z-index:9}
+
+/* celular */
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  .top nav a:not(.btn){display:none}
+  .hero{padding:44px 0 56px}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero h1{font-size:38px}
+  .hero p.lead{font-size:18px}
+  .hero .acoes .btn{width:100%;justify-content:center}
+  .tese{padding:40px 0}.tese p{font-size:25px}
+  .pilares{padding:64px 0 16px}.pilares .cab h2{font-size:31px}.pilares .cab p{font-size:17px}
+  .pilar{grid-template-columns:1fr;gap:28px;padding:44px 0}
+  .pilar.inv .texto{order:0}
+  .pilar h3{font-size:27px}.pilar p{font-size:17px}
+  .destaque{padding:28px 20px;border-radius:20px}
+  .msgs{margin-left:0;max-width:none}
+  .passos{padding:64px 0}.passos h2{font-size:30px}.p3{grid-template-columns:1fr;gap:22px}
+  .final{padding:72px 0}.final h2{font-size:32px}.final .btn{width:100%;justify-content:center}
+  footer .wrap{flex-direction:column}footer a{margin:0 18px 0 0}
+  .nota{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="marca" href="#"><img src="img/logo.png" alt="">GrowLift</a>
+    <nav aria-label="Principal">
+      <a href="#pilares">O que fazemos</a>
+      <a href="#como">Como funciona</a>
+      <a class="btn" href="https://calendar.app.google/4qCr5EH53uhESZPf6">Marcar conversa</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- 1. HERO: entender em segundos -->
+<section class="hero" id="tela-topo">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Site inteligente com atendimento por IA</span>
+      <h1>Seu site responde o cliente <em>antes do concorrente.</em></h1>
+      <p class="lead">A GrowLift cria o site do seu negócio, faz ele aparecer no Google e nas buscas por IA e leva cada contato direto para o WhatsApp, com atendimento já funcionando.</p>
+      <div class="acoes">
+        <a class="btn" href="https://calendar.app.google/4qCr5EH53uhESZPf6">Marcar uma conversa</a>
+        <a class="btn ghost" href="#pilares">Ver o que fazemos</a>
+      </div>
+      <p class="nichos">Para <b>clínicas</b>, <b>assistência técnica e ar-condicionado</b> e <b>energia solar</b>.</p>
+    </div>
+    <div>
+      <div class="fone" aria-label="Exemplo de conversa no WhatsApp">
+        <div class="tela">
+          <div class="barra"><i>CE</i><div>Clínica Exemplo<small>atendimento por IA</small></div></div>
+          <div class="chat">
+            <span class="selo">Hoje, 21:47</span>
+            <div class="b">Oi! Vi o site de vocês. Tem horário essa semana para avaliação?<time>21:47</time></div>
+            <div class="b eu">Olá! Tenho quinta às 14h ou sexta às 9h. Qual prefere?<time>21:47</time></div>
+            <div class="b">Sexta 9h<time>21:48</time></div>
+            <div class="b eu">Agendado para sexta, 9h. Enviei a localização e vou te lembrar um dia antes.<time>21:48</time></div>
+          </div>
+        </div>
+      </div>
+      <p class="legenda">Exemplo ilustrativo de atendimento. Fora do horário, no mesmo minuto.</p>
+    </div>
+  </div>
+</section>
+
+<!-- faixa da tese -->
+<section class="tese" id="tela-tese">
+  <div class="wrap"><p>Quem responde primeiro <span>leva o cliente.</span> A GrowLift cuida para esse ser você.</p></div>
+</section>
+
+<!-- 2. OS 5 PILARES -->
+<section class="pilares" id="pilares"><div id="tela-pilares"></div>
+  <div class="wrap">
+    <div class="cab">
+      <span class="eyebrow">O que fazemos</span>
+      <h2>Cinco peças que trabalham juntas.</h2>
+      <p>Do cliente que procura no Google até o que volta meses depois. Uma coisa só, sem você montar nada.</p>
+    </div>
+
+    <!-- Pilar 1 (principal) -->
+    <div class="pilar destaque" id="p1">
+      <div class="texto">
+        <span class="num">01 <span class="tag">A entrega principal</span></span>
+        <h3>Website inteligente</h3>
+        <p>Um site rápido, bonito e feito para uma coisa: transformar quem visita em conversa com você.</p>
+        <ul>
+          <li>Abre rápido no celular</li>
+          <li>Texto claro, uma ação por tela</li>
+          <li>Botão do WhatsApp sempre à mão</li>
+        </ul>
+      </div>
+      <div>
+        <div class="nav" style="position:relative">
+          <div class="bar"><i></i><i></i><i></i><span>suaclinica.com.br</span></div>
+          <div class="corpo">
+            <div class="mini-h">Cuidado que começa na primeira conversa.</div>
+            <div class="mini-p">Agende sua avaliação pelo WhatsApp em menos de um minuto.</div>
+            <span class="mini-b">Agendar pelo WhatsApp</span>
+            <div class="linhas"><div>Tratamentos</div><div>Equipe</div><div>Onde estamos</div></div>
+          </div>
+          <span class="wa-flutuante">WhatsApp</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pilar 2 -->
+    <div class="pilar" id="p2">
+      <div class="texto">
+        <span class="num">02</span>
+        <h3>Aparecer no Google e nas buscas por IA</h3>
+        <p>SEO e GEO: seu negócio organizado para o Google e para quem pergunta ao ChatGPT e outras IAs onde ir.</p>
+        <ul>
+          <li>Páginas pensadas para a busca da sua região</li>
+          <li>Informação clara para as IAs citarem você</li>
+        </ul>
+      </div>
+      <div class="busca">
+        <div class="card">
+          <div class="rot">Google</div>
+          <div class="url">suaclinica.com.br</div>
+          <div class="tit">Clínica Exemplo — avaliação e tratamentos</div>
+          <div class="desc">Agende pelo WhatsApp. Endereço, horários e tratamentos.</div>
+        </div>
+        <div class="card ia">
+          <div class="rot">Busca por IA</div>
+          <div class="resp">“Uma boa opção perto de você é a Clínica Exemplo, que atende por WhatsApp e tem avaliação agendável online.”</div>
+          <div class="fonte"><img src="img/logo.png" alt="">Fonte: suaclinica.com.br</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pilar 3 -->
+    <div class="pilar inv" id="p3">
+      <div class="texto">
+        <span class="num">03</span>
+        <h3>IA no site, direto para o WhatsApp</h3>
+        <p>O visitante tira a dúvida no site e cai no seu WhatsApp, onde o atendimento já está rodando.</p>
+        <ul>
+          <li>Responde na hora, de dia e de madrugada</li>
+          <li>Entende o que a pessoa precisa e agenda</li>
+          <li>Chama você só quando importa</li>
+        </ul>
+      </div>
+      <div>
+        <div class="fone" style="width:270px">
+          <div class="tela" style="min-height:440px">
+            <div class="barra"><i>CE</i><div>Clínica Exemplo<small>online</small></div></div>
+            <div class="chat">
+              <div class="b">Vim pelo site. Vocês atendem convênio?<time>09:02</time></div>
+              <div class="b eu">Oi! Atendemos alguns convênios. Me diz qual é o seu que eu confirmo.<time>09:02</time></div>
+              <div class="b">Qual convênio atendem?<time>09:03</time></div>
+              <div class="b eu">Já passei seu contato para a recepção confirmar e te responder ainda hoje.<time>09:03</time></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pilar 4 -->
+    <div class="pilar" id="p4">
+      <div class="texto">
+        <span class="num">04</span>
+        <h3>Sistema de avaliações</h3>
+        <p>Depois do atendimento, o cliente recebe um pedido simples de avaliação. Mais avaliações boas aumentam a confiança de quem ainda vai escolher.</p>
+        <ul>
+          <li>Pedido automático no WhatsApp</li>
+          <li>Quem gostou é levado ao Google</li>
+          <li>Quem não gostou fala com você primeiro</li>
+        </ul>
+      </div>
+      <div class="msgs">
+        <div class="m"><small>CLÍNICA EXEMPLO</small>Oi, Ana! Como foi seu atendimento hoje? Sua opinião ajuda muito.
+          <div class="estrelas"><span>1</span><span>2</span><span>3</span><span>4</span><span class="on">5</span></div></div>
+        <div class="m cli"><small>CLIENTE</small>5! Adorei.</div>
+        <div class="m"><small>CLÍNICA EXEMPLO</small>Que bom! Pode contar para outras pessoas no Google? É rapidinho: <u>link da avaliação</u></div>
+      </div>
+    </div>
+
+    <!-- Pilar 5 -->
+    <div class="pilar inv" id="p5">
+      <div class="texto">
+        <span class="num">05</span>
+        <h3>Follow-up e reativação</h3>
+        <p>Cliente que pediu orçamento e sumiu, ou que não volta há meses, recebe uma mensagem na hora certa. Ninguém fica esquecido.</p>
+        <ul>
+          <li>Retoma quem parou no meio da conversa</li>
+          <li>Reativa clientes antigos</li>
+          <li>Tudo no tom do seu negócio</li>
+        </ul>
+      </div>
+      <div class="msgs esq">
+        <div class="m"><small>3 DIAS DEPOIS DO ORÇAMENTO</small>Oi, Carlos! Ficou alguma dúvida sobre o orçamento? Posso ajudar a fechar o melhor horário.</div>
+        <div class="m cli"><small>CLIENTE</small>Pode ser terça de manhã?</div>
+        <div class="m"><small>6 MESES DEPOIS</small>Oi, Carlos! Já faz um tempo desde a sua última visita. Quer agendar uma revisão?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Como funciona -->
+<section class="passos" id="como">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Simples para você.</h2>
+    <div class="p3">
+      <div><b>1. Conversa</b><span>Você conta como seu negócio funciona. Sem compromisso.</span></div>
+      <div><b>2. Montamos</b><span>Site, atendimento e mensagens, no jeito do seu negócio.</span></div>
+      <div><b>3. No ar</b><span>Você aprova e passa a ser achado e atendido.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="final" id="tela-final">
+  <div class="wrap">
+    <span class="eyebrow">Vamos conversar</span>
+    <h2>Veja como ficaria para o seu negócio.</h2>
+    <p>Uma conversa rápida para entender seu caso e mostrar o que faz sentido.</p>
+    <a class="btn" href="https://calendar.app.google/4qCr5EH53uhESZPf6">Marcar uma conversa</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© GrowLift · São Paulo, atendendo o Brasil todo</span>
+    <span><a href="#">Privacidade</a><a href="#">Termos</a></span>
+  </div>
+</footer>
+
+<div class="nota">Mockup para aprovação · nomes e conversas são exemplos</div>
+</body>
+</html>
