@@ -11,7 +11,7 @@ const temas = {
     titulo: "Odontologia em Moema, de segunda a sábado.",
     apoio: "Consultas com hora marcada. Fale com a recepção pelo WhatsApp.",
     botaoRotulo: "Agendar pelo WhatsApp",
-    foto: "Espaço para foto real da clínica",
+    fotoTexto: "Espaço para foto real da clínica",
     bolha: "Oi! Tem horário sábado?",
   },
   clima: {
@@ -20,7 +20,7 @@ const temas = {
     titulo: "Instalação e conserto de ar-condicionado em Campinas.",
     apoio: "Conte o modelo e o lugar. A visita técnica é marcada na mesma conversa.",
     botaoRotulo: "Pedir orçamento",
-    foto: "Espaço para foto real da equipe",
+    fotoTexto: "Espaço para foto real da equipe",
     bolha: "Quanto fica a instalação de um split?",
   },
   solar: {
@@ -29,7 +29,7 @@ const temas = {
     titulo: "Entenda se energia solar faz sentido na sua casa.",
     apoio: "Mande a sua conta de luz e a equipe faz a análise, sem compromisso.",
     botaoRotulo: "Enviar minha conta de luz",
-    foto: "Espaço para foto real de uma instalação",
+    fotoTexto: "Espaço para foto real de uma instalação",
     bolha: "Minha conta veio alta, vale a pena?",
   },
 } as const;
@@ -58,7 +58,7 @@ export function SiteConceito({ projeto }: { projeto: Projeto }) {
           </span>
         </div>
         <div className="flex aspect-[4/5] items-end p-[2cqw] text-[1.3cqw]" style={{ background: t.foto, color: t.suave }}>
-          {t.foto}
+          {t.fotoTexto}
         </div>
       </div>
       <p className="absolute right-[4cqw] bottom-[3cqw] max-w-[26cqw] rounded-[1.6cqw] bg-[#d9fdd3] px-[1.8cqw] py-[1.2cqw] text-[1.4cqw] text-[#0a1633]">
