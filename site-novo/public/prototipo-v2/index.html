@@ -52,8 +52,8 @@ section{position:relative}
 .segmentos button{border:1px solid var(--linha);background:transparent;border-radius:999px;padding:7px 14px;color:var(--grafite)}
 .segmentos button[aria-pressed=true]{border-color:var(--tinta);color:var(--tinta);background:var(--papel-2)}
 .segmentos button[aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--azul);margin-right:8px;vertical-align:2px}
-.titulo-hero{align-self:center;margin:4vh 0 0;font-weight:600;font-size:clamp(46px,8.6vw,138px);line-height:.9;letter-spacing:-.055em;max-width:12.5ch}
-.titulo-hero .serif{display:block;font-size:1.13em;letter-spacing:-.03em;line-height:.95;margin-top:.04em}
+.titulo-hero{align-self:center;margin:3vh 0 0;font-weight:600;font-size:clamp(44px,7.2vw,116px);line-height:.9;letter-spacing:-.055em;max-width:12.5ch}
+.titulo-hero .serif{display:block;white-space:nowrap;font-size:1.13em;letter-spacing:-.03em;line-height:.95;margin-top:.04em}
 .troca{display:inline-block}
 .base-hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
 .base-hero p{margin:0 0 22px;max-width:36ch;font-size:19px;line-height:1.45;color:#2b2e35}
@@ -87,14 +87,14 @@ section{position:relative}
 .cena-foto::after{content:"";position:absolute;left:52%;right:8%;bottom:16%;height:9%;background:linear-gradient(180deg,#3a2f27,#1a1512);border-radius:6px;opacity:.9}
 .cena-foto>*{position:relative;z-index:1}
 .cena-foto .tempo{font-size:14px;opacity:.75;display:flex;gap:18px}
-.cena-foto h1{align-self:end;margin:0;font-weight:600;font-size:clamp(44px,7.4vw,118px);line-height:.92;letter-spacing:-.05em;max-width:12ch}
-.cena-foto h1 .serif{display:block;font-size:1.12em}
+.cena-foto h1{align-self:end;margin:0;font-weight:600;font-size:clamp(40px,6.6vw,106px);line-height:.92;letter-spacing:-.05em;max-width:12ch}
+.cena-foto h1 .serif{display:block;white-space:nowrap;font-size:1.12em}
 .cena-foto .base{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:34px}
 .cena-foto .base p{margin:0;max-width:40ch;font-size:18px;opacity:.85}
 .vidro{position:absolute;z-index:2;right:11%;bottom:31%;width:300px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.18);font-size:14.5px}
 .vidro .respondida{color:#9cc0ff}
 .vidro .respondida i{background:#5a95ff}
-.nota-foto{position:absolute;z-index:2;left:clamp(24px,4vw,56px);top:96px;font-size:12px;letter-spacing:.02em;padding:6px 10px;border:1px dashed rgba(255,255,255,.35);border-radius:8px;opacity:.8}
+.nota-foto{position:absolute;z-index:2;right:clamp(24px,4vw,56px);top:96px;font-size:12px;letter-spacing:.02em;padding:6px 10px;border:1px dashed rgba(255,255,255,.35);border-radius:8px;opacity:.8}
 
 /* ---------- TRANSIÇÃO ---------- */
 .transicao{display:none;height:100vh;overflow:hidden}
@@ -310,7 +310,8 @@ html.v-b:not(.quadro) .hero-b{display:block}
   .segmentos{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:0 18px;scrollbar-width:none}
   .segmentos span{display:none}
   .segmentos button{white-space:nowrap}
-  .titulo-hero{font-size:13.6vw;margin-top:6vh}
+  .titulo-hero{font-size:12.4vw;margin-top:5vh}
+  .titulo-hero .serif,.cena-foto h1 .serif{white-space:normal}
   .aviso-wa{position:relative;right:auto;top:auto;width:100%;margin:26px 0 0;}
   .base-hero{grid-template-columns:1fr;gap:0;margin-top:26px}
   .base-hero p{font-size:17px}
