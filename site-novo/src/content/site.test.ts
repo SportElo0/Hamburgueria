@@ -14,6 +14,9 @@ function arquivos(dir: string): string[] {
 }
 const raiz = path.resolve(import.meta.dirname, "..");
 const todoTexto = arquivos(raiz).map((f) => readFileSync(f, "utf8")).join("\n");
+// A prévia /prototipo-v3 segue o kit novo (marca escrita "Growlift", estrelas vazias no convite de avaliação).
+// Preço e nomes de clientes continuam conferidos nela pelo todoTexto.
+const textoSite = arquivos(raiz).filter((f) => !/[\\/](v3|prototipo-v3)[\\/]/.test(f)).map((f) => readFileSync(f, "utf8")).join("\n");
 
 describe("regras de conteúdo da GrowLift", () => {
   it("não mostra preço", () => {
@@ -39,7 +42,7 @@ describe("regras de conteúdo da GrowLift", () => {
 
   it("não traz depoimento, nota ou número de resultado inventado", () => {
     expect(readFileSync(path.join(raiz, "content/site.ts"), "utf8")).not.toMatch(/\d+\s?%/);
-    expect(todoTexto.toLowerCase()).not.toMatch(/depoimento|estrelas|clientes atendidos|\+\d+ clientes/);
+    expect(textoSite.toLowerCase()).not.toMatch(/depoimento|estrelas|clientes atendidos|\+\d+ clientes/);
   });
 
   it("chama para a agenda oficial e deixa o WhatsApp marcado para confirmar", () => {
@@ -48,7 +51,7 @@ describe("regras de conteúdo da GrowLift", () => {
   });
 
   it("escreve GrowLift com L maiúsculo", () => {
-    expect(todoTexto).not.toMatch(/Growlift(?!-)/);
+    expect(textoSite).not.toMatch(/Growlift(?!-)/);
   });
 
   it("não solta jargão que o cliente não entende", () => {

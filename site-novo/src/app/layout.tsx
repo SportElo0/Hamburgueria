@@ -1,10 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Cabecalho } from "@/components/Cabecalho";
-import { Rodape } from "@/components/Rodape";
-import { BarraWhatsapp } from "@/components/BarraWhatsapp";
-import { Pronto } from "@/components/Pronto";
-import { Analise } from "@/components/Analise";
 import { SITE } from "@/lib/schema";
 import "./globals.css";
 
@@ -32,15 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: scriptMovimento }} />
       </head>
-      <body className="font-sans">
-        <a href="#conteudo" className="absolute -top-20 left-3 z-[100] bg-tinta px-4 py-2.5 font-semibold text-white focus:top-3">Pular para o conteúdo</a>
-        <Cabecalho />
-        <main id="conteudo">{children}</main>
-        <Rodape />
-        <BarraWhatsapp />
-        <Pronto />
-        <Analise />
-      </body>
+      <body className="font-sans">{children}</body>
     </html>
   );
 }
