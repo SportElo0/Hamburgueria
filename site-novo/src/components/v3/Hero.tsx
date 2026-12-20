@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { gsap, ScrollTrigger, SplitText, useGSAP, registrarV3, QUERO_MOVIMENTO } from "./gsap";
 import { Seta } from "./icones";
+import { Foto } from "./Foto";
 
 registrarV3();
 
@@ -65,8 +66,7 @@ export function Hero() {
     <section ref={ref} id="topo" className="v3-hero" aria-labelledby="v3-h1">
       <div className="v3-hero__cena" aria-hidden="true">
         <div className="v3-hero__parede" />
-        <div className="v3-hero__sombras" />
-        <div className="v3-hero__janela" />
+        <Foto nome="escritorio" prioridade className="v3-hero__img" />
       </div>
       <div className="v3-hero__texto">
         <h1 id="v3-h1" className="v3-display v3-hero__titulo">
@@ -78,7 +78,6 @@ export function Hero() {
           <a className="v3-btn v3-btn--azul" href="#diagnostico">Diagnóstico gratuito <Seta /></a>
         </div>
       </div>
-      <p className="v3-pendente">Foto do escritório: aguardando Higgsfield</p>
     </section>
   );
 }

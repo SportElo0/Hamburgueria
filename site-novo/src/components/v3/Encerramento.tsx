@@ -1,45 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import { gsap, SplitText, useGSAP, registrarV3, QUERO_MOVIMENTO } from "./gsap";
 import { Marca } from "./Marca";
-import { Pausa, Tocar } from "./icones";
+import { Foto } from "./Foto";
 import { INSTAGRAM, WHATSAPP } from "@/lib/v3/config";
 import { linkWhatsApp } from "@/lib/v3/diagnostico";
-import type { Agua } from "./agua";
 
 registrarV3();
 
 /** Piscina azul de margem a margem e rodapé de uma linha. Sem novo pin. */
 export function Encerramento() {
   const ref = useRef<HTMLElement>(null);
-  const piscina = useRef<HTMLDivElement>(null);
-  const agua = useRef<Agua | null>(null);
-  const [tocando, setTocando] = useState(true);
-  const [temAgua, setTemAgua] = useState(false);
-
-  // A água só começa quando a cena está chegando; movimento reduzido mostra um quadro parado.
-  useEffect(() => {
-    const el = piscina.current!;
-    const movimento = matchMedia(QUERO_MOVIMENTO).matches;
-    if (!movimento) setTocando(false); // eslint-disable-line react-hooks/set-state-in-effect
-    let vivo = true;
-    const io = new IntersectionObserver(async ([en]) => {
-      if (!en.isIntersecting) return;
-      io.disconnect();
-      try {
-        const { montarAgua } = await import("./agua");
-        if (!vivo) return;
-        agua.current = montarAgua(el, movimento);
-        if (agua.current) setTemAgua(true);
-      } catch { /* fica o degradê em CSS */ }
-    }, { rootMargin: "500px 0px" });
-    io.observe(el);
-    return () => { vivo = false; io.disconnect(); agua.current?.destruir(); agua.current = null; };
-  }, []);
-
-  useEffect(() => { agua.current?.pausar(!tocando); }, [tocando]);
-
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
@@ -57,6 +29,11 @@ export function Encerramento() {
           clipPath: "inset(0% 0% 0% 0%)", ease: "none",
           scrollTrigger: { trigger: caixa, start: "top bottom", end: "top 25%", scrub: 0.5 },
         });
+        // A água desliza devagar sob o texto, como a esteira do nadador.
+        gsap.fromTo(raiz.querySelector(".v3-piscina__img"), { scale: 1.08, xPercent: -2 }, {
+          scale: 1, xPercent: 1.5, ease: "none",
+          scrollTrigger: { trigger: caixa, start: "top bottom", end: "bottom top", scrub: 0.8 },
+        });
         // O texto aparece em dois tempos.
         const tl = gsap.timeline({ scrollTrigger: { trigger: caixa, start: "top 45%", once: true }, defaults: { ease: "power3.out" } });
         tl.from(sl.lines, { yPercent: 105, duration: 0.8 })
@@ -73,8 +50,10 @@ export function Encerramento() {
 
   return (
     <section ref={ref} id="contato" className="v3-fim" aria-labelledby="v3-fim-h2">
-      <div className="v3-piscina" ref={piscina}>
-        <div className="v3-piscina__fundo" aria-hidden="true" />
+      <div className="v3-piscina">
+        <div className="v3-piscina__fundo" aria-hidden="true">
+          <Foto nome="piscina" className="v3-piscina__img" />
+        </div>
         <div className="v3-piscina__conteudo">
           <h2 id="v3-fim-h2">
             <span className="leve">Menos esforço.</span>
@@ -82,12 +61,6 @@ export function Encerramento() {
           </h2>
           <a className="v3-btn v3-btn--branco" href="#diagnostico">Quero meu diagnóstico gratuito</a>
         </div>
-        {temAgua && (
-          <button type="button" className="v3-pausa" onClick={() => setTocando((t) => !t)} aria-label={tocando ? "Pausar a água" : "Retomar a água"}>
-            {tocando ? <Pausa /> : <Tocar />}
-          </button>
-        )}
-        <p className="v3-pendente v3-pendente--escuro">Nadador: aguardando Higgsfield</p>
       </div>
       <footer className="v3-rodape">
         <Marca icone={false} />
