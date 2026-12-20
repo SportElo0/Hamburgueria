@@ -61,7 +61,7 @@ section{position:relative}
 .link-seta{font-weight:600;font-size:15.5px;text-decoration:none;border-bottom:1.5px solid var(--linha);padding-bottom:3px}
 .fio{position:absolute;inset:0;pointer-events:none;z-index:0}
 .fio path{fill:none;stroke:var(--azul);stroke-width:1.6;stroke-linecap:round}
-.hero>*{position:relative;z-index:1}
+.hero>.segmentos,.hero>.titulo-hero,.hero>.base-hero{position:relative;z-index:1}
 .aviso-wa{position:absolute;z-index:2;right:clamp(20px,6vw,96px);top:31%;width:330px;background:#fff;border-radius:20px;padding:16px 18px 14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 24px 60px -24px rgba(10,12,16,.28)}
 .aviso-wa .cab{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--grafite)}
 .aviso-wa .cab b{color:var(--tinta);font-weight:600}
@@ -119,9 +119,9 @@ section{position:relative}
 
 /* ---------- SISTEMA ---------- */
 .sistema{padding:16vh clamp(20px,3.4vw,48px) 12vh;overflow:hidden}
-.sistema h2{font-size:clamp(38px,5.4vw,86px);max-width:15ch}
-.sistema h2 .serif{display:block;color:var(--azul);font-size:1.08em;max-width:18ch}
-.anel-wrap{position:relative;margin:7vh auto 0;max-width:1240px;aspect-ratio:1240/440}
+.sistema h2{font-size:clamp(34px,4.3vw,68px);max-width:24ch}
+.sistema h2 .serif{display:block;color:var(--azul);font-size:1.08em;max-width:26ch}
+.anel-wrap{position:relative;margin:9vh auto 0;max-width:1060px;aspect-ratio:1240/440}
 .anel-wrap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .anel{fill:none;stroke:var(--azul);stroke-width:2}
 .anel-fantasma{fill:none;stroke:var(--azul);stroke-width:1;opacity:.18;stroke-dasharray:2 7}
@@ -223,8 +223,8 @@ section{position:relative}
 .wa-cab .av{width:36px;height:36px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
 .wa-cab b{display:block;font-size:15.5px}
 .wa-cab small{font-size:12px;color:#6f727a}
-.conversa{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end;background:var(--wa-fundo)}
-.conversa .b{font-size:14.5px;max-width:86%}
+.conversa{flex:1;min-height:0;overflow:hidden;padding:10px 12px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end;background:var(--wa-fundo)}
+.conversa .b{font-size:13.5px;max-width:86%;padding:8px 12px 17px}
 .conversa .dia{align-self:center;font-size:11.5px;background:#fff;border-radius:8px;padding:4px 10px;color:#6f727a}
 .digitando{align-self:flex-start;background:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:4px}
 .digitando i{width:7px;height:7px;border-radius:50%;background:#a3a6ac;animation:pula 1s infinite}
@@ -284,7 +284,7 @@ section{position:relative}
 .final .rodape p{margin:0;color:#8b8f98;font-size:14.5px}
 .final .fio-final{position:absolute;inset:0;pointer-events:none}
 .final .fio-final path{fill:none;stroke:var(--azul);stroke-width:1.6}
-.final .marca-grande{position:absolute;right:clamp(30px,5vw,72px);top:clamp(30px,5vw,72px);width:64px}
+.final .marca-grande{position:absolute;right:clamp(30px,5vw,72px);top:150px;width:64px}
 
 /* ---------- MODO QUADRO (para as capturas) ---------- */
 html.quadro section,html.quadro .hero-b,html.quadro .transicao{display:none}
@@ -292,6 +292,8 @@ html.quadro section.on{display:block}
 html.quadro .hero.on{display:grid}
 html.quadro .hero-b.on,html.quadro .transicao.on{display:block}
 html.quadro section.on{min-height:100vh}
+html.quadro #frags{display:none}
+html.quadro{scrollbar-width:none}html.quadro::-webkit-scrollbar{display:none}
 html.quadro .problema.on,html.quadro .sistema.on,html.quadro .diag.on{padding-top:12vh;padding-bottom:8vh}
 html.quadro .pilares.on,html.quadro .wa.on{padding-top:9vh;padding-bottom:5vh}
 html.quadro.v-b .hero{display:none}
@@ -338,7 +340,9 @@ html.v-b:not(.quadro) .hero-b{display:block}
   .site-mini .foto{min-height:110px;order:-1}
   .wa-grade{grid-template-columns:1fr;min-height:0}
   .wa .lado-passos{display:none}
-  .wa h2{font-size:42px}
+  .wa h2{font-size:34px}
+  .wa .intro{display:none}
+  .wa .passo-atual{margin:12px 0 18px}
   .celular{width:100%;height:auto;aspect-ratio:400/800;max-height:none;border-radius:46px}
   .passo-atual{display:block!important}
   .diag-grade{grid-template-columns:1fr}
@@ -601,7 +605,7 @@ html.v-b:not(.quadro) .hero-b{display:block}
 <!-- CENA 07 · ENCERRAMENTO -->
 <section class="final" id="final" data-q="final" data-tema="escuro">
   <div class="final-caixa noite">
-    <svg class="fio-final" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path id="fioFinal" d="M-10 120 C 400 120, 700 300, 1000 210 S 1300 110, 1352 112"/></svg>
+    <svg class="fio-final" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path id="fioFinal" d="M-10 150 C 400 150, 700 330, 1000 250 S 1290 176, 1346 176"/></svg>
     <svg class="marca-grande" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"/><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"/></svg>
     <h2><span data-k="final">Seu próximo paciente</span> <span class="serif">já está procurando.</span></h2>
     <div class="rodape">
@@ -681,6 +685,7 @@ if(quadro){
   if(nome==='transicao') montaTransicao();
 }
 if(seg) aplicaSeg(seg,false);
+addEventListener('hashchange',()=>{const n=location.hash.slice(1);if(quadro||n.startsWith('q-')||n==='b')location.reload()});
 
 function montaTransicao(){
   // quadro do meio: a noite "abre" a partir do aviso do WhatsApp
