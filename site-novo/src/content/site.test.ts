@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import * as site from "./site";
 
@@ -21,8 +22,17 @@ describe("regras de conteúdo da GrowLift", () => {
   });
 
   it("não usa marcas ou clientes reais nos trabalhos", () => {
-    for (const nome of ["SemvØ", "Semvo", "Surflife", "Downtown", "El Patron", "Bacchi"]) {
-      expect(todoTexto.toLowerCase()).not.toContain(nome.toLowerCase());
+    // Lista de bloqueio guardada só como hash: o repositório é público e não pode citar clientes reais.
+    const bloqueados = new Set([
+      "a6aa227cf2cf2ff0e61f6b58432cf774b18c32ddbdba460c8de596e3dd57a84c",
+      "0f243d9b3c255c0ca1fea6ec305db4dbb09568c9561aee0cba208c3f86f382f0",
+      "308301fb06e9ac280c30d7639029b3f962125f1a3140d0c2d34d822381116a5d",
+      "6e753a6b0a37cd1032c991ba167cee596db9adca33162ea9e48a0ba86c4daed3",
+      "f19deee7f00d4a5bbab784fc97193d4b136d79fe048f931fac6c928dc4cf989f",
+    ]);
+    const palavras = todoTexto.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[a-z0-9]+/g) ?? [];
+    for (const w of new Set(palavras)) {
+      expect(bloqueados.has(createHash("sha256").update(w).digest("hex")), w).toBe(false);
     }
     for (const p of site.trabalhos.projetos) expect(p.marca).toMatch(/Exemplo$/);
   });

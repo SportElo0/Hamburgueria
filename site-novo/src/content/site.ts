@@ -1,6 +1,6 @@
 // Todo o texto e todos os links do site num lugar só. Para mudar uma frase, mude aqui.
-// Regras (conferidas em site.test.ts): sem preço, sem número de resultado, sem depoimento,
-// sem cliente real. Tudo que é tela de exemplo usa empresa fictícia e diz "Exemplo".
+// Regras (conferidas em site.test.ts): sem preço, sem número de resultado, sem prova social
+// inventada, sem cliente real. Tudo que é tela de exemplo usa empresa fictícia e diz "Exemplo".
 
 /** Prévia local: deixa a página fora do Google até o Lucas aprovar a publicação. */
 export const PREVIA = true;
