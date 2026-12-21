@@ -20,8 +20,7 @@ export function Fita() {
       const hero = pagina?.querySelector<HTMLElement>("#topo");
       const busca = pagina?.querySelector<HTMLElement>(".v4-busca");
       const cursor = pagina?.querySelector<HTMLElement>(".v4-cursor");
-      const aparelho = pagina?.querySelector<HTMLElement>(".v4-aparelho");
-      if (!canvas || !pagina || !hero || !busca || !cursor || !aparelho) return;
+      if (!canvas || !pagina || !hero || !busca || !cursor) return;
       const ctx = canvas.getContext("2d");
       if (!ctx) return;
 

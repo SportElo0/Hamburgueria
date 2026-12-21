@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { SITE_PRODUCAO } from "@/lib/v3/config";
 import "./v4.css";
+import "./cenas.css";
 
 // Geist (licença OFL), servida do próprio site.
 const geist = localFont({
