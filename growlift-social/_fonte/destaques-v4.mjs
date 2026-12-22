@@ -103,7 +103,7 @@ const D = [
 
 const browser = await chromium.launch();
 const pg = await (await browser.newContext({ deviceScaleFactor: 1 })).newPage();
-await fs.rm(OUT, { recursive: true, force: true });
+for (const d of D.map((x) => x.slug).concat('capas')) await fs.rm(path.join(OUT, d), { recursive: true, force: true });
 await fs.mkdir(path.join(OUT, 'capas'), { recursive: true });
 for (const d of D) {
   for (let i = 0; i < d.s.length; i++) {
