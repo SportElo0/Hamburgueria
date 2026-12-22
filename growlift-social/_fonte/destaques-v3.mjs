@@ -53,6 +53,15 @@ const DESTAQUES = [
     `<div class="n">4</div><div class="t" style="font-size:76px">A avaliação que ninguém pediu.</div><div class="p">Poucas avaliações, cliente novo desconfia.</div>`,
     `<div class="n">5</div><div class="t" style="font-size:76px">O cliente antigo parado.</div><div class="p">Nunca mais recebeu uma mensagem.</div>`,
   ]},
+  { slug: 'servicos', nome: 'Serviços', icone: 'servicos', stories: [
+    `<div class="t">5 coisas que a gente monta <em>pro seu atendimento.</em></div><div class="p">Um serviço de cada vez, sem complicar.</div>`,
+    `<div class="n">1</div><div class="t" style="font-size:76px">Site inteligente.</div><div class="p">O site da sua empresa responde o cliente na hora, sem ele esperar.</div>`,
+    `<div class="n">2</div><div class="t" style="font-size:76px">Atendente de IA no WhatsApp.</div><div class="p">Responde, entende o que o cliente precisa e deixa o resumo pra você. Dentro das informações da sua empresa.</div>`,
+    `<div class="n">3</div><div class="t" style="font-size:76px">Retorno de ligação perdida.</div><div class="p">Ninguém atendeu? O cliente recebe uma resposta em vez de ficar no vazio.</div>`,
+    `<div class="n">4</div><div class="t" style="font-size:76px">Pedido de avaliação no Google.</div><div class="p">Depois do serviço, o cliente recebe o convite para avaliar. Pra todo cliente atendido.</div>`,
+    `<div class="n">5</div><div class="t" style="font-size:76px">Reativação de clientes antigos.</div><div class="p">Quem já comprou de você volta a receber uma mensagem.</div>`,
+    `<div class="t" style="font-size:76px">Qual desses resolve o seu <em>problema?</em></div><div class="p">Marque uma conversa e a gente vê o que faz sentido pra você.</div><div class="btn">Marcar conversa</div>`,
+  ]},
   { slug: 'contato', nome: 'Contato', icone: 'contato', stories: [
     `<div class="t">Chama no <em>WhatsApp.</em></div><div class="p">(11) 94227-9336</div><div class="btn">Chamar no WhatsApp</div>`,
     `<div class="t">Marque uma <em>conversa.</em></div><div class="p">A gente entende o seu atendimento e mostra o que faz sentido.</div><div class="btn">Marcar conversa</div>`,

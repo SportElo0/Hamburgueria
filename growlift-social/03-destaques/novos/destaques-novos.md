@@ -8,9 +8,10 @@ Gerar de novo: `node growlift-social/_fonte/destaques-v3.mjs`. Sem preço, sem r
 | Comece aqui | `capas/comece-aqui.png` | 3 | O que a Growlift faz, para quem é, tese "quem responde primeiro leva o cliente" |
 | Teste 5 min | `capas/teste-5-min.png` | 6 | O teste de 5 minutos passo a passo |
 | Onde perde | `capas/onde-perde.png` | 6 | Os 5 lugares onde a empresa perde cliente |
+| Serviços | `capas/servicos.png` | 7 | Os 5 serviços (site inteligente, atendente de IA, retorno de ligação perdida, pedido de avaliação, reativação de clientes) |
 | Contato | `capas/contato.png` | 2 | WhatsApp e marcar conversa |
 
-**Falta:** o destaque "Serviços", que depende da lista dos 5 serviços (ainda não enviada). Depois dela eu gero.
+**Avaliação:** o texto fala só em pedir avaliação a todo cliente atendido depois do serviço. Não filtra nem escolhe quem avalia (filtrar é contra a política do Google).
 
 **Links (adesivo de link no app, não vai desenhado na arte):**
 - Contato 1: https://wa.me/5511942279336 ("Chamar no WhatsApp")
