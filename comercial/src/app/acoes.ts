@@ -775,7 +775,7 @@ const DIAS_SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta'
 export const salvarReunioesAcao = async (_: Retorno, fd: FormData) =>
   tentar(async () => {
     const semana = Object.fromEntries(DIAS_SEMANA.map((nome, d) => [String(d), lerHoras(t(fd, `horas${d}`), nome)]).filter(([, hs]) => hs.length));
-    await salvarAjustesReunioes(await exigirCtx(), { ativa: fd.get('ativa') === 'on', semana, duracao_min: Number(t(fd, 'conversa_min')), dias_uteis_antes: Number(t(fd, 'dias_uteis_antes')), dias_mostrados: Number(t(fd, 'dias_mostrados')) });
+    await salvarAjustesReunioes(await exigirCtx(), { ativa: fd.get('ativa') === 'on', semana, duracao_min: Number(t(fd, 'conversa_min')), dias_uteis_antes: Number(t(fd, 'dias_uteis_antes')), por_dia: Number(t(fd, 'por_dia')), janela_dias: Number(t(fd, 'janela_dias')) });
     return { ok: 'Horários das conversas salvos.' };
   });
 

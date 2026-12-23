@@ -10,6 +10,7 @@ import { adaptadorIA, modeloPadrao } from '@/server/ia';
 import { integracaoWhatsApp } from '@/server/integracoes';
 import { googleAdsDa } from '@/server/google-ads';
 import { agendaGoogleDa, enderecoRetorno, escreverHoras, googleConfigurado } from '@/server/google-agenda';
+import { amostraDeHorarios } from '@/server/reunioes';
 import { telefoniaDa, ultimasLigacoes } from '@/server/ligacoes';
 import { quantosVencidos } from '@/server/limpeza';
 import { exigirCtx } from '@/server/sessao';
@@ -47,6 +48,7 @@ export default async function Configuracoes({ searchParams }: { searchParams: Pr
   if (ctx.papel !== 'admin') redirect('/painel');
   const [empresa, pessoas, zap, notas, telefonia, ligacoes, google, meet, volta] = await Promise.all([empresaPorId(ctx.empresaId), equipe(ctx), integracaoWhatsApp(ctx.empresaId), feedbacks(ctx), telefoniaDa(ctx.empresaId), ultimasLigacoes(ctx), googleAdsDa(ctx.empresaId), agendaGoogleDa(ctx.empresaId), searchParams.then((p) => (Object.hasOwn(VOLTA_GOOGLE, p.google ?? '') ? VOLTA_GOOGLE[p.google!] : null))]);
   const c = empresa!.config;
+  const amostra = amostraDeHorarios(empresa!, meet.config);
   const vencidos = await quantosVencidos(ctx, c.dados.guarda_meses);
   const ia = adaptadorIA();
   const base = process.env.APP_URL ?? '';
@@ -159,15 +161,18 @@ export default async function Configuracoes({ searchParams }: { searchParams: Pr
         <Formulario acao={salvarReunioesAcao} className="mt-5 grid gap-4 border-t border-linha pt-5 sm:grid-cols-2">
           <div className="sm:col-span-2"><Marcar id="ativa" rotulo="Marcar conversas pelo site" ajuda="Desligado, o site só recebe o pedido e a equipe chama a pessoa." marcado={meet.config.ativa} /></div>
           <fieldset className="grid gap-2 sm:col-span-2">
-            <legend className="rotulo">Horários de cada dia (deixe em branco os dias sem conversa)</legend>
+            <legend className="rotulo">Horários em que vocês podem (deixe em branco os dias sem conversa)</legend>
             {[1, 2, 3, 4, 5, 6, 0].map((d) => (
               <div key={d} className="grid grid-cols-[5.5rem_1fr] items-center gap-2"><label className="text-[15px]" htmlFor={`horas${d}`}>{DIAS_SEMANA[d]}</label><input className="campo" id={`horas${d}`} name={`horas${d}`} placeholder="9h, 10h, 14h30" autoComplete="off" defaultValue={escreverHoras(meet.config.semana[String(d)])} /></div>
             ))}
+            <p className="text-sm text-suave">O site não mostra todos: para cada data ele sorteia alguns destes (com 3, saem 2 ou 3), em partes diferentes do dia. O sorteio de cada data é fixo, então todo mundo vê os mesmos.</p>
             <p className="text-sm text-suave">O que estiver no Google Agenda como “Ocupado” some do site sozinho. Para folga ou férias, crie lá um evento e marque como “Ocupado”. Os feriados nacionais de data fixa já ficam de fora.</p>
           </fieldset>
           <Num id="conversa_min" rotulo="Duração de cada conversa (minutos)" valor={meet.config.duracao_min} min={15} max={240} />
           <Num id="dias_uteis_antes" rotulo="Dias úteis para se preparar antes" valor={meet.config.dias_uteis_antes} min={0} max={10} />
-          <Num id="dias_mostrados" rotulo="Quantos dias o site mostra" valor={meet.config.dias_mostrados} min={1} max={10} />
+          <Num id="janela_dias" rotulo="Até quantos dias para a frente" valor={meet.config.janela_dias} min={7} max={60} />
+          <Num id="por_dia" rotulo="Horários sorteados por dia (0 = mostrar todos)" valor={meet.config.por_dia} min={0} max={8} />
+          {amostra.length > 0 && <p className="text-sm text-suave sm:col-span-2"><strong className="text-tinta">Próximos dias no site (como está salvo):</strong> {amostra.map((d) => `${d.data.slice(8)}/${d.data.slice(5, 7)}: ${d.horas.join(', ')}`).join(' · ')}</p>}
           <div className="sm:col-span-2"><Enviar>Salvar horários</Enviar></div>
         </Formulario>
       </Secao>

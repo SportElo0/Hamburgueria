@@ -7,7 +7,7 @@ import { agendaGoogleDa, concluirConexao, desconectarGoogle, iniciarConexao, ler
 import { limparDadosAntigos } from '@/server/limpeza';
 import { excluirContato } from '@/server/oportunidades';
 import { receberPedido, type PedidoSalvo } from '@/server/pedidos';
-import { abrirConvite, conferirMarcadas, horariosDoConvite, horariosReuniao, marcarReuniao, mudarReuniao, nomeNoConvite, reunioes } from '@/server/reunioes';
+import { abrirConvite, amostraDeHorarios, conferirMarcadas, horariosDoConvite, horariosReuniao, marcarReuniao, mudarReuniao, nomeNoConvite, reunioes, sortearHoras } from '@/server/reunioes';
 import { contar, meta, novaEmpresa, pedido, unico, type Cenario } from './apoio';
 import { GoogleFalso } from './google-falso';
 
@@ -36,7 +36,7 @@ beforeAll(async () => {
   A = await novaEmpresa('Growlift Teste');
   B = await novaEmpresa('Outra Empresa');
   await conectar(A);
-  await salvarAjustesReunioes(A.admin, { ativa: true, semana: TODO_DIA, duracao_min: 45, dias_uteis_antes: 2, dias_mostrados: 5 });
+  await salvarAjustesReunioes(A.admin, { ativa: true, semana: TODO_DIA, duracao_min: 45, por_dia: 0, dias_uteis_antes: 2, janela_dias: 30 });
 });
 beforeEach(() => {
   google.eventos.clear();
@@ -79,7 +79,7 @@ describe('conectar o Google', () => {
     expect(lerHoras('9h, 10h; 14h30 16:00', 'segunda')).toEqual(['09:00', '10:00', '14:30', '16:00']);
     expect(escreverHoras(['09:00', '14:30'])).toBe('9h, 14h30');
     for (const ruim of ['25h', '9h75', 'manhã']) expect(() => lerHoras(ruim, 'terça')).toThrow(/Não entendi/);
-    const base = { ativa: true, duracao_min: 45, dias_uteis_antes: 2, dias_mostrados: 5 };
+    const base = { ativa: true, duracao_min: 45, por_dia: 0, dias_uteis_antes: 2, janela_dias: 30 };
     await expect(salvarAjustesReunioes(A.admin, { ...base, semana: { 1: ['09:00', '09:30'] } })).rejects.toThrow(/menos de 45 minutos/);
     await expect(salvarAjustesReunioes(A.admin, { ...base, semana: {} })).rejects.toThrow(/pelo menos um horário/);
     await expect(salvarAjustesReunioes(A.vendedor, { ...base, semana: TODO_DIA })).rejects.toThrow(/administrador/);
@@ -92,7 +92,9 @@ describe('dias e horários oferecidos', () => {
     const agora = new Date('2026-12-22T15:00:00Z');
     google.ocupado = [{ start: '2026-12-24T09:30:00-03:00', end: '2026-12-24T10:15:00-03:00' }, { start: '2026-12-28T00:00:00-03:00', end: '2026-12-29T00:00:00-03:00' }];
     const dias = await horariosReuniao(A.empresa, agora);
-    expect(dias.map((d) => d.data)).toEqual(['2026-12-24', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04']);
+    expect(dias.map((d) => d.data).slice(0, 5)).toEqual(['2026-12-24', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04']);
+    // Thirty days ahead, and not one more.
+    expect(dias.at(-1)!.data).toBe('2027-01-21');
     // The 45-minute conversation at 9h ends at 9h45: it touches the busy time too.
     expect(dias[0].horas.map((h) => h.texto)).toEqual(['14h30']);
     expect(dias[1].horas).toEqual([
@@ -100,6 +102,43 @@ describe('dias e horários oferecidos', () => {
       { id: '2026-12-29T13:00:00.000Z', texto: '10h' },
       { id: '2026-12-29T17:30:00.000Z', texto: '14h30' },
     ]);
+  });
+
+  it('sorteia 2 ou 3 horários por dia, em partes diferentes do dia, sempre os mesmos para cada data', async () => {
+    const possiveis = ['09:00', '10:00', '11:00', '14:00', '15:00', '16:00', '17:00', '19:00', '20:00'];
+    const min = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3));
+    const dias = Array.from({ length: 60 }, (_, i) => sortearHoras(possiveis, 3, `empresa:${i}`));
+    for (const hs of dias) {
+      expect([2, 3]).toContain(hs.length);
+      expect(new Set(hs.map((h) => (min(h) < 720 ? 'm' : min(h) < 1080 ? 't' : 'n'))).size).toBeGreaterThan(1);
+      hs.slice(1).forEach((h, i) => expect(min(h) - min(hs[i])).toBeGreaterThanOrEqual(120));
+    }
+    // Varied: both sizes, every hour used, many different days.
+    expect(new Set(dias.map((d) => d.length)).size).toBe(2);
+    expect(new Set(dias.flat()).size).toBe(possiveis.length);
+    expect(new Set(dias.map(String)).size).toBeGreaterThan(20);
+    expect(sortearHoras(possiveis, 3, 'empresa:7')).toEqual(dias[7]);
+    expect(sortearHoras(possiveis, 0, 'x')).toEqual(possiveis);
+    expect(sortearHoras(['09:00'], 3, 'x')).toEqual(['09:00']);
+    expect(sortearHoras([], 3, 'x')).toEqual([]);
+  });
+
+  it('horário fora do sorteio não pode ser marcado, e o marcado não é trocado por outro', async () => {
+    const c = await novaEmpresa('Sorteio');
+    await conectar(c);
+    // Without writing any hour, the connected company already has Monday to Friday, morning, afternoon and evening.
+    const { config } = await agendaGoogleDa(c.empresa.id);
+    expect(config).toMatchObject({ ativa: false, por_dia: 3, janela_dias: 30 });
+    await salvarAjustesReunioes(c.admin, { ...config, ativa: true });
+    const antes = await horariosReuniao(c.empresa);
+    const dia = antes[0];
+    expect(amostraDeHorarios(c.empresa, { ...config, ativa: true })[0]).toEqual({ data: dia.data, horas: dia.horas.map((h) => h.texto) });
+    const a = await chega(c);
+    const fora = ['09', '10', '11', '14', '15', '16', '17', '19', '20'].map((h) => new Date(`${dia.data}T${h}:00:00-03:00`).toISOString()).find((x) => !dia.horas.some((h) => h.id === x))!;
+    await expect(marcar(c, a.token, fora)).rejects.toThrow(/acabou de ser marcado/);
+    await marcar(c, a.token, dia.horas[0].id);
+    const depois = (await horariosReuniao(c.empresa)).find((d) => d.data === dia.data);
+    expect(depois?.horas ?? []).toEqual(dia.horas.slice(1));
   });
 
   it('empresa sem Google ou com a marcação desligada não oferece nada', async () => {
@@ -110,7 +149,7 @@ describe('dias e horários oferecidos', () => {
 
   it('só mostra os horários para quem mandou o pedido, e o código não serve em outra empresa nem depois de vencer', async () => {
     const a = await chega(A);
-    expect((await horariosDoConvite(A.empresa, a.token, unico())).length).toBe(5);
+    expect((await horariosDoConvite(A.empresa, a.token, unico())).length).toBeGreaterThan(15);
     await expect(horariosDoConvite(A.empresa, 'rn_inventado_inventado_inventado', unico())).rejects.toThrow(/expirou/);
     await expect(horariosDoConvite(B.empresa, a.token, unico())).rejects.toThrow(/expirou/);
     await q(`update convites_reuniao set expira_em = now() where oportunidade_id = $1`, [a.oportunidadeId]);
@@ -281,7 +320,7 @@ describe('depois de marcada', () => {
   it('chave recusada pelo Google: o site para de oferecer dias e a equipe recebe um aviso só', async () => {
     const c = await novaEmpresa('Chave Morta');
     await conectar(c);
-    await salvarAjustesReunioes(c.admin, { ativa: true, semana: TODO_DIA, duracao_min: 45, dias_uteis_antes: 0, dias_mostrados: 3 });
+    await salvarAjustesReunioes(c.admin, { ativa: true, semana: TODO_DIA, duracao_min: 45, por_dia: 0, dias_uteis_antes: 0, janela_dias: 30 });
     const a = await chega(c);
     google.chaveMorta = true;
     expect(await horariosDoConvite(c.empresa, a.token, unico())).toEqual([]);
@@ -292,6 +331,6 @@ describe('depois de marcada', () => {
     expect(await abrirConvite(c.empresa, b.oportunidadeId, 'x')).toBeNull();
     google.chaveMorta = false;
     await conectar(c);
-    expect((await horariosReuniao(c.empresa)).length).toBe(3);
+    expect((await horariosReuniao(c.empresa)).length).toBeGreaterThan(15);
   });
 });

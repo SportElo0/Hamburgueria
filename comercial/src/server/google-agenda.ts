@@ -36,15 +36,19 @@ export class ErroGoogle extends Error {
 
 /** Start times of one weekday, "09:00". */
 const Horas = z.array(z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/)).max(24);
+/** Monday to Friday, morning, afternoon and evening: what the draw starts from until the company writes its own hours. */
+const HORAS_PADRAO = ['09:00', '10:00', '11:00', '14:00', '15:00', '16:00', '17:00', '19:00', '20:00'];
 export const ConfigReunioes = z.object({
   ativa: z.boolean().default(false),
-  /** Weekday ("0" = Sunday) to start times. A day not listed has no meetings. */
-  semana: z.record(z.string().regex(/^[0-6]$/), Horas).default({}),
+  /** Weekday ("0" = Sunday) to the start times the team can do. A day not listed has no meetings. */
+  semana: z.record(z.string().regex(/^[0-6]$/), Horas).default(() => Object.fromEntries(['1', '2', '3', '4', '5'].map((d) => [d, HORAS_PADRAO]))),
+  /** How many of those hours the site offers each day (this many or one less, drawn per date). 0 = all of them. */
+  por_dia: z.number().int().min(0).max(8).default(3),
   duracao_min: z.number().int().min(15).max(240).default(45),
   /** Business days between the request and the first day offered: time to study the company. */
   dias_uteis_antes: z.number().int().min(0).max(10).default(2),
-  /** How many days with free hours the site shows. */
-  dias_mostrados: z.number().int().min(1).max(10).default(5),
+  /** How many days ahead the site's calendar goes. */
+  janela_dias: z.number().int().min(7).max(60).default(30),
   /** The connected Google account, only to show it in the panel. */
   conta: z.string().max(200).default(''),
   conectado_em: z.string().default(''),
@@ -72,7 +76,7 @@ async function gravarConfig(empresaId: string, mudar: Partial<ConfigReunioes>, u
   );
 }
 
-const Ajustes = ConfigReunioes.pick({ ativa: true, semana: true, duracao_min: true, dias_uteis_antes: true, dias_mostrados: true });
+const Ajustes = ConfigReunioes.pick({ ativa: true, semana: true, por_dia: true, duracao_min: true, dias_uteis_antes: true, janela_dias: true });
 export async function salvarAjustesReunioes(ctx: Ctx, entrada: z.input<typeof Ajustes>) {
   exigirAdmin(ctx);
   exigirNaoVisitante(ctx);

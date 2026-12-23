@@ -227,7 +227,7 @@ Menu **Agenda** (todos) e Configurações › Agenda (administrador): dias da se
 
 ## Conversa pelo Google Meet (marcada no site, 23/12/2026)
 
-Quem manda o formulário do site escolhe na hora o dia e o horário de uma conversa. A reunião nasce no Google Agenda da empresa com um link novo do Meet, o próprio Google manda o convite para o e-mail da pessoa, e a equipe recebe uma tarefa só: dia, link, e-mail e as respostas do formulário (a tarefa de “primeiro contato” daquele pedido se fecha sozinha). **Estado: pronto e testado com um Google de mentira (`test/google-falso.ts`); ainda não ligado a uma conta real.**
+Quem manda o formulário do site vê um calendário dos próximos 30 dias e escolhe na hora o dia e o horário de uma conversa. A reunião nasce no Google Agenda da empresa com um link novo do Meet, o próprio Google manda o convite para o e-mail da pessoa, e a equipe recebe uma tarefa só: dia, link, e-mail e as respostas do formulário (a tarefa de “primeiro contato” daquele pedido se fecha sozinha). **Estado: pronto e testado com um Google de mentira (`test/google-falso.ts`); ainda não ligado a uma conta real.**
 
 **Ligar (uma vez, por um dos sócios maior de idade, dono do projeto no Google Cloud):**
 
@@ -235,9 +235,9 @@ Quem manda o formulário do site escolhe na hora o dia e o horário de uma conve
 2. Google Auth Platform (tela de consentimento): tipo “Externo” e situação **“Em produção”**. Em “Teste”, o Google derruba a conexão depois de 7 dias.
 3. Clientes › Criar cliente › **Aplicativo da Web**. Em “URIs de redirecionamento autorizados”: `https://growlift-sistema.vercel.app/api/google/retorno` (igual, letra por letra). O segredo aparece uma vez só.
 4. Vercel, projeto `growlift-sistema`, variáveis de Production do tipo Sensitive: `GOOGLE_AGENDA_CLIENT_ID` e `GOOGLE_AGENDA_CLIENT_SECRET`. Nunca no repositório nem na conversa. Publicar de novo.
-5. No painel: Configurações › **Conversa pelo Google Meet** › Conectar o Google (deixar as duas permissões marcadas), escrever os horários de cada dia e ligar “Marcar conversas pelo site”.
+5. No painel: Configurações › **Conversa pelo Google Meet** › Conectar o Google (deixar as duas permissões marcadas), conferir os horários de cada dia e ligar “Marcar conversas pelo site”.
 
-**Como decide os horários:** os escritos em Configurações, a partir de N dias úteis (para dar tempo de estudar a empresa), sem feriados nacionais de data fixa, menos o que está “Ocupado” no Google Agenda e o que já foi marcado. Folga ou férias: criar um evento no Google Agenda e marcar como “Ocupado” (evento de dia inteiro nasce como “Disponível”). Mudou ou cancelou no Google Agenda: o painel acompanha quando alguém abre a Agenda.
+**Como decide os horários:** em Configurações ficam os horários em que a equipe pode (já vem de segunda a sexta: 9h, 10h, 11h, 14h, 15h, 16h, 17h, 19h e 20h). O site não mostra todos: para cada data sorteia 2 ou 3 (campo “Horários sorteados por dia”; 0 mostra todos), com pelo menos duas horas entre eles e em partes diferentes do dia. O sorteio sai da própria data: todo mundo vê os mesmos, e um horário marcado não é trocado por outro. O calendário começa depois de N dias úteis (para dar tempo de estudar a empresa), vai até 30 dias, sem feriados nacionais de data fixa, menos o que está “Ocupado” no Google Agenda e o que já foi marcado. Folga ou férias: criar um evento no Google Agenda e marcar como “Ocupado” (evento de dia inteiro nasce como “Disponível”). Mudou ou cancelou no Google Agenda: o painel acompanha quando alguém abre a Agenda.
 
 **Rotas públicas** (JSON, com a chave da empresa): `POST /api/publico/pedidos` devolve `reuniao` (código daquele pedido, vale 24 horas; `null` se a marcação está desligada); `POST /api/publico/reunioes/horarios` `{chave, reuniao}` devolve `dias`; `POST /api/publico/reunioes` `{chave, reuniao, inicio, email}` devolve `quando`, `inicio` e `meet`.
 

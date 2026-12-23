@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { z } from 'zod';
 import { instanteLocal, textoHorario } from './agenda';
 import { ator, criarTarefa, dentroDoLimite, registrar, type Ctx } from './contexto';
@@ -18,8 +19,6 @@ export const NOME_ESTADO_REUNIAO = { reservada: 'Marcando', marcada: 'Marcada', 
 export type EstadoReuniao = keyof typeof NOME_ESTADO_REUNIAO;
 const MAX_POR_DIA = 20;
 const CONVITE_HORAS = 24;
-/** How far ahead the site looks for days with free hours. */
-const JANELA_DIAS = 30;
 /** Fixed national holidays (day/month). Others are blocked in Google Calendar itself, with an event marked as busy. */
 const FERIADOS = new Set(['01-01', '04-21', '05-01', '09-07', '10-12', '11-02', '11-15', '11-20', '12-25']);
 
@@ -34,18 +33,40 @@ export interface DiaLivre {
 const cruza = (p: Periodo, inicio: Date, fim: Date) => p.inicio < fim && p.fim > inicio;
 const horaCurta = (h: string) => `${Number(h.slice(0, 2))}h${h.slice(3) === '00' ? '' : h.slice(3)}`;
 
-/** Every start time the settings allow, before looking at what is taken. */
-function candidatos(c: ConfigReunioes, fuso: string, agora: Date): { data: string; hora: string; inicio: Date; fim: Date }[] {
+/**
+ * The hours offered on one date: two or three (setting `por_dia`) out of the ones the team can do, at least two hours
+ * apart and, while possible, from different parts of the day. Drawn from the date itself, so every visitor sees the
+ * same hours and a booked one is not replaced by another.
+ */
+export function sortearHoras(possiveis: string[], porDia: number, chave: string): string[] {
+  if (!porDia || possiveis.length <= 1) return possiveis;
+  const sorte = (x: string) => createHash('sha256').update(`${chave}:${x}`).digest().readUInt32BE(0);
+  const quantas = Math.max(1, porDia - (sorte('quantas') % 2));
+  const min = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3));
+  const parte = (h: string) => (min(h) < 720 ? 'manhã' : min(h) < 1080 ? 'tarde' : 'noite');
+  const fila = [...possiveis].sort((a, b) => sorte(a) - sorte(b));
+  const escolhidas: string[] = [];
+  const cabe = (h: string) => escolhidas.every((e) => Math.abs(min(e) - min(h)) >= 120);
+  while (escolhidas.length < quantas) {
+    const h = (escolhidas.length < 2 ? fila.find((x) => cabe(x) && escolhidas.every((e) => parte(e) !== parte(x))) : undefined) ?? fila.find(cabe);
+    if (!h) break;
+    escolhidas.push(h);
+  }
+  return escolhidas.sort();
+}
+
+/** Every start time the site may offer, before looking at what is taken. */
+function candidatos(c: ConfigReunioes, chave: string, fuso: string, agora: Date): { data: string; hora: string; inicio: Date; fim: Date }[] {
   const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: fuso }).format(agora).split('-').map(Number);
   const lista: { data: string; hora: string; inicio: Date; fim: Date }[] = [];
   let uteis = 0;
-  for (let n = 0; n <= JANELA_DIAS; n++) {
+  for (let n = 0; n <= c.janela_dias; n++) {
     const d = new Date(Date.UTC(hoje[0], hoje[1] - 1, hoje[2] + n));
     const data = d.toISOString().slice(0, 10);
     if (FERIADOS.has(data.slice(5))) continue;
     if (n > 0 && d.getUTCDay() % 6 !== 0) uteis++;
     if (uteis < c.dias_uteis_antes) continue;
-    for (const hora of c.semana[String(d.getUTCDay())] ?? []) {
+    for (const hora of sortearHoras(c.semana[String(d.getUTCDay())] ?? [], c.por_dia, `${chave}:${data}`)) {
       const inicio = instanteLocal(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), Number(hora.slice(0, 2)), Number(hora.slice(3)), fuso);
       // Even with no notice asked, never less than two hours ahead.
       if (inicio.getTime() < agora.getTime() + 2 * 3_600_000) continue;
@@ -55,11 +76,17 @@ function candidatos(c: ConfigReunioes, fuso: string, agora: Date): { data: strin
   return lista;
 }
 
+/** What the site would offer on the next days if nothing were taken, for the team to check in the settings. */
+export const amostraDeHorarios = (empresa: Empresa, config: ConfigReunioes, dias = 8, agora = new Date()) => {
+  const porData = Map.groupBy(candidatos(config, empresa.id, empresa.config.regras.fuso, agora), (h) => h.data);
+  return [...porData].slice(0, dias).map(([data, hs]) => ({ data, horas: hs.map((h) => horaCurta(h.hora)) }));
+};
+
 /** Free hours: what the settings allow, minus what is busy in Google Calendar and what is being booked right now. */
 export async function horariosReuniao(empresa: Empresa, agora = new Date()): Promise<DiaLivre[]> {
   const { config, conectada } = await agendaGoogleDa(empresa.id);
   if (!config.ativa || !conectada || !googleConfigurado()) return [];
-  const todos = candidatos(config, empresa.config.regras.fuso, agora);
+  const todos = candidatos(config, empresa.id, empresa.config.regras.fuso, agora);
   if (!todos.length) return [];
   const [google, segurando] = await Promise.all([
     ocupados(empresa.id, todos[0].inicio, todos.at(-1)!.fim),
@@ -70,10 +97,7 @@ export async function horariosReuniao(empresa: Empresa, agora = new Date()): Pro
   for (const h of todos) {
     if (tomados.some((p) => cruza(p, h.inicio, h.fim))) continue;
     const dia = dias.get(h.data) ?? { data: h.data, horas: [] };
-    if (!dias.has(h.data)) {
-      if (dias.size === config.dias_mostrados) break;
-      dias.set(h.data, dia);
-    }
+    dias.set(h.data, dia);
     dia.horas.push({ id: h.inicio.toISOString(), texto: horaCurta(h.hora) });
   }
   return [...dias.values()];
