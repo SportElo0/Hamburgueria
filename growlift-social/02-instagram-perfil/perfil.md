@@ -96,3 +96,18 @@ Você instala, a gente cuida do cliente 🔧
 **Como montei (sem dado de desempenho, é prática comum de perfis de serviço):** primeira linha diz pra quem é, linhas curtas com um emoji de marcador cada, um benefício por linha e o convite por último. Sem promessa de resultado e sem preço. Depois de 2 semanas, comparem visitas ao perfil e cliques no link com a bio A e depois com a B.
 
 **Link:** https://calendar.app.google/4qCr5EH53uhESZPf6 (marcar conversa). **Categoria:** Serviço de marketing ou a mais próxima.
+
+### DECIDIDO (23/12/2026)
+
+**Nome do perfil:** `Growlift | Sistema p/ Instalação e Eletros` (42 caracteres)
+
+**Bio (opção C):**
+
+```
+Você instala, a gente cuida do cliente 🔧
+📲 Responde no WhatsApp na hora
+⭐ Pede avaliação e traz cliente antigo de volta
+👇 Marque uma conversa
+```
+
+Link da bio: https://calendar.app.google/4qCr5EH53uhESZPf6
