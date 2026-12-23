@@ -225,6 +225,26 @@ Menu **Agenda** (todos) e Configurações › Agenda (administrador): dias da se
 - **Google Agenda:** cada pessoa cria um endereço secreto (Agenda › “Criar meu link da agenda”) e assina no Google Agenda (“Do URL”). Administrador vê as visitas da empresa; vendedor, as dele. Mostra só o primeiro nome e o endereço. O Google atualiza esse tipo de agenda a cada algumas horas. Cada visita também tem “Pôr no Google Agenda”. Sincronização em tempo real com o Google (login com a conta Google) fica para depois.
 - Gatilho de fluxo “Quando uma visita é marcada”.
 
+## Conversa pelo Google Meet (marcada no site, 23/12/2026)
+
+Quem manda o formulário do site escolhe na hora o dia e o horário de uma conversa. A reunião nasce no Google Agenda da empresa com um link novo do Meet, o próprio Google manda o convite para o e-mail da pessoa, e a equipe recebe uma tarefa só: dia, link, e-mail e as respostas do formulário (a tarefa de “primeiro contato” daquele pedido se fecha sozinha). **Estado: pronto e testado com um Google de mentira (`test/google-falso.ts`); ainda não ligado a uma conta real.**
+
+**Ligar (uma vez, por um dos sócios maior de idade, dono do projeto no Google Cloud):**
+
+1. Google Cloud › APIs e serviços › Biblioteca: ativar a **Google Calendar API**.
+2. Google Auth Platform (tela de consentimento): tipo “Externo” e situação **“Em produção”**. Em “Teste”, o Google derruba a conexão depois de 7 dias.
+3. Clientes › Criar cliente › **Aplicativo da Web**. Em “URIs de redirecionamento autorizados”: `https://growlift-sistema.vercel.app/api/google/retorno` (igual, letra por letra). O segredo aparece uma vez só.
+4. Vercel, projeto `growlift-sistema`, variáveis de Production do tipo Sensitive: `GOOGLE_AGENDA_CLIENT_ID` e `GOOGLE_AGENDA_CLIENT_SECRET`. Nunca no repositório nem na conversa. Publicar de novo.
+5. No painel: Configurações › **Conversa pelo Google Meet** › Conectar o Google (deixar as duas permissões marcadas), escrever os horários de cada dia e ligar “Marcar conversas pelo site”.
+
+**Como decide os horários:** os escritos em Configurações, a partir de N dias úteis (para dar tempo de estudar a empresa), sem feriados nacionais de data fixa, menos o que está “Ocupado” no Google Agenda e o que já foi marcado. Folga ou férias: criar um evento no Google Agenda e marcar como “Ocupado” (evento de dia inteiro nasce como “Disponível”). Mudou ou cancelou no Google Agenda: o painel acompanha quando alguém abre a Agenda.
+
+**Rotas públicas** (JSON, com a chave da empresa): `POST /api/publico/pedidos` devolve `reuniao` (código daquele pedido, vale 24 horas; `null` se a marcação está desligada); `POST /api/publico/reunioes/horarios` `{chave, reuniao}` devolve `dias`; `POST /api/publico/reunioes` `{chave, reuniao, inicio, email}` devolve `quando`, `inicio` e `meet`.
+
+**Regras:** só marca quem acabou de mandar o formulário; uma conversa futura por WhatsApp; no máximo 20 por dia por empresa; dois ao mesmo tempo no mesmo horário, só um fica; repetir o envio devolve a mesma reunião. O convite leva só o nome da empresa (sem link nem telefone), nunca as respostas do formulário. Se o Google não responde, o site diz a verdade e a equipe recebe a tarefa “Marcar à mão”. Se o Google derruba a conexão, o site para de oferecer dias e os administradores recebem um aviso. Excluir o contato apaga também a reunião no Google.
+
+Código: `src/server/google-agenda.ts` (conexão e chamadas), `src/server/reunioes.ts` (regras), `migrations/020_reunioes.sql`, `test/reunioes.test.ts`. Página do site: `growlift-novo/`. Para testar sem Google: `npx tsx test/google-falso.ts 4599` e as variáveis `GOOGLE_AGENDA_LOGIN_URL`, `GOOGLE_AGENDA_TOKEN_BASE` e `GOOGLE_AGENDA_API_BASE` apontando para ele.
+
 ## Agenda por profissional e página de agendamento
 
 Com profissionais cadastrados (Agenda › “Profissionais e horário de trabalho”, só o dono), a agenda passa a ser de cada um (código em `src/server/profissionais.ts`; sem profissionais, tudo continua como antes):

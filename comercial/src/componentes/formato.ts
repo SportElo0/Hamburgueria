@@ -38,6 +38,8 @@ export const NOME_EVENTO: Record<string, string> = {
   proposta_recusada: 'Cliente recusou a proposta',
   proposta_cancelada: 'Proposta cancelada',
   visita_alterada: 'Visita alterada',
+  reuniao_marcada: 'Conversa marcada pelo site',
+  reuniao_alterada: 'Conversa alterada',
   etapa_alterada: 'Etapa alterada',
   responsavel_alterado: 'Responsável alterado',
   proxima_acao_definida: 'Próxima ação definida',

@@ -2,10 +2,12 @@ import Link from 'next/link';
 import { linkAgendaAcao } from '@/app/acoes';
 import { Enviar, Formulario } from '@/componentes/formulario';
 import { Vazio } from '@/componentes/pedacos';
+import { CartaoReuniao } from '@/componentes/reuniao';
 import { CartaoVisita } from '@/componentes/visita';
 import { horariosLivres, temLinkAgenda, textoHorario, visitas } from '@/server/agenda';
 import { empresaPorId } from '@/server/empresas';
 import { exigirCtx } from '@/server/sessao';
+import { conferirMarcadas, reunioes } from '@/server/reunioes';
 import { dataLocal, dataValida, usaProfissionais } from '@/server/profissionais';
 import { Horarios } from './horarios';
 
@@ -24,10 +26,13 @@ export default async function Agenda({ searchParams }: { searchParams: Promise<{
   const agora = new Date();
   // Today's visits that already started stay on the main list until the day ends.
   const inicioHoje = new Date(agora.getTime() - 12 * 3_600_000);
-  const [lista, livres, temLink] = await Promise.all([
+  // Meetings moved or cancelled in Google Calendar; the page does not wait long for Google.
+  if (!passadas) await Promise.race([conferirMarcadas(ctx.empresaId), new Promise((ok) => setTimeout(ok, 3500))]);
+  const [lista, livres, temLink, conversas] = await Promise.all([
     passadas ? visitas(ctx, new Date(agora.getTime() - 30 * DIA_MS), agora) : visitas(ctx, inicioHoje, new Date(agora.getTime() + 60 * DIA_MS)),
     horariosLivres(empresa, 6, agora),
     temLinkAgenda(ctx),
+    passadas ? reunioes(ctx, new Date(agora.getTime() - 30 * DIA_MS), agora) : reunioes(ctx, inicioHoje, new Date(agora.getTime() + 60 * DIA_MS)),
   ]);
   const ordenada = passadas ? [...lista].reverse() : lista;
   const porDia = new Map<string, typeof lista>();
@@ -48,7 +53,7 @@ export default async function Agenda({ searchParams }: { searchParams: Promise<{
           <a className="text-sm font-semibold text-marca underline-offset-2 hover:underline" href={`/agendar/${empresa.slug}`} target="_blank" rel="noreferrer">Ver a página em que o cliente marca ↗</a>
         )}
       </div>
-      {!empresa.config.agenda.ativa && (
+      {!empresa.config.agenda.ativa && conversas.length === 0 && (
         <p className="aviso bg-alerta-clara text-alerta">A agenda está desligada: dá para marcar visitas pela oportunidade, mas a assistente não oferece horários. {ctx.papel === 'admin' ? <Link className="underline" href="/painel/configuracoes#agenda">Ligar em Configurações</Link> : 'Peça ao administrador para ligar.'}</p>
       )}
       <nav aria-label="O que ver" className="flex flex-wrap gap-1">
@@ -58,6 +63,14 @@ export default async function Agenda({ searchParams }: { searchParams: Promise<{
         {!comProfissionais && ctx.papel === 'admin' && <Link href="/painel/agenda/profissionais" className="inline-flex min-h-10 items-center rounded-lg px-3 text-sm font-semibold text-marca">+ Cadastrar profissionais</Link>}
       </nav>
 
+      {conversas.length > 0 && (
+        <section className="cartao p-4" aria-labelledby="t-conversas">
+          <h2 id="t-conversas" className="font-bold">Conversas pelo Google Meet</h2>
+          <ul className="divide-y divide-linha">{(passadas ? [...conversas].reverse() : conversas).map((r) => <CartaoReuniao key={r.id} r={r} fuso={fuso} />)}</ul>
+          {!passadas && <p className="mt-2 text-sm text-suave">Para mudar o dia, mude no Google Agenda: ele avisa a pessoa e esta lista acompanha.</p>}
+        </section>
+      )}
+
       {ver === 'horarios' ? (
         <>
           <Horarios ctx={ctx} empresa={empresa} dia={dia} />
@@ -66,7 +79,7 @@ export default async function Agenda({ searchParams }: { searchParams: Promise<{
       ) : (
       <>
 
-      {ordenada.length === 0 ? (
+      {ordenada.length === 0 ? conversas.length === 0 && (
         <Vazio titulo={passadas ? 'Nenhuma visita nos últimos 30 dias.' : 'Nenhuma visita marcada.'}>Visitas são marcadas pela assistente (quando o cliente escolhe um horário) ou na página da oportunidade.</Vazio>
       ) : (
         [...porDia.entries()].map(([dia, vs]) => (

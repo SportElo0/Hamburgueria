@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
-import { convidarAcao, gerarChaveGoogleAcao, gerarChaveTelefoniaAcao, membroAcao, removerModeloEquipeAcao, responsavelPadraoAcao, salvarConfigAcao, salvarModeloEquipeAcao, salvarWhatsAppAcao, simularLigacaoAcao } from '@/app/acoes';
+import { convidarAcao, gerarChaveGoogleAcao, gerarChaveTelefoniaAcao, membroAcao, removerModeloEquipeAcao, responsavelPadraoAcao, salvarConfigAcao, salvarModeloEquipeAcao, salvarReunioesAcao, desconectarGoogleAcao, salvarWhatsAppAcao, simularLigacaoAcao } from '@/app/acoes';
 import { dataHora } from '@/componentes/formato';
 import { Enviar, Formulario } from '@/componentes/formulario';
 import { feedbacks } from '@/server/avaliacoes';
@@ -9,6 +9,7 @@ import { empresaPorId, equipe } from '@/server/empresas';
 import { adaptadorIA, modeloPadrao } from '@/server/ia';
 import { integracaoWhatsApp } from '@/server/integracoes';
 import { googleAdsDa } from '@/server/google-ads';
+import { agendaGoogleDa, enderecoRetorno, escreverHoras, googleConfigurado } from '@/server/google-agenda';
 import { telefoniaDa, ultimasLigacoes } from '@/server/ligacoes';
 import { quantosVencidos } from '@/server/limpeza';
 import { exigirCtx } from '@/server/sessao';
@@ -29,10 +30,22 @@ const Marcar = ({ id, rotulo, ajuda, marcado }: { id: string; rotulo: string; aj
   <label className="flex min-h-11 items-start gap-3 text-[15px]"><input type="checkbox" name={id} defaultChecked={marcado} className="mt-1 h-5 w-5 accent-[#175cd3]" /><span><span className="font-semibold text-tinta">{rotulo}</span>{ajuda && <span className="block text-sm text-suave">{ajuda}</span>}</span></label>
 );
 
-export default async function Configuracoes() {
+/** What happened on Google's screen (code left in the address by /api/google/retorno). */
+const VOLTA_GOOGLE: Record<string, { ok?: boolean; texto: string }> = {
+  ok: { ok: true, texto: 'Google conectado. Agora confira os dias e horários e ligue a marcação pelo site.' },
+  recusado: { texto: 'A conexão foi cancelada na tela do Google.' },
+  permissao: { texto: 'Faltou marcar as permissões da agenda na tela do Google. Conecte de novo e deixe as duas marcadas.' },
+  expirou: { texto: 'A conexão demorou demais ou começou em outro navegador. Tente de novo.' },
+  falhou: { texto: 'O Google não aceitou a conexão. Tente de novo.' },
+  configurar: { texto: 'Falta configurar o acesso ao Google no servidor.' },
+  entrar: { texto: 'Entre no painel e tente de novo.' },
+};
+const DIAS_SEMANA = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
+
+export default async function Configuracoes({ searchParams }: { searchParams: Promise<{ google?: string }> }) {
   const ctx = await exigirCtx();
   if (ctx.papel !== 'admin') redirect('/painel');
-  const [empresa, pessoas, zap, notas, telefonia, ligacoes, google] = await Promise.all([empresaPorId(ctx.empresaId), equipe(ctx), integracaoWhatsApp(ctx.empresaId), feedbacks(ctx), telefoniaDa(ctx.empresaId), ultimasLigacoes(ctx), googleAdsDa(ctx.empresaId)]);
+  const [empresa, pessoas, zap, notas, telefonia, ligacoes, google, meet, volta] = await Promise.all([empresaPorId(ctx.empresaId), equipe(ctx), integracaoWhatsApp(ctx.empresaId), feedbacks(ctx), telefoniaDa(ctx.empresaId), ultimasLigacoes(ctx), googleAdsDa(ctx.empresaId), agendaGoogleDa(ctx.empresaId), searchParams.then((p) => (Object.hasOwn(VOLTA_GOOGLE, p.google ?? '') ? VOLTA_GOOGLE[p.google!] : null))]);
   const c = empresa!.config;
   const vencidos = await quantosVencidos(ctx, c.dados.guarda_meses);
   const ia = adaptadorIA();
@@ -42,7 +55,7 @@ export default async function Configuracoes() {
     <div className="max-w-3xl space-y-4">
       <h1 className="text-2xl font-bold">Configurações e integrações</h1>
       <nav aria-label="Seções" className="flex flex-wrap gap-x-4 gap-y-1 text-[15px]">
-        {[['equipe', 'Equipe'], ['regras', 'Regras de acompanhamento'], ['agenda', 'Agenda'], ['ia', 'Assistente'], ['whatsapp', 'WhatsApp'], ['ligacoes', 'Ligações não atendidas'], ['avaliacao', 'Avaliações'], ['site', 'Site'], ['integrar', 'Formulário no seu site'], ['dados', 'Dados']].map(([id, n]) => <a key={id} className="underline" href={`#${id}`}>{n}</a>)}
+        {[['equipe', 'Equipe'], ['regras', 'Regras de acompanhamento'], ['agenda', 'Agenda'], ['reunioes', 'Conversa pelo Google Meet'], ['ia', 'Assistente'], ['whatsapp', 'WhatsApp'], ['ligacoes', 'Ligações não atendidas'], ['avaliacao', 'Avaliações'], ['site', 'Site'], ['integrar', 'Formulário no seu site'], ['dados', 'Dados']].map(([id, n]) => <a key={id} className="underline" href={`#${id}`}>{n}</a>)}
       </nav>
 
       <Secao id="equipe" titulo="Equipe" nota="Administradores gerenciam equipe, conteúdo e configurações. Vendedores atendem e movimentam oportunidades.">
@@ -127,6 +140,35 @@ export default async function Configuracoes() {
           <div className="sm:col-span-2"><Marcar id="ia_marca" rotulo="A assistente oferece horários e marca a visita" ajuda="Desligado, ela só anota a preferência do cliente e a equipe combina." marcado={c.agenda.ia_marca} /></div>
           <div className="sm:col-span-2"><Marcar id="lembrete" rotulo="Lembrete pelo WhatsApp um dia antes" ajuda="Depois de marcar pelo WhatsApp, a assistente pergunta se o cliente quer o lembrete; só vai para quem respondeu SIM, pediu à equipe ou autorizou no formulário. É cancelado se a visita for cancelada ou remarcada." marcado={c.agenda.lembrete} /></div>
           <div className="sm:col-span-2"><Enviar>Salvar agenda</Enviar></div>
+        </Formulario>
+      </Secao>
+
+      <Secao id="reunioes" titulo="Conversa pelo Google Meet" nota="Depois de mandar o formulário do site, a pessoa escolhe o dia e a hora. A reunião nasce no Google Agenda de vocês com um link novo do Meet, o Google manda o convite para ela e a equipe recebe a tarefa com os dados da empresa.">
+        {volta && <p role="status" className={`aviso mb-3 ${volta.ok ? 'bg-ok-clara text-ok' : 'bg-erro-clara text-erro'}`}>{volta.texto}</p>}
+        <p className={`aviso ${meet.conectada ? 'bg-ok-clara text-ok' : 'bg-alerta-clara text-alerta'}`}>
+          {meet.conectada ? `Google conectado${meet.config.conta ? `: ${meet.config.conta}` : ''}. ${meet.config.ativa ? 'O site está oferecendo dias.' : 'A marcação pelo site ainda está desligada.'}` : meet.config.precisa_reconectar ? 'O Google desconectou: o site parou de oferecer dias. Conecte de novo.' : 'Nenhum Google conectado ainda.'}
+        </p>
+        {googleConfigurado() ? (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <form action="/api/google/conectar" method="post"><button type="submit" className={meet.conectada ? 'botao-2' : 'botao'}>{meet.conectada ? 'Trocar a conta do Google' : 'Conectar o Google'}</button></form>
+            {meet.conectada && <Formulario acao={desconectarGoogleAcao}><Enviar secundario>Desconectar</Enviar></Formulario>}
+          </div>
+        ) : (
+          <p className="mt-3 text-[15px] text-suave">Falta criar o acesso no Google Cloud (passo a passo no README, “Conversa pelo Google Meet”). O endereço de retorno para colar lá é <code className="break-all">{enderecoRetorno()}</code></p>
+        )}
+        <Formulario acao={salvarReunioesAcao} className="mt-5 grid gap-4 border-t border-linha pt-5 sm:grid-cols-2">
+          <div className="sm:col-span-2"><Marcar id="ativa" rotulo="Marcar conversas pelo site" ajuda="Desligado, o site só recebe o pedido e a equipe chama a pessoa." marcado={meet.config.ativa} /></div>
+          <fieldset className="grid gap-2 sm:col-span-2">
+            <legend className="rotulo">Horários de cada dia (deixe em branco os dias sem conversa)</legend>
+            {[1, 2, 3, 4, 5, 6, 0].map((d) => (
+              <div key={d} className="grid grid-cols-[5.5rem_1fr] items-center gap-2"><label className="text-[15px]" htmlFor={`horas${d}`}>{DIAS_SEMANA[d]}</label><input className="campo" id={`horas${d}`} name={`horas${d}`} placeholder="9h, 10h, 14h30" autoComplete="off" defaultValue={escreverHoras(meet.config.semana[String(d)])} /></div>
+            ))}
+            <p className="text-sm text-suave">O que estiver no Google Agenda como “Ocupado” some do site sozinho. Para folga ou férias, crie lá um evento e marque como “Ocupado”. Os feriados nacionais de data fixa já ficam de fora.</p>
+          </fieldset>
+          <Num id="conversa_min" rotulo="Duração de cada conversa (minutos)" valor={meet.config.duracao_min} min={15} max={240} />
+          <Num id="dias_uteis_antes" rotulo="Dias úteis para se preparar antes" valor={meet.config.dias_uteis_antes} min={0} max={10} />
+          <Num id="dias_mostrados" rotulo="Quantos dias o site mostra" valor={meet.config.dias_mostrados} min={1} max={10} />
+          <div className="sm:col-span-2"><Enviar>Salvar horários</Enviar></div>
         </Formulario>
       </Secao>
 

@@ -20,6 +20,8 @@ import { tx, um } from '@/server/db';
 import { ErroDeFormulario, receberPedido } from '@/server/pedidos';
 import { CONDICOES, MODELOS_DE_FLUXO, excluirFluxo, salvarFluxo, type EntradaFluxo } from '@/server/fluxos';
 import { gerarChaveGoogle } from '@/server/google-ads';
+import { desconectarGoogle, lerHoras, salvarAjustesReunioes } from '@/server/google-agenda';
+import { mudarReuniao } from '@/server/reunioes';
 import { removerModeloEquipe, salvarModeloEquipe, salvarWhatsApp } from '@/server/integracoes';
 import { gerarChaveTelefonia, simularLigacaoPerdida } from '@/server/ligacoes';
 import { salvarInvestimento } from '@/server/anuncios';
@@ -765,6 +767,31 @@ export const linkAgendaAcao = async () =>
   tentar(async () => {
     const token = await criarLinkAgenda(await exigirCtx());
     return { ok: 'Link criado. Ele aparece só agora: no Google Agenda, use “Outras agendas” › “+” › “Do URL” e cole o endereço. O link anterior parou de valer.', copiar: `${process.env.APP_URL ?? ''}/api/agenda/${token}` };
+  });
+
+/* ---------- Google Meet conversations booked on the site ---------- */
+
+const DIAS_SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+export const salvarReunioesAcao = async (_: Retorno, fd: FormData) =>
+  tentar(async () => {
+    const semana = Object.fromEntries(DIAS_SEMANA.map((nome, d) => [String(d), lerHoras(t(fd, `horas${d}`), nome)]).filter(([, hs]) => hs.length));
+    await salvarAjustesReunioes(await exigirCtx(), { ativa: fd.get('ativa') === 'on', semana, duracao_min: Number(t(fd, 'conversa_min')), dias_uteis_antes: Number(t(fd, 'dias_uteis_antes')), dias_mostrados: Number(t(fd, 'dias_mostrados')) });
+    return { ok: 'Horários das conversas salvos.' };
+  });
+
+export const desconectarGoogleAcao = async () =>
+  tentar(async () => {
+    await desconectarGoogle(await exigirCtx());
+    return { ok: 'Google desconectado. As conversas já marcadas continuam na agenda.' };
+  });
+
+export const reuniaoAcao = async (_: Retorno, fd: FormData) =>
+  tentar(async () => {
+    const acao = t(fd, 'acao');
+    if (acao !== 'realizada' && acao !== 'faltou' && acao !== 'cancelada') throw new ErroDeUso('Ação inválida.');
+    const { avisada } = await mudarReuniao(await exigirCtx(), t(fd, 'id'), acao);
+    if (acao !== 'cancelada') return { ok: 'Conversa atualizada.' };
+    return { ok: avisada ? 'Conversa cancelada. O Google avisa a pessoa por e-mail.' : 'Conversa cancelada aqui, mas ela não está nesta conta do Google: avise a pessoa e apague na outra conta.' };
   });
 
 /* ---------- Ads ---------- */

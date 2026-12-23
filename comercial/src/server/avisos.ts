@@ -27,7 +27,7 @@ export function grupoDoTipo(tipo: string): Grupo {
   if (tipo === 'conversa' || tipo === 'tarefa:assumir_conversa') return 'conversas';
   if (tipo === 'tarefa:retornar_ligacao') return 'ligacoes';
   if (tipo === 'tarefa:avaliacao_baixa') return 'avaliacoes';
-  if (tipo === 'agenda' || tipo === 'tarefa:confirmar_visita') return 'agenda';
+  if (tipo === 'agenda' || tipo === 'tarefa:confirmar_visita' || tipo === 'tarefa:preparar_reuniao' || tipo === 'tarefa:combinar_reuniao') return 'agenda';
   if (tipo === 'proposta') return 'propostas';
   if (tipo === 'resumo') return 'resumo';
   if (tipo.startsWith('tarefa') || tipo === 'atribuicao' || tipo === 'fluxo') return 'tarefas';

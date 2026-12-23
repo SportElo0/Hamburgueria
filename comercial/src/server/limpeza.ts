@@ -15,6 +15,7 @@ function sqlVencidos(limite: number) {
     where c.empresa_id = $1
       and not exists (select 1 from oportunidades o where o.contato_id = c.id and o.etapa = 'ganho')
       and not exists (select 1 from visitas v where v.contato_id = c.id and v.estado in ('marcada', 'confirmada') and v.inicio > now())
+      and not exists (select 1 from reunioes r where r.contato_id = c.id and r.estado in ('reservada', 'marcada') and r.fim > now())
       and greatest(
         c.criado_em,
         coalesce((select max(o.ultima_interacao_em) from oportunidades o where o.contato_id = c.id), c.criado_em),
@@ -69,6 +70,7 @@ export async function limparDadosAntigos(forcar = false): Promise<number> {
   }
   // Technical leftovers.
   const p = pool();
+  await q(`delete from convites_reuniao where expira_em < now() - interval '7 days'`, [], p);
   await q(`delete from limites where janela < now() - interval '1 day'`, [], p);
   await q(`delete from eventos_webhook where recebido_em < now() - interval '30 days'`, [], p);
   await q(`delete from emails_simulados where criado_em < now() - interval '1 day'`, [], p);

@@ -8,8 +8,10 @@ import { conversasDoContato } from '@/server/conversas';
 import { empresaPorId, equipe } from '@/server/empresas';
 import { contatoDe, historico, obter, tarefas } from '@/server/oportunidades';
 import { exigirCtx, ouNaoEncontrado } from '@/server/sessao';
+import { CartaoReuniao } from '@/componentes/reuniao';
 import { CartaoVisita } from '@/componentes/visita';
 import { visitas } from '@/server/agenda';
+import { NOME_ESTADO_REUNIAO, reunioes } from '@/server/reunioes';
 import { SecaoPropostas } from '@/componentes/propostas';
 import { propostasDa } from '@/server/propostas';
 import { EnviarModelo } from '@/componentes/enviar-modelo';
@@ -28,6 +30,8 @@ function detalheEvento(tipo: string, d: Record<string, unknown>, nomes: Map<stri
   if (tipo === 'conversa_encaminhada') return `Motivo: ${String(d.motivo ?? '').replace(/_/g, ' ')}`;
   if (tipo === 'interesse_visita') return String(d.preferencia ?? '');
   if (tipo === 'visita_marcada') return `${d.quando}${d.origem === 'ia' ? ' · pela assistente' : ''}`;
+  if (tipo === 'reuniao_marcada') return String(d.quando ?? '');
+  if (tipo === 'reuniao_alterada') return NOME_ESTADO_REUNIAO[d.estado as 'cancelada'] ?? '';
   if (tipo === 'visita_alterada') return `${d.estado === 'remarcada' ? `Remarcada para ${d.quando}` : String(d.estado ?? '')}`;
   if (tipo === 'acesso_admin_growlift') return `Motivo: ${d.motivo}`;
   if (tipo === 'pedido_recebido') return `Origem: ${ORIGENS[String(d.origem)] ?? d.origem}`;
@@ -42,7 +46,7 @@ export default async function Detalhe({ params }: { params: Promise<{ id: string
   const { id } = await params;
   const o = await ouNaoEncontrado(obter(ctx, id));
   const [contato, eventos, pessoas, abertas, conversas, empresa] = await Promise.all([contatoDe(ctx, o.contato_id), historico(ctx, id), equipe(ctx), tarefas(ctx, { oportunidadeId: id }), conversasDoContato(ctx, o.contato_id), empresaPorId(ctx.empresaId)]);
-  const vs = await visitas(ctx, new Date(0), new Date('2100-01-01'), id);
+  const [vs, conversasMeet] = await Promise.all([visitas(ctx, new Date(0), new Date('2100-01-01'), id), reunioes(ctx, new Date(0), new Date('2100-01-01'), id)]);
   const props = await propostasDa(ctx, id);
   const zap = await integracaoWhatsApp(ctx.empresaId);
   const conversaZap = conversas.find((v) => v.canal === 'whatsapp');
@@ -93,6 +97,13 @@ export default async function Detalhe({ params }: { params: Promise<{ id: string
               )}
             </div>
           </section>
+
+          {conversasMeet.length > 0 && (
+            <section className="cartao p-4" aria-labelledby="t-meet">
+              <h2 id="t-meet" className="font-bold">Conversa pelo Google Meet</h2>
+              <ul className="divide-y divide-linha">{conversasMeet.map((r) => <CartaoReuniao key={r.id} r={r} fuso={fuso} mostrarCliente={false} />)}</ul>
+            </section>
+          )}
 
           <section className="cartao p-4" aria-labelledby="t-conv">
             <h2 id="t-conv" className="font-bold">Conversas</h2>

@@ -117,6 +117,8 @@ export async function gerarRascunhoPedido(t: Trabalho): Promise<Resultado> {
     `Rascunho da primeira mensagem (confira, troque [seu nome] e mande do seu WhatsApp; o texto do visitante pode ter influenciado o rascunho):\n${mensagem}`,
   ].filter(Boolean).join('\n\n');
   await q(`update tarefas set detalhe = trim(both from detalhe || E'\\n\\n' || $3) where empresa_id = $1 and chave = $2`, [t.empresa_id, `atender:${t.oportunidade_id}`, texto]);
+  // Already booked a conversation on the site: the summary goes to that task (the draft of a first message no longer applies).
+  await q(`update tarefas set detalhe = trim(both from detalhe || E'\\n\\n' || $3) where empresa_id = $1 and oportunidade_id = $2 and tipo = 'preparar_reuniao' and concluida_em is null and detalhe not like '%Resumo da IA: %'`, [t.empresa_id, t.oportunidade_id, texto.split('\n\nRascunho da primeira mensagem')[0]]);
   await registrar(pool(), t.empresa_id, { oportunidadeId: t.oportunidade_id, ator: { tipo: 'ia' }, tipo: 'rascunho_ia', dados: { solucoes } });
   return { tipo: 'concluido', nota: 'Resumo e rascunho deixados na tarefa do pedido.' };
 }
