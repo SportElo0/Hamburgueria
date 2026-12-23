@@ -10,9 +10,10 @@ import { ErroDeFormulario } from './pedidos';
 import { hashToken, novoToken } from './segredos';
 
 /**
- * Google Meet conversations booked on the company's site. The visitor sends the request form, gets a code for that
- * request, chooses one of the free hours and the meeting is created in the company's Google Calendar. The team gets
- * the day, the link and the company's answers in one task, instead of having to call back to arrange a time.
+ * Google Meet conversations booked on the company's site. The visitor fills the request form and chooses one of the
+ * free hours on the same screen; the request is saved first and gives a code, and with it the meeting is created in
+ * the company's Google Calendar. The team gets the day, the link and the company's answers in one task, instead of
+ * having to call back to arrange a time.
  */
 
 export const NOME_ESTADO_REUNIAO = { reservada: 'Marcando', marcada: 'Marcada', realizada: 'Realizada', faltou: 'Não apareceu', cancelada: 'Cancelada', falhou: 'Não marcada' } as const;
@@ -135,10 +136,7 @@ async function lerConvite(empresa: Empresa, token: unknown): Promise<Convite> {
   return c;
 }
 
-/** Free hours for who has just sent a request. */
-export async function horariosDoConvite(empresa: Empresa, token: unknown, ipHash: string): Promise<DiaLivre[]> {
-  await lerConvite(empresa, token);
-  if (!(await dentroDoLimite(`reuniao-ver:${empresa.id}:${ipHash}`, 30, 600))) throw new ErroDeUso('Muitas tentativas seguidas. Aguarde alguns minutos.', 429);
+async function livresOuNada(empresa: Empresa): Promise<DiaLivre[]> {
   try {
     return await horariosReuniao(empresa);
   } catch (err) {
@@ -146,6 +144,35 @@ export async function horariosDoConvite(empresa: Empresa, token: unknown, ipHash
     console.error('[reunioes] horários:', err.status, err.message);
     return [];
   }
+}
+
+async function podeVer(empresa: Empresa, ipHash: string) {
+  if (!(await dentroDoLimite(`reuniao-ver:${empresa.id}:${ipHash}`, 30, 600))) throw new ErroDeUso('Muitas tentativas seguidas. Aguarde alguns minutos.', 429);
+}
+
+/** Free hours at this very moment, for who has already sent a request (after an hour was taken by someone else). */
+export async function horariosDoConvite(empresa: Empresa, token: unknown, ipHash: string): Promise<DiaLivre[]> {
+  await lerConvite(empresa, token);
+  await podeVer(empresa, ipHash);
+  return livresOuNada(empresa);
+}
+
+const VALE_MS = 60_000;
+const guardados = new Map<string, { ate: number; dias: Promise<DiaLivre[]> }>();
+
+/**
+ * Free hours for the calendar shown next to the form, before anything is sent. Only the hours the site offers, never
+ * what is in the calendar. Kept for a minute, so many visitors do not become many calls to Google; booking always
+ * checks again.
+ */
+export async function horariosDoSite(empresa: Empresa, ipHash: string, agora = Date.now()): Promise<DiaLivre[]> {
+  await podeVer(empresa, ipHash);
+  const tem = guardados.get(empresa.id);
+  if (tem && tem.ate > agora) return tem.dias;
+  const dias = livresOuNada(empresa);
+  guardados.set(empresa.id, { ate: agora + VALE_MS, dias });
+  dias.catch(() => guardados.delete(empresa.id));
+  return dias;
 }
 
 /* ---------- Booking ---------- */

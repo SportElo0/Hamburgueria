@@ -71,7 +71,7 @@ class Component extends DCLogic {
     c.addEventListener('dragstart', (e) => e.preventDefault());
     c.addEventListener('click', () => { if (mexeu) { mexeu = false; return; } this.ligado = !this.ligado; this.abriu(); });
     this.pedido.current.addEventListener('input', (e) => this.confere(e));
-    this.pedido.current.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('.campo-pedido input')) { e.preventDefault(); if (this.state.etapa === 'dia') this.marca(); else this.envia(); } });
+    this.pedido.current.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('.campo-pedido input')) { e.preventDefault(); this.marca(); } });
   }
   // o botão de dúvidas abre e fecha um cartão; no site no ar ele abre o chat de verdade
   montaDuvidas() {
@@ -95,7 +95,7 @@ class Component extends DCLogic {
   confere(e) { const n = e.target.name; if (this.state.falhas.includes(n)) this.setState({ falhas: this.state.falhas.filter((x) => x !== n) }); }
   // depois de abrir, traz o pedido inteiro para a tela
   abriu() {
-    clearTimeout(this.rolagem); this.parado = 0; if (!this.rodando) this.anda(performance.now()); if (!this.ligado) return;
+    clearTimeout(this.rolagem); this.parado = 0; if (!this.rodando) this.anda(performance.now()); if (!this.ligado) return; this.buscaDias();
     this.rolagem = setTimeout(() => {
       const v = window.innerHeight, f = this.pedido.current.getBoundingClientRect().bottom - v + 20, d = Math.min(f, this.chave.current.getBoundingClientRect().top - 24);
       if (this.rola && d > 4) window.scrollBy({ top: d, behavior: this.calmo.matches ? 'auto' : 'smooth' });
@@ -123,43 +123,63 @@ class Component extends DCLogic {
     this.vira = setTimeout(() => { this.setState({ virou: true }); requestAnimationFrame(() => this.cartaoNota.current.querySelector('.nossa').focus({ preventScroll: true })); }, this.calmo.matches ? 250 : 850);
   }
   voltaNota() { clearTimeout(this.vira); this.setState({ nota: 0, virou: false }); requestAnimationFrame(() => this.cartaoNota.current.querySelector('.estrelas button').focus({ preventScroll: true })); }
-  // o pedido no formato que o painel da Growlift já recebe
-  pacote() {
-    const p = this.pedido.current, q = (n) => p.querySelector(`[name="${n}"]`).value.trim(), quer = [...p.querySelectorAll('[name="melhorar"]:checked')].map((x) => x.value);
-    return { business: q('empresa'), segment: q('ramo'), city: q('cidade'), whatsapp: q('zap'), presence: q('site'), wishes: quer.length ? `Quer melhorar: ${quer.join('; ')}` : '', consent: p.querySelector('[name="aceite"]').checked };
-  }
-  // confere os campos e manda; na demonstração nada sai da página
-  async envia() {
-    const p = this.pedido.current, q = (n) => p.querySelector(`[name="${n}"]`), falhas = [];
-    ['empresa', 'ramo', 'cidade'].forEach((n) => { if (q(n).value.trim().length < 2) falhas.push(n); });
+  // confere os campos, na ordem em que aparecem na tela
+  faltas() {
+    const p = this.pedido.current, q = (n) => p.querySelector(`[name="${n}"]`), falhas = ['empresa', 'ramo', 'cidade'].filter((n) => q(n).value.trim().length < 2);
     const z = q('zap').value.replace(/\D/g, '').replace(/^55(?=\d{10,11}$)/, ''); if (!/^[1-9]{2}9?\d{8}$/.test(z)) falhas.push('zap');
+    if (!this.semCalendario && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(q('email').value.trim())) falhas.push('email');
+    if (!this.semCalendario && !p.querySelector('[name="hora"]:checked')) falhas.push('hora');
     if (!q('aceite').checked) falhas.push('aceite');
-    if (falhas.length) { this.setState({ falhas }); q(falhas[0]).focus(); return; }
-    if (!this.sistema) return this.vai('dia', '.marcar');
-    const d = this.pacote(), junto = JSON.stringify(d), etapa = p.querySelector('[role="form"]');
-    // o mesmo formulário mandado de novo (internet caiu, dois toques) não vira dois pedidos
-    if (junto !== this.mandado) { this.mandado = junto; this.vez = crypto.randomUUID(); }
-    const r = await this.manda('pedidos', etapa, 'Enviando…', {
-      nome: d.business, telefone: d.whatsapp, cidade: d.city, necessidade: 'Pediu o diagnóstico gratuito pelo site.', preferencia_contato: 'WhatsApp', aceite_whatsapp: false, chave_idempotencia: this.vez, site_url: q('site_url').value,
-      extras: { ramo: d.segment, dor: d.wishes.replace('Quer melhorar: ', ''), presenca: d.presence }, campanha: Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => /^(utm_(source|medium|campaign|term|content)|gclid|fbclid)$/.test(k)).map(([k, v]) => [k, v.slice(0, 120)])),
-    });
-    if (!r) return;
-    if (r.campos) { const de = { nome: 'empresa', telefone: 'zap', cidade: 'cidade', ramo: 'ramo', presenca: 'site' }, f = Object.keys(r.campos).map((k) => de[k]).filter(Boolean); this.setState({ falhas: f }); if (f[0]) q(f[0]).focus(); else this.avisa(etapa, r.erro); return; }
-    if (r.erro) return this.avisa(etapa, r.erro);
-    this.bilhete = r.reuniao; if (!r.reuniao) return this.semDia();
-    const livres = await this.manda('reunioes/horarios', etapa, 'Abrindo o calendário…', { reuniao: r.reuniao });
-    if (!livres) return; if (livres.erro || !livres.dias.length) return this.semDia(); this.pintaDias(livres.dias); this.vai('dia', '.marcar');
+    return falhas;
   }
-  // fala com o sistema da Growlift; devolve null se já havia um envio andando
-  async manda(caminho, etapa, espera, corpo) {
-    if (this.mandando) return null; this.mandando = true;
-    const b = etapa.querySelector('button.enviar'), texto = b.textContent, corta = new AbortController(), tempo = setTimeout(() => corta.abort(), 25000); b.textContent = espera; b.setAttribute('aria-disabled', 'true'); this.avisa(etapa, '');
+  mostraFaltas(falhas) { this.setState({ falhas }); this.pedido.current.querySelector(`[name="${falhas[0]}"]`)?.focus(); }
+  // um botão só: manda o pedido e marca a conversa no dia escolhido. O sistema cria a reunião na agenda da Growlift, com um link novo do Google Meet, e avisa a equipe com os dados da empresa. Na demonstração nada sai da página
+  async marca() {
+    const p = this.pedido.current, q = (n) => p.querySelector(`[name="${n}"]`), v = (n) => q(n).value.trim(), falhas = this.faltas();
+    if (falhas.length) return this.mostraFaltas(falhas);
+    const h = p.querySelector('[name="hora"]:checked');
+    if (!this.sistema) return this.confirma(this.dias[+p.querySelector('[name="dia"]:checked').value].data, h.value);
+    // o mesmo formulário mandado de novo (internet caiu, horário pego) não vira dois pedidos
+    const junto = ['empresa', 'ramo', 'cidade', 'zap'].map(v).join('|'); if (junto !== this.mandado) { this.mandado = junto; this.vez = crypto.randomUUID(); this.bilhete = null; }
+    if (!this.bilhete) {
+      const r = await this.manda('pedidos', {
+        nome: v('empresa'), telefone: v('zap'), cidade: v('cidade'), necessidade: 'Pediu o diagnóstico gratuito pelo site.', preferencia_contato: 'WhatsApp', aceite_whatsapp: false, chave_idempotencia: this.vez, site_url: q('site_url').value,
+        extras: { ramo: v('ramo') }, campanha: Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => /^(utm_(source|medium|campaign|term|content)|gclid|fbclid)$/.test(k)).map(([k, x]) => [k, x.slice(0, 120)])),
+      });
+      if (!r) return;
+      if (r.campos) { const de = { nome: 'empresa', telefone: 'zap', cidade: 'cidade', ramo: 'ramo' }, f = Object.keys(r.campos).map((k) => de[k]).filter(Boolean); if (f.length) return this.mostraFaltas(f); }
+      if (r.erro) return this.avisa(r.erro);
+      this.bilhete = r.reuniao; if (!r.reuniao || this.semCalendario) return this.semDia();
+    }
+    const r = await this.manda('reunioes', { reuniao: this.bilhete, inicio: h.value, email: v('email') });
+    if (!r) return;
+    if (r.campos?.email) return this.mostraFaltas(['email']);
+    if (r.codigo === 503) return this.semDia(r.erro);
+    if (r.erro) {
+      if (r.codigo === 404) this.bilhete = null;
+      // o horário foi pego por outra pessoa: mostra os que sobraram
+      if (r.codigo === 409) { const n = await this.fala('reunioes/horarios', { reuniao: this.bilhete }); if (n.dias?.length) this.pintaDias(n.dias); }
+      return this.avisa(r.erro);
+    }
+    const d = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(r.inicio)).map((x) => [x.type, x.value]));
+    const b = p.querySelector('.recado .enviar'); if (/^https:\/\/meet\.google\.com\//.test(r.meet)) b.href = r.meet; else b.hidden = true;
+    this.confirma(`${d.year}-${d.month}-${d.day}`, `${+d.hour}h${d.minute === '00' ? '' : d.minute}`);
+  }
+  // fala com o sistema da Growlift
+  async fala(caminho, corpo) {
+    const corta = new AbortController(), tempo = setTimeout(() => corta.abort(), 25000);
     try {
       const r = await fetch(`${this.sistema}/api/publico/${caminho}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chave: 'pk_growlift_site', ...corpo }), signal: corta.signal }), d = await r.json();
       return r.ok ? d : { ...d, erro: d.erro || 'Não deu certo agora. Tente de novo em instantes.', codigo: r.status };
-    } catch { return { erro: 'Não consegui enviar. Confira a internet e tente de novo.', codigo: 0 }; } finally { clearTimeout(tempo); b.textContent = texto; b.removeAttribute('aria-disabled'); this.mandando = false; }
+    } catch { return { erro: 'Não consegui enviar. Confira a internet e tente de novo.', codigo: 0 }; } finally { clearTimeout(tempo); }
   }
-  avisa(etapa, texto) { const a = etapa.querySelector('.aviso-envio'); if (a) a.textContent = texto; }
+  // o mesmo, com o botão esperando; devolve null se já havia um envio andando
+  async manda(caminho, corpo) {
+    if (this.mandando) return null; this.mandando = true;
+    const b = this.pedido.current.querySelector('.pedido .enviar'), texto = this.semCalendario ? 'Enviar pedido' : 'Marcar conversa'; b.textContent = this.semCalendario ? 'Enviando…' : 'Marcando…'; b.setAttribute('aria-disabled', 'true'); this.avisa('');
+    try { return await this.fala(caminho, corpo); } finally { b.textContent = texto; b.removeAttribute('aria-disabled'); this.mandando = false; }
+  }
+  avisa(texto) { this.pedido.current.querySelector('.aviso-envio').textContent = texto; }
   // o pedido chegou, mas não há dia para oferecer (agenda desligada, cheia ou o Google fora do ar): a equipe combina
   semDia(texto) {
     const r = this.pedido.current.querySelector('.recado'), b = r.querySelector('.enviar');
@@ -174,10 +194,17 @@ class Component extends DCLogic {
   montaDias() {
     this.sistema = document.querySelector('meta[name="sistema"]')?.content || ''; this.pedido.current.classList.toggle('de-verdade', !!this.sistema);
     this.pedido.current.querySelector('.dias').addEventListener('change', () => { this.pintaHoras(); const r = this.pedido.current.querySelector('.horas').getBoundingClientRect(); if (r.bottom > innerHeight - 24) window.scrollBy({ top: r.bottom - innerHeight + 24, behavior: this.calmo.matches ? 'auto' : 'smooth' }); });
-    if (this.sistema) return;
+    if (this.sistema) return this.pintaDias([]);
     const feriado = ['1/1', '21/4', '1/5', '7/9', '12/10', '2/11', '15/11', '20/11', '25/12'], dias = [];
     for (let n = 1, uteis = 0; n <= 30; n++) { const d = this.dia(n); if (d.getDay() % 6 && !feriado.includes(`${d.getDate()}/${d.getMonth() + 1}`) && ++uteis >= 2) dias.push({ data: this.iso(d), horas: this.sorteia(this.iso(d)).map((h) => ({ id: `${h}h`, texto: `${h}h` })) }); }
     this.pintaDias(dias);
+  }
+  // ligado ao sistema, os horários livres chegam quando a pessoa abre a chave; sem eles, o formulário vai sozinho e a equipe combina o dia
+  async buscaDias() {
+    if (!this.sistema || this.buscou) return; this.buscou = true;
+    const r = await this.fala('reunioes/horarios', {}); if (r.dias?.length) return this.pintaDias(r.dias);
+    const p = this.pedido.current; this.semCalendario = true; p.classList.add('sem-dias');
+    p.querySelector('.pedido h3').textContent = 'Agora conte da sua empresa.'; p.querySelector('.conta').textContent = 'A gente estuda a sua empresa e chama você no WhatsApp para combinar o dia da conversa.'; p.querySelector('.pedido .enviar').textContent = 'Enviar pedido';
   }
   dia(n) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return d; }
   iso(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
@@ -191,7 +218,7 @@ class Component extends DCLogic {
   // as semanas inteiras de hoje até o último dia; só os dias com horário livre viram botão
   pintaDias(dias) {
     const c = this.pedido.current.querySelector('.dias'), era = this.dias?.[+c.querySelector(':checked')?.value]?.data, fica = Math.max(0, dias.findIndex((d) => d.data === era)), meses = new Set(), mes = (d, o) => d.toLocaleDateString('pt-BR', { month: o }).replace('.', '');
-    const fim = Math.max(30, Math.round((new Date(`${dias.at(-1).data}T12:00:00`) - this.dia(0)) / 864e5)), quadros = []; this.dias = dias;
+    const fim = Math.max(30, dias.length && Math.round((new Date(`${dias.at(-1).data}T12:00:00`) - this.dia(0)) / 864e5)), quadros = []; this.dias = dias;
     for (let n = -this.dia(0).getDay(); n <= fim; n++) {
       const d = this.dia(n), k = dias.findIndex((x) => x.data === this.iso(d)), livre = k >= 0, q = document.createElement(livre ? 'label' : 'span'), s = livre ? document.createElement('span') : q; q.className = livre ? 'opcao' : 'fora'; quadros.push(q);
       if (n < 0) { q.setAttribute('aria-hidden', 'true'); continue; }
@@ -201,28 +228,10 @@ class Component extends DCLogic {
     c.replaceChildren(...quadros); const m = [...meses].join(' e '); this.pedido.current.querySelector('.titulo-mes').textContent = m[0].toUpperCase() + m.slice(1); this.pintaHoras();
   }
   pintaHoras() {
-    const p = this.pedido.current, dia = this.dias[+p.querySelector('[name="dia"]:checked').value], nome = new Date(`${dia.data}T12:00:00`).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+    const p = this.pedido.current; if (!this.dias.length) { p.querySelector('.titulo-dia').textContent = 'Abrindo o calendário…'; return; }
+    const dia = this.dias[+p.querySelector('[name="dia"]:checked').value], nome = new Date(`${dia.data}T12:00:00`).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
     p.querySelector('.titulo-dia').textContent = nome[0].toUpperCase() + nome.slice(1);
     p.querySelector('.horas').replaceChildren(...dia.horas.map((h) => { const l = document.createElement('label'), i = document.createElement('input'), s = document.createElement('span'); l.className = 'opcao'; Object.assign(i, { type: 'radio', name: 'hora', value: h.id }); s.textContent = h.texto; l.append(i, s); return l; }));
-  }
-  // marca a conversa: o sistema cria a reunião na agenda da Growlift, com um link novo do Google Meet, e avisa a equipe com os dados da empresa
-  async marca() {
-    const p = this.pedido.current, m = p.querySelector('.marcar'), h = p.querySelector('[name="hora"]:checked'), e = p.querySelector('[name="email"]'), falhas = [];
-    if (!h) falhas.push('hora'); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e.value.trim())) falhas.push('email');
-    if (falhas.length) { this.setState({ falhas }); (h ? e : p.querySelector('[name="hora"]')).focus(); return; }
-    if (!this.sistema) return this.confirma(this.dias[+p.querySelector('[name="dia"]:checked').value].data, h.value);
-    const r = await this.manda('reunioes', m, 'Marcando…', { reuniao: this.bilhete, inicio: h.value, email: e.value.trim() });
-    if (!r) return;
-    if (r.campos?.email) { this.setState({ falhas: ['email'] }); e.focus(); return; }
-    if (r.codigo === 503) return this.semDia(r.erro);
-    if (r.erro) {
-      // o horário foi pego por outra pessoa: mostra os que sobraram
-      if (r.codigo === 409) { const n = await this.manda('reunioes/horarios', m, 'Vendo os horários…', { reuniao: this.bilhete }); if (n?.dias?.length) this.pintaDias(n.dias); }
-      return this.avisa(m, r.erro);
-    }
-    const q = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(r.inicio)).map((x) => [x.type, x.value]));
-    const b = p.querySelector('.recado .enviar'); if (/^https:\/\/meet\.google\.com\//.test(r.meet)) b.href = r.meet; else b.hidden = true;
-    this.confirma(`${q.year}-${q.month}-${q.day}`, `${+q.hour}h${q.minute === '00' ? '' : q.minute}`);
   }
   confirma(data, hora) {
     const dia = new Date(`${data}T12:00:00`).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -253,13 +262,13 @@ class Component extends DCLogic {
   renderVals() {
     const v = { palco: this.palco, rastro: this.rastro, peca: this.peca };
     for (let i = 0; i < 5; i++) { v['f' + (i + 1)] = i < this.state.vistos ? 'dobra' : 'dobra espera'; v['i' + (i + 1)] = i === this.state.ativo ? 'sim' : 'nao'; }
-    const m = this.state; Object.assign(v, { ligaTela: this.ligaTela, chave: this.chave, rodona: this.rodona, pedido: this.pedido, duvidas: this.duvidas, pe: this.pe, mais: this.mais, aviso: this.aviso, envia: () => this.envia(), marca: () => this.marca() });
+    const m = this.state; Object.assign(v, { ligaTela: this.ligaTela, chave: this.chave, rodona: this.rodona, pedido: this.pedido, duvidas: this.duvidas, pe: this.pe, mais: this.mais, aviso: this.aviso, marca: () => this.marca() });
     v.liga = `liga-tela${m.ligada ? ' ligada' : ''}${m.chegando ? ' chegando' : ''}${m.indo ? ' indo' : ''}`; v.marcada = m.ligada ? 'true' : 'false';
-    ['empresa', 'ramo', 'cidade', 'zap', 'site', 'email'].forEach((n) => { v[n] = m.falhas.includes(n) ? 'campo-pedido falha' : 'campo-pedido'; }); v.aceite = m.falhas.includes('aceite') ? 'aceite falha' : 'aceite';
+    ['empresa', 'ramo', 'cidade', 'zap', 'email'].forEach((n) => { v[n] = m.falhas.includes(n) ? 'campo-pedido falha' : 'campo-pedido'; }); v.aceite = m.falhas.includes('aceite') ? 'aceite falha' : 'aceite';
     v.cartaoNota = this.cartaoNota; v.voltaNota = () => this.voltaNota();
     v.avaliacao = `cartao pergunta${m.virou ? ' virou' : ''}${m.ativo === 3 && !m.nota ? ' chama' : ''}`;
     for (let i = 1; i < 6; i++) { v['s' + i] = i <= m.nota ? 'cheia' : 'vaga'; v['d' + i] = () => this.avalia(i); }
-    v.formulario = m.etapa === 'dados' ? 'pedido' : 'pedido some'; v.marcar = m.etapa === 'dia' ? 'pedido marcar' : 'pedido marcar some'; v.recado = m.etapa === 'pronto' ? 'recado' : 'recado some'; v.hora = m.falhas.includes('hora') ? 'falha' : '';
+    v.formulario = m.etapa === 'dados' ? 'pedido' : 'pedido some'; v.recado = m.etapa === 'pronto' ? 'recado' : 'recado some'; v.hora = m.falhas.includes('hora') ? 'da-hora falha' : 'da-hora';
     return v;
   }
 }

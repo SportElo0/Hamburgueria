@@ -7,7 +7,7 @@ import { agendaGoogleDa, concluirConexao, desconectarGoogle, iniciarConexao, ler
 import { limparDadosAntigos } from '@/server/limpeza';
 import { excluirContato } from '@/server/oportunidades';
 import { receberPedido, type PedidoSalvo } from '@/server/pedidos';
-import { abrirConvite, amostraDeHorarios, conferirMarcadas, horariosDoConvite, horariosReuniao, marcarReuniao, mudarReuniao, nomeNoConvite, reunioes, sortearHoras } from '@/server/reunioes';
+import { abrirConvite, amostraDeHorarios, conferirMarcadas, horariosDoConvite, horariosDoSite, horariosReuniao, marcarReuniao, mudarReuniao, nomeNoConvite, reunioes, sortearHoras } from '@/server/reunioes';
 import { contar, meta, novaEmpresa, pedido, unico, type Cenario } from './apoio';
 import { GoogleFalso } from './google-falso';
 
@@ -147,7 +147,29 @@ describe('dias e horários oferecidos', () => {
     expect(await horariosReuniao(B.empresa)).toEqual([]);
   });
 
-  it('só mostra os horários para quem mandou o pedido, e o código não serve em outra empresa nem depois de vencer', async () => {
+  it('o calendário do site abre antes do pedido, sem ir ao Google a cada visita, e guarda por um minuto só', async () => {
+    const c = await novaEmpresa('Calendário aberto');
+    expect(await horariosDoSite(c.empresa, unico())).toEqual([]);
+    await conectar(c);
+    await salvarAjustesReunioes(c.admin, { ativa: true, semana: TODO_DIA, duracao_min: 45, por_dia: 0, dias_uteis_antes: 0, janela_dias: 30 });
+    const agora = Date.now() + 61_000;
+    const dias = await horariosDoSite(c.empresa, unico(), agora);
+    expect(dias.length).toBeGreaterThan(15);
+    // Only day and hour go out, nothing about what is in the calendar.
+    expect(Object.keys(dias[0]).sort()).toEqual(['data', 'horas']);
+    expect(Object.keys(dias[0].horas[0]).sort()).toEqual(['id', 'texto']);
+    const antes = google.chamadas.length;
+    expect(await Promise.all([horariosDoSite(c.empresa, unico(), agora), horariosDoSite(c.empresa, unico(), agora + 59_000)])).toEqual([dias, dias]);
+    expect(google.chamadas.length).toBe(antes);
+    google.foraDoAr = true;
+    expect(await horariosDoSite(c.empresa, unico(), agora + 61_000)).toEqual([]);
+    google.foraDoAr = false;
+    const mesmo = unico();
+    for (let i = 0; i < 30; i++) await horariosDoSite(c.empresa, mesmo, agora);
+    await expect(horariosDoSite(c.empresa, mesmo, agora)).rejects.toThrow(/Muitas tentativas/);
+  });
+
+  it('o código do pedido não serve em outra empresa nem depois de vencer', async () => {
     const a = await chega(A);
     expect((await horariosDoConvite(A.empresa, a.token, unico())).length).toBeGreaterThan(15);
     await expect(horariosDoConvite(A.empresa, 'rn_inventado_inventado_inventado', unico())).rejects.toThrow(/expirou/);
