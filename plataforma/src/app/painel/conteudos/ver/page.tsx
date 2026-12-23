@@ -35,7 +35,7 @@ export default async function VerConteudoPage({ searchParams }: { searchParams: 
         <Link href={`/painel/conteudos/${folder.slug}`} className="btn-ghost min-h-11">
           ← Voltar para {folder.title}
         </Link>
-        <BaixarLink href={fileUrl(f, 'baixar')} className="btn-primary min-h-11">
+        <BaixarLink href={fileUrl(f, 'baixar')} className="btn-primary min-h-11" preparar>
           Baixar imagem
         </BaixarLink>
       </div>
