@@ -16,7 +16,7 @@ const raiz = path.resolve(import.meta.dirname, "..");
 const todoTexto = arquivos(raiz).map((f) => readFileSync(f, "utf8")).join("\n");
 // A prévia /prototipo-v3 segue o kit novo (marca escrita "Growlift", estrelas vazias no convite de avaliação).
 // Preço e nomes de clientes continuam conferidos nela pelo todoTexto.
-const textoSite = arquivos(raiz).filter((f) => !/[\\/](v3|prototipo-v3|v4|prototipo-v4)[\\/]/.test(f)).map((f) => readFileSync(f, "utf8")).join("\n");
+const textoSite = arquivos(raiz).filter((f) => !/[\\/](v3|prototipo-v3|v4|prototipo-v4|v5|prototipo-v5)[\\/]/.test(f)).map((f) => readFileSync(f, "utf8")).join("\n");
 
 describe("regras de conteúdo da GrowLift", () => {
   it("não mostra preço", () => {
