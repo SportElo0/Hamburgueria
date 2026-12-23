@@ -47,22 +47,52 @@ O nome aparece na busca do Instagram, então "Sites" ajuda quem procura por isso
 `foto-perfil.png` (1080×1080): o símbolo oficial, sem alteração, centralizado no fundo azul-marinho do site, com um brilho azul suave. Testei em 110 px, o tamanho do círculo no perfil: continua legível.
 
 
-## ATUALIZAÇÃO 23/12/2026: novo nome e bio (nicho: instalação de ar-condicionado e conserto de eletrodomésticos)
+## ATUALIZAÇÃO 23/12/2026 (v2): novo nome e bio
 
-Vale no lugar do nome e da bio acima (que eram da fase "Sites & Marketing"). Sem "IA para clínicas".
+Nicho: instalação de ar-condicionado e serviço de eletrodomésticos (assistência técnica em geral). O que a Growlift vende é um **sistema** (site com IA, atendente no WhatsApp, retorno de ligação perdida, pedido de avaliação e reativação de cliente), não só "atendimento". Vale no lugar do nome e da bio acima. Sem "IA para clínicas".
 
-**Nome do perfil** (50 de 64 caracteres; o nome é pesquisável, por isso leva "ar-condicionado"):
+### Nome do perfil (pesquisável, máximo 64 caracteres)
+
+| Opção | Nome | Caracteres |
+| --- | --- | --- |
+| **Recomendada** | `Growlift | Sistema p/ Assistência Técnica` | 41 |
+| 2 | `Growlift | Sistema p/ Instalação e Eletros` | 42 |
+| 3 | `Growlift | Clientes p/ Técnicos e Instaladores` | 46 |
+
+Por que a 1: "assistência técnica" é a busca que cobre instalação de ar e conserto de eletrodomésticos juntos, e "sistema" diz que é mais do que atendimento. Se mais tarde entrarem outros ofícios (solar, elétrica), o nome continua valendo.
+
+### Bio (máximo 150 caracteres), 3 opções
+
+**A (recomendada):** quem é o público, o que entrega, o que ganha, convite.
 
 ```
-Growlift | Atendimento p/ ar-condicionado e eletro
+❄️ Instala ar ou conserta eletro?
+📲 Sistema que responde seu cliente no WhatsApp
+⭐ Mais avaliações, clientes que voltam
+👇 Marque uma conversa
 ```
+(141 caracteres)
 
-Alternativa: `Growlift | WhatsApp p/ técnico de ar e eletro`.
-
-**Bio** (128 de 150 caracteres):
+**B:** mais direta, fala "na escada".
 
 ```
-Atendimento no WhatsApp pra quem instala ar-condicionado e conserta eletrodoméstico. Você na escada, a gente responde o cliente.
+🔧 Pra quem instala e conserta eletro e ar
+📲 Cliente respondido na hora, até na escada
+⭐ Avaliação e cliente antigo de volta
+👇 Marque uma conversa
 ```
+(145 caracteres)
 
-**Link:** https://calendar.app.google/4qCr5EH53uhESZPf6 (marcar conversa). Categoria: Serviço de marketing ou a mais próxima.
+**C:** abre com a frase de efeito.
+
+```
+Você instala, a gente cuida do cliente 🔧
+📲 Responde no WhatsApp na hora
+⭐ Pede avaliação e traz cliente antigo de volta
+👇 Marque uma conversa
+```
+(141 caracteres)
+
+**Como montei (sem dado de desempenho, é prática comum de perfis de serviço):** primeira linha diz pra quem é, linhas curtas com um emoji de marcador cada, um benefício por linha e o convite por último. Sem promessa de resultado e sem preço. Depois de 2 semanas, comparem visitas ao perfil e cliques no link com a bio A e depois com a B.
+
+**Link:** https://calendar.app.google/4qCr5EH53uhESZPf6 (marcar conversa). **Categoria:** Serviço de marketing ou a mais próxima.
