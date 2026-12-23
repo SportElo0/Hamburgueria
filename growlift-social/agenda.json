@@ -2,8 +2,8 @@
  "sobre": "Posts preparados para a agenda do painel (Conteúdos > Agenda). Só vão ao ar depois de aprovados lá. Horários de São Paulo. | 22/12/2026: agenda reiniciada para o foco em empresas de serviço (posts antigos em agenda-arquivo-restaurante.json).",
  "itens": [
   {
-   "id": "2026-12-23-carrossel-5-lugares",
-   "titulo": "Carrossel · 5 lugares onde sua empresa de serviço perde cliente sem você ver",
+   "id": "2026-12-26-carrossel-5-lugares",
+   "titulo": "Carrossel · 5 lugares onde você perde serviço sem ver",
    "tipo": "carrossel",
    "arquivos": [
     "09-carrosseis/24-cinco-lugares/01.png",
@@ -15,13 +15,13 @@
     "09-carrosseis/24-cinco-lugares/07.png"
    ],
    "capa": "09-carrosseis/24-cinco-lugares/01.png",
-   "legenda": "Cliente com urgência fecha com quem responde primeiro. E responder primeiro não é só atender o telefone.\n\nEstes são 5 pontos onde empresas de serviço perdem cliente sem perceber:\n1. A ligação que ninguém atendeu\n2. A mensagem das 21h\n3. A busca no Google\n4. A avaliação que ninguém pediu\n5. O cliente antigo parado\n\nQual deles acontece na sua empresa? Conta nos comentários.\n\nQuer conversar sobre como resolver isso? Marque pelo link da bio.\n\n(As telas dos slides são exemplos ilustrativos.)\n\n#atendimento #whatsappbusiness #clinicas #assistenciatecnica #arcondicionado",
-   "quando": "2026-12-23T12:00:00-03:00",
+   "legenda": "No calor, o cliente que está sem ar não espera. Ele chama quem responde primeiro. E responder primeiro não é só atender o telefone.\n\nEstes são 5 pontos onde quem instala ar-condicionado e conserta eletrodoméstico perde serviço sem perceber:\n1. A ligação que ninguém atendeu\n2. A mensagem das 21h\n3. A busca no Google\n4. A avaliação que ninguém pediu\n5. O cliente antigo parado\n\nQual deles acontece com você? Conta nos comentários.\n\nQuer conversar sobre como resolver isso? Marque pelo link da bio.\n\n(As telas dos slides são exemplos ilustrativos.)\n\n#arcondicionado #instalacaodearcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado",
+   "quando": "2026-12-26T12:00:00-03:00",
    "ia": false
   },
   {
    "id": "2026-12-28-carrossel-teste-5-min",
-   "titulo": "Carrossel · Teste de 5 minutos: peça orçamento para a sua própria empresa",
+   "titulo": "Carrossel · Teste de 5 minutos: peça orçamento pra sua própria empresa",
    "tipo": "carrossel",
    "arquivos": [
     "09-carrosseis/25-teste-5-minutos/01.png",
@@ -33,7 +33,7 @@
     "09-carrosseis/25-teste-5-minutos/07.png"
    ],
    "capa": "09-carrosseis/25-teste-5-minutos/01.png",
-   "legenda": "Faça este teste hoje à noite e me conta o resultado, sem dó.\n\nA maioria dos donos de negócio nunca foi cliente da própria empresa.\n\nSalva este post pra fazer depois e manda pra quem atende cliente por WhatsApp.\n\nQuer ajuda pra fechar o que o teste mostrar? Marque uma conversa pelo link da bio.\n\n(As telas dos slides são exemplos ilustrativos.)\n\n#atendimento #whatsappbusiness #clinicas #assistenciatecnica #arcondicionado",
+   "legenda": "Faça este teste hoje à noite e me conta o resultado, sem dó.\n\nMuita gente que instala ar e conserta eletrodoméstico nunca foi cliente da própria empresa.\n\nSalva este post pra fazer depois e manda pra um colega do ramo.\n\nQuer ajuda pra fechar o que o teste mostrar? Marque uma conversa pelo link da bio.\n\n(As telas dos slides são exemplos ilustrativos.)\n\n#arcondicionado #instalacaodearcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado",
    "quando": "2026-12-28T12:00:00-03:00",
    "ia": false
   }

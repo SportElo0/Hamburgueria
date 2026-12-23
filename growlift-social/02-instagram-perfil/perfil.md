@@ -45,3 +45,24 @@ O nome aparece na busca do Instagram, então "Sites" ajuda quem procura por isso
 ## Foto de perfil
 
 `foto-perfil.png` (1080×1080): o símbolo oficial, sem alteração, centralizado no fundo azul-marinho do site, com um brilho azul suave. Testei em 110 px, o tamanho do círculo no perfil: continua legível.
+
+
+## ATUALIZAÇÃO 23/12/2026: novo nome e bio (nicho: instalação de ar-condicionado e conserto de eletrodomésticos)
+
+Vale no lugar do nome e da bio acima (que eram da fase "Sites & Marketing"). Sem "IA para clínicas".
+
+**Nome do perfil** (50 de 64 caracteres; o nome é pesquisável, por isso leva "ar-condicionado"):
+
+```
+Growlift | Atendimento p/ ar-condicionado e eletro
+```
+
+Alternativa: `Growlift | WhatsApp p/ técnico de ar e eletro`.
+
+**Bio** (128 de 150 caracteres):
+
+```
+Atendimento no WhatsApp pra quem instala ar-condicionado e conserta eletrodoméstico. Você na escada, a gente responde o cliente.
+```
+
+**Link:** https://calendar.app.google/4qCr5EH53uhESZPf6 (marcar conversa). Categoria: Serviço de marketing ou a mais próxima.
