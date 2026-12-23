@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireUser } from '@/lib/auth';
+import { BaixarLink } from '@/components/conteudos/BaixarLink';
 import { getManifest } from '@/lib/conteudos';
 import { fileUrl } from '../urls';
 
@@ -34,9 +35,9 @@ export default async function VerConteudoPage({ searchParams }: { searchParams: 
         <Link href={`/painel/conteudos/${folder.slug}`} className="btn-ghost min-h-11">
           ← Voltar para {folder.title}
         </Link>
-        <a href={fileUrl(f, 'baixar')} className="btn-primary min-h-11">
+        <BaixarLink href={fileUrl(f, 'baixar')} className="btn-primary min-h-11">
           Baixar imagem
-        </a>
+        </BaixarLink>
       </div>
       <p className="mt-3 text-sm text-ink-mute">
         {title} · {f.name}

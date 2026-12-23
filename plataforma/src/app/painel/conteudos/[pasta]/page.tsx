@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireUser } from '@/lib/auth';
+import { BaixarLink } from '@/components/conteudos/BaixarLink';
 import { getManifest, getStatuses, sectionKey, type ContentFile } from '@/lib/conteudos';
 import { ContentStatusControl } from '@/components/conteudos/ContentStatusControl';
 import { DocBody } from '@/components/conteudos/DocBody';
@@ -53,9 +54,9 @@ export default async function PastaPage({ params }: { params: Promise<{ pasta: s
                   </div>
                   <div className="flex flex-wrap items-start gap-2">
                     {g.files.length > 1 && (
-                      <a href={`/painel/conteudos/zip?grupo=${encodeURIComponent(g.id)}`} className="btn-ghost min-h-10">
+                      <BaixarLink href={`/painel/conteudos/zip?grupo=${encodeURIComponent(g.id)}`} className="btn-ghost min-h-10">
                         Baixar tudo (.zip)
-                      </a>
+                      </BaixarLink>
                     )}
                     {/* Where each script has its own status (Reels), the group-wide one would only repeat it. */}
                     {!folder.sectionStatus && <ContentStatusControl statusKey={g.id} status={s?.status ?? 'rascunho'} by={s?.by} label={g.title} />}
@@ -93,13 +94,13 @@ export default async function PastaPage({ params }: { params: Promise<{ pasta: s
                           {f.name}
                         </span>
                         <span className="flex shrink-0 gap-3">
-                          <a href={fileUrl(f, 'baixar')} className="font-semibold text-ink underline-offset-2 hover:underline">
+                          <BaixarLink href={fileUrl(f, 'baixar')} className="font-semibold text-ink underline-offset-2 hover:underline">
                             {f.cover ? 'Vídeo' : 'Baixar'}
-                          </a>
+                          </BaixarLink>
                           {f.cover && (
-                            <a href={fileUrl({ path: f.cover, thumb: f.thumb }, 'baixar')} className="font-semibold text-ink underline-offset-2 hover:underline">
+                            <BaixarLink href={fileUrl({ path: f.cover, thumb: f.thumb }, 'baixar')} className="font-semibold text-ink underline-offset-2 hover:underline">
                               Capa
-                            </a>
+                            </BaixarLink>
                           )}
                         </span>
                       </div>
