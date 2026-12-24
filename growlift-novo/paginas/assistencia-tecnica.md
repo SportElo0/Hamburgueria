@@ -1,0 +1,53 @@
+endereco: assistencia-tecnica
+tipo: ramo
+nome: Assistência técnica de eletrodomésticos
+frase: Conserto de geladeira, máquina de lavar e outros aparelhos.
+titulo: Sistema para assistência técnica de eletrodomésticos
+google: Sistema para assistência técnica | Growlift
+descricao: Site, atendente de IA no WhatsApp, retorno de ligação perdida e avaliação no Google para quem conserta geladeira, máquina de lavar e outros eletrodomésticos.
+resumo: Quem está com a geladeira parada chama a primeira assistência que responde. A Growlift monta o atendimento para a sua empresa responder, pedir as informações certas e marcar a visita.
+blog: o-que-perguntar-antes-da-visita-tecnica, respostas-rapidas-whatsapp-assistencia-tecnica, orcamento-pelo-whatsapp-modelo
+---
+## Onde o pedido se perde
+
+- O cliente chama à noite e só recebe resposta no outro dia.
+- O telefone toca durante um conserto, e ninguém retorna.
+- A visita é marcada sem o modelo, e falta a peça na hora.
+- O orçamento é mandado, e ninguém pergunta se o cliente viu.
+
+Nenhum desses é falta de técnica. É falta de alguém cuidando da conversa enquanto você cuida do aparelho.
+
+## O que a gente monta
+
+**[Atendente de IA no WhatsApp](/servicos/atendente-de-ia-no-whatsapp).** Pergunta o aparelho e o modelo, entende o defeito e marca a visita. Se o cliente manda uma foto, ela passa a conversa para a sua equipe.
+
+**[Retorno de ligação perdida](/servicos/ligacao-perdida).** Quem ligou e não foi atendido pode aceitar uma mensagem no WhatsApp e continuar por ali.
+
+**[Site](/servicos/site-para-empresas).** Diz o que você conserta, onde atende e como funciona o orçamento.
+
+**[Pedido de avaliação](/servicos/avaliacoes-no-google).** Todo cliente recebe o mesmo convite depois do conserto.
+
+**[Reativação](/servicos/reativacao-de-clientes).** Quem aceitou receber mensagens lembra de você quando outro aparelho der problema.
+
+Você contrata só o que precisar.
+
+## Uma conversa de exemplo
+
+> **Cliente:** minha maquina nao centrifuga
+> **Atendente:** Vamos resolver. Ela solta a água normalmente ou fica com água dentro?
+> **Cliente:** fica com agua
+> **Atendente:** Entendi. Qual é o modelo? Está na etiqueta, que costuma ficar atrás ou na tampa. E em que bairro você está?
+
+## Dúvidas comuns
+
+### A IA dá diagnóstico do defeito?
+
+Não. Ela junta as informações para o técnico chegar preparado. Quem diz o que é e quanto custa é você.
+
+### E se o cliente contar algo perigoso, como cheiro de queimado?
+
+Ela pode ser orientada a pedir que a pessoa desligue o aparelho, se for seguro, e a chamar a sua equipe na hora. Você decide essa regra com a gente.
+
+### Já uso uma planilha ou um sistema. Perco o que tenho?
+
+Não precisa perder. A gente vê na conversa o que dá para aproveitar.

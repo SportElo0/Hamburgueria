@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Growlift · Fechado, mas atendendo</title>
-<meta name="description" content="A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde. Marque uma conversa grátis.">
+<title>Growlift: atendente de IA no WhatsApp e site para empresas</title>
+<meta name="description" content="Site, atendente de IA no WhatsApp, ligação perdida, avaliação no Google e reativação de clientes. Contrate só o que precisar. Diagnóstico gratuito.">
 <link rel="canonical" href="https://growlift.com.br/">
 <meta name="google-site-verification" content="uA71JsxA_Q6Hf0R76XfH8MPfSOCQmLszTLmuUSwGw8M">
 <meta property="og:type" content="website">
@@ -20,6 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f1f2f5">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icone-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="alternate" type="application/rss+xml" title="Blog da Growlift" href="/blog/feed.xml">
 <!--HELMET-->
 <meta name="format-detection" content="telephone=no, address=no, email=no">
 <link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -236,7 +239,7 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 .lista summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 60px; padding: 14px 26px; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -.01em; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; } .lista summary::-webkit-details-marker { display: none; }
 .lista summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: -5px 4px 0 0; border: solid var(--azul); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .3s; } .lista details[open] > summary::after { transform: translateY(4px) rotate(225deg); }
 .lista summary:focus-visible { outline: 3px solid var(--azul); outline-offset: -3px; border-radius: 30px; } .lista p { padding: 0 26px 24px; max-width: 42em; font-size: 17px; }
-.lista .resto { border-radius: 0; background: none; box-shadow: none; overflow: visible; } .lista .resto > summary { justify-content: flex-start; padding: 8px 26px; font-size: 17px; color: var(--azul); } .resto-dentro { display: grid; gap: 10px; padding: 10px 4px 20px; margin: 0 -4px; }
+.lista .resto { border-radius: 0; background: none; box-shadow: none; overflow: visible; } .lista .resto > summary { justify-content: flex-start; padding: 8px 26px; font-size: 17px; color: #0560f0; } .resto-dentro { display: grid; gap: 10px; padding: 10px 4px 20px; margin: 0 -4px; }
 /* aviso de cookies: só aparece depois que a pessoa começa a descer */
 .licenca { position: fixed; z-index: 21; left: 16px; bottom: max(16px, env(safe-area-inset-bottom)); box-sizing: border-box; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 32px); padding: 10px 10px 10px 20px; border-radius: 30px; background: #fff; box-shadow: 0 10px 28px rgba(24,36,72,.13), 0 1px 3px rgba(24,36,72,.08); font-family: "Onest", "Helvetica Neue", Arial, sans-serif; color: #0b1020; -webkit-font-smoothing: antialiased; transition: opacity .3s, transform .45s cubic-bezier(.2,.8,.2,1), visibility 0s; }
 .licenca.fora { opacity: 0; visibility: hidden; transform: translateY(16px); transition: opacity .25s, transform .25s, visibility 0s .25s; }
@@ -265,14 +268,17 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 @container (max-width: 980px) { .pe-cima { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pe-cima > :first-child { grid-column: 1 / -1; } }
 @container (max-width: 640px) { .pe { padding: 40px var(--lado) 84px; } .pe-cima { grid-template-columns: minmax(0, 1fr); gap: 22px; } .pe-base { margin-top: 24px; } }
 @media (prefers-reduced-motion: reduce) { .duvidas, .duvidas > button { transition: none; } }
+.pula { position: absolute; left: 16px; top: -80px; z-index: 9; padding: 14px 22px; border-radius: 24px; background: #0b1020; color: #fff; font: 500 15px/1.2 "Onest", Arial, sans-serif; text-decoration: none; } .pula:focus { top: 16px; color: #fff; outline: 3px solid #0865fe; outline-offset: 3px; } .texto:focus { outline: none; }
 </style>
 <!--/HELMET-->
 </head>
 <body>
 <!--CORPO-->
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
 <div class="pagina">
 <div class="folha">
-<section class="tela" id="inicio">
+<main>
+<section class="tela" id="inicio" aria-labelledby="t-inicio">
   <header class="barra">
     <a class="marca" href="#inicio" aria-label="Growlift, início">
       <svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"></path><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"></path></svg>
@@ -284,14 +290,14 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
     </nav>
   </header>
 
-  <div class="texto">
-    <h1 class="titulo"><span class="fechado">Fechado,</span><span>mas atendendo.</span></h1>
+  <div class="texto" id="conteudo" tabindex="-1">
+    <h1 class="titulo" id="t-inicio"><span class="fechado">Fechado,</span> <span>mas atendendo.</span></h1>
     <p class="frase entra">A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde.</p>
     <a class="botao entra" href="#contato">Diagnóstico gratuito</a>
   </div>
 
   <div class="anel" aria-hidden="true">
-    <img class="trilho" src="img/anel.webp" alt="">
+    <img class="trilho" src="img/anel.webp" alt="" width="2000" height="2000" fetchpriority="high">
     <div class="volta">
       <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"></path></svg></div></div>
       <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg></div></div>
@@ -321,9 +327,9 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
   <p class="nota">Conversas de exemplo.</p>
 </section>
 
-  <section class="volta-tela" id="solucoes">
+  <section class="volta-tela" id="solucoes" aria-labelledby="t-solucoes">
     <div class="cabeca">
-      <h2><span>Do primeiro oi</span><span>até o cliente voltar.</span></h2>
+      <h2 id="t-solucoes"><span>Do primeiro oi</span> <span>até o cliente voltar.</span></h2>
       <p>A Growlift cuida de cada momento em que o cliente procura a sua empresa. Você contrata só o que precisar.</p>
     </div>
     <div class="palco" ref="{{ palco }}">
@@ -356,16 +362,17 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
     <p class="aviso">Telas e conversas de exemplo.</p>
   </section>
 
-  <section class="{{ liga }}" id="contato" ref="{{ ligaTela }}">
+  <section class="{{ liga }}" id="contato" aria-labelledby="t-contato" ref="{{ ligaTela }}">
     <div class="liga-cena">
       <div class="liga-cabeca">
-        <h2><span>Quer isso na sua empresa?</span><span>É só ligar a chave.</span></h2>
+        <h2 id="t-contato"><span>Quer isso na sua empresa?</span> <span>É só ligar a chave.</span></h2>
         <p>Para atender melhor e aumentar as vendas, comece pelo diagnóstico gratuito.</p>
       </div>
       <button class="chave" type="button" role="switch" aria-checked="{{ marcada }}" aria-controls="pedido" aria-label="Ligar a chave e abrir o pedido de diagnóstico gratuito" ref="{{ chave }}">
         <span class="clarao"></span><span class="fundo"></span><span class="aceso"></span><span class="rotulo antes">Toque para ligar</span><span class="rotulo depois">Ligada</span>
         <span class="rodona" ref="{{ rodona }}"><img src="img/chave-azul.webp" alt=""><img src="img/chave-clara.webp" alt=""><svg class="energia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500v8"></path><path d="M7.200 6.300a7.500 7.500 0 1 0 9.600 0"></path></svg><svg class="certo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.500 12.800 5 5L19.500 7"></path></svg></span>
       </button>
+      <noscript><style>.chave { display: none; }</style><p>Para pedir o diagnóstico, <a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito." rel="noopener">chame no WhatsApp</a> ou escreva para <a href="mailto:contato@growlift.com.br">contato@growlift.com.br</a>.</p></noscript>
       <div class="abre" id="pedido">
         <div ref="{{ pedido }}">
           <div class="{{ formulario }}" role="form" aria-label="Diagnóstico gratuito e dia da conversa">
@@ -405,22 +412,23 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
   </section>
 
   <div class="mais" ref="{{ mais }}">
-    <section class="parte quem" id="quem-somos">
-      <div><h2><span class="leve">Gente de verdade</span><span>do outro lado do WhatsApp.</span></h2>
+    <section class="parte quem" id="quem-somos" aria-labelledby="t-quem">
+      <div><h2 id="t-quem"><span class="leve">Gente de verdade</span> <span>do outro lado do WhatsApp.</span></h2>
         <div class="fala-deles"><p>A Growlift é o Lucas e o Antônio. Somos jovens, de São Paulo, e crescemos usando a internet do jeito que o seu cliente usa: pelo celular.</p><p>Nós dois montamos os sistemas, as automações e os sites, e atendemos você. Quem conversa com você é quem faz.</p><p><b>Quem lê é gente.</b> Lucas e Antônio leem cada diagnóstico.</p></div></div>
-      <div class="dupla"><figure><span class="poco"><img src="img/lucas.webp" alt="Lucas, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Lucas</b>Automação, sites e atendimento</figcaption></figure><figure><span class="poco"><img src="img/antonio.webp" alt="Antônio, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Antônio</b>Programação: IA, automações e&nbsp;3D</figcaption></figure></div>
+      <div class="dupla"><figure><span class="poco"><img src="img/lucas.webp" alt="Lucas, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Lucas</b> Automação, sites e atendimento</figcaption></figure><figure><span class="poco"><img src="img/antonio.webp" alt="Antônio, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Antônio</b> Programação: IA, automações e&nbsp;3D</figcaption></figure></div>
     </section>
-    <section class="parte tira" id="duvidas">
-      <div class="lado-esq"><h2>Dúvidas.</h2><p>Ficou outra? <a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chame a gente no WhatsApp</a>.</p></div>
-      <div class="lista"><details name="duvidas"><summary>O diagnóstico é pago?</summary><p>Não. O diagnóstico é grátis e sem compromisso. Você só paga se quiser começar.</p></details><details name="duvidas"><summary>Quanto custa?</summary><p>Depende do que a sua empresa precisa. Por isso não tem tabela fixa: você contrata só o que precisar, a gente fala o valor na conversa, e só começa se você aprovar.</p></details><details name="duvidas"><summary>Como a atendente de IA conversa?</summary><p>Ela fala do jeito do seu negócio, pode ter um nome e usa só as informações que você passou. Se o cliente perguntar sério se é uma pessoa, ela responde que é a assistente do negócio e oferece chamar alguém da equipe. Quando não sabe a resposta, ela chama você.</p></details><details name="duvidas"><summary>Funciona para o meu ramo?</summary><p>Se você atende clientes na sua cidade, recebe pedidos de orçamento ou de reserva e conversa pelo WhatsApp, quase sempre tem algo para melhorar: clínicas, serviços como ar-condicionado e limpeza, energia solar, pousadas, restaurantes e lojas.</p></details><details name="duvidas"><summary>Tem fidelidade? Posso desistir?</summary><p>As condições vêm escritas na proposta e no contrato, antes de começar. E você sempre tem 7 dias para desistir sem multa, a contar da assinatura do contrato.</p></details><details name="duvidas"><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. A gente atende negócios do Brasil inteiro. É tudo a distância, com a conversa pelo WhatsApp.</p></details><details class="resto"><summary>Ver mais dúvidas</summary><div class="resto-dentro"><details name="duvidas"><summary>Vocês garantem mais clientes ou o 1º lugar no Google?</summary><p>Não. Ninguém pode garantir posição no Google nem número de vendas. O que a gente garante é o combinado por escrito, e o sistema mostra o que aconteceu com cada pedido.</p></details><details name="duvidas"><summary>Vocês mexem no meu perfil do Google?</summary><p>Se fizer parte do combinado, sim: a gente arruma categoria, horário, fotos e link. O perfil continua no seu nome; a gente recebe acesso de gerente, e você pode tirar esse acesso quando quiser. Todo cliente recebe o mesmo convite para avaliar, sem desconto nem brinde em troca.</p></details><details name="duvidas"><summary>Quem paga o WhatsApp oficial?</summary><p>A conta do WhatsApp oficial é do seu negócio, com o seu número. A Meta cobra algumas mensagens direto de você, conforme a tabela dela na época. A gente mostra a estimativa antes de começar.</p></details><details name="duvidas"><summary>Vocês cobram comissão sobre as vendas?</summary><p>Não. A Growlift cobra o valor combinado, sem comissão sobre os seus pedidos ou serviços. A Meta cobra à parte, direto do seu negócio, as mensagens do WhatsApp oficial.</p></details><details name="duvidas"><summary>E se eu já tiver site ou sistema?</summary><p>Melhor ainda: a gente trabalha junto com o que você já usa. Conte no diagnóstico qual é, e a gente parte dele.</p></details></div></details></div>
+    <section class="parte tira" id="duvidas" aria-labelledby="t-duvidas">
+      <div class="lado-esq"><h2 id="t-duvidas">Dúvidas.</h2><p>Ficou outra? <a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chame a gente no WhatsApp</a>.</p></div>
+      <div class="lista"><details name="duvidas"><summary>O diagnóstico é pago?</summary><p>Não. O diagnóstico é grátis e sem compromisso. Você só paga se quiser começar.</p></details><details name="duvidas"><summary>Quanto custa?</summary><p>Depende do que a sua empresa precisa. Por isso não tem tabela fixa: você contrata só o que precisar, a gente fala o valor na conversa, e só começa se você aprovar.</p></details><details name="duvidas"><summary>Como a atendente de IA conversa?</summary><p>Ela fala do jeito do seu negócio, pode ter um nome e usa só as informações que você passou. Se o cliente perguntar sério se é uma pessoa, ela responde que é a assistente do negócio e oferece chamar alguém da equipe. Quando não sabe a resposta, ela chama você.</p></details><details name="duvidas"><summary>Funciona para o meu ramo?</summary><p>Se você atende clientes na sua cidade, recebe pedidos de orçamento ou de reserva e conversa pelo WhatsApp, quase sempre tem algo para melhorar: <a href="/clinicas">clínicas</a>, serviços como <a href="/ar-condicionado">ar-condicionado</a> e limpeza, energia solar, <a href="/outros">pousadas</a>, <a href="/restaurantes">restaurantes</a> e lojas.</p></details><details name="duvidas"><summary>Tem fidelidade? Posso desistir?</summary><p>As condições vêm escritas na proposta e no contrato, antes de começar. E você sempre tem 7 dias para desistir sem multa, a contar da assinatura do contrato.</p></details><details name="duvidas"><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. A gente atende negócios do Brasil inteiro. É tudo a distância, com a conversa pelo WhatsApp.</p></details><details class="resto"><summary>Ver mais dúvidas</summary><div class="resto-dentro"><details name="duvidas"><summary>Vocês garantem mais clientes ou o 1º lugar no Google?</summary><p>Não. Ninguém pode garantir posição no Google nem número de vendas. O que a gente garante é o combinado por escrito, e o sistema mostra o que aconteceu com cada pedido.</p></details><details name="duvidas"><summary>Vocês mexem no meu perfil do Google?</summary><p>Se fizer parte do combinado, sim: a gente arruma categoria, horário, fotos e link. O perfil continua no seu nome; a gente recebe acesso de gerente, e você pode tirar esse acesso quando quiser. Todo cliente recebe o mesmo convite para avaliar, sem desconto nem brinde em troca.</p></details><details name="duvidas"><summary>Quem paga o WhatsApp oficial?</summary><p>A conta do WhatsApp oficial é do seu negócio, com o seu número. A Meta cobra algumas mensagens direto de você, conforme a tabela dela na época. A gente mostra a estimativa antes de começar.</p></details><details name="duvidas"><summary>Vocês cobram comissão sobre as vendas?</summary><p>Não. A Growlift cobra o valor combinado, sem comissão sobre os seus pedidos ou serviços. A Meta cobra à parte, direto do seu negócio, as mensagens do WhatsApp oficial.</p></details><details name="duvidas"><summary>E se eu já tiver site ou sistema?</summary><p>Melhor ainda: a gente trabalha junto com o que você já usa. Conte no diagnóstico qual é, e a gente parte dele.</p></details></div></details></div>
     </section>
   </div>
 
+</main>
   <footer class="pe" ref="{{ pe }}">
     <div class="pe-cima">
       <div><a class="marca" href="#inicio" aria-label="Growlift, voltar ao início"><svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"></path><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"></path></svg> Growlift</a><p>Pedidos acompanhados até a venda, para negócios locais. Você contrata só o que precisar, sem comissão sobre as suas vendas.</p></div>
       <div><h2>Contato</h2><ul><li><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp (11) 94227-9336</a></li><li><a href="mailto:contato@growlift.com.br">contato@growlift.com.br</a></li><li><a href="https://instagram.com/growlift.ai" target="_blank" rel="noopener">@growlift.ai</a></li></ul></div>
-      <nav aria-label="Rodapé"><h2>Navegue</h2><ul><li><a href="#solucoes">O que a gente faz</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Diagnóstico grátis</a></li></ul></nav>
+      <nav aria-label="Rodapé"><h2>Navegue</h2><ul><li><a href="#solucoes">O que a gente faz</a></li><li><a href="/servicos">Serviços</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="/blog">Blog</a></li><li><a href="#contato">Diagnóstico grátis</a></li></ul></nav>
     </div>
     <div class="pe-base">
       <p>© 2026 Growlift · 69.611.450 LUCAS CORREA ENNSER · CNPJ 69.611.450/0001-17 · Rua Barão de Monte Mor, 55, Real Parque, São&nbsp;Paulo/SP, <span class="junto">CEP 05687-010</span> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · <a href="termos.html#cancelamento">Cancelamento e reembolso</a> · <button type="button" class="abre-aviso">Cookies</button></p>

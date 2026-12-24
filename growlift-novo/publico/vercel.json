@@ -6,7 +6,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; script-src 'self' https://growlift-sistema.vercel.app/chat.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://growlift-sistema.vercel.app; frame-src https://growlift-sistema.vercel.app; manifest-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
+          "value": "default-src 'none'; script-src 'self' https://growlift-sistema.vercel.app/chat.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://growlift-sistema.vercel.app https://painel-lojas-sportelo.vercel.app; frame-src https://growlift-sistema.vercel.app; manifest-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
         },
         {
           "key": "X-Content-Type-Options",
@@ -25,28 +25,46 @@
           "value": "DENY"
         }
       ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
     }
   ],
   "redirects": [
     {
-      "source": "/clinicas",
-      "destination": "/",
-      "permanent": false
+      "source": "/clinicas.html",
+      "destination": "/clinicas",
+      "permanent": true
     },
     {
-      "source": "/restaurantes",
-      "destination": "/",
-      "permanent": false
+      "source": "/restaurantes.html",
+      "destination": "/restaurantes",
+      "permanent": true
     },
     {
-      "source": "/imobiliarias",
-      "destination": "/",
-      "permanent": false
+      "source": "/imobiliarias.html",
+      "destination": "/imobiliarias",
+      "permanent": true
     },
     {
-      "source": "/outros",
-      "destination": "/",
-      "permanent": false
+      "source": "/outros.html",
+      "destination": "/outros",
+      "permanent": true
     },
     {
       "source": "/diagnostico.html",
@@ -62,6 +80,56 @@
       "source": "/en/:path*",
       "destination": "/",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/clinicas",
+      "destination": "/clinicas.html"
+    },
+    {
+      "source": "/restaurantes",
+      "destination": "/restaurantes.html"
+    },
+    {
+      "source": "/imobiliarias",
+      "destination": "/imobiliarias.html"
+    },
+    {
+      "source": "/outros",
+      "destination": "/outros.html"
+    },
+    {
+      "source": "/servicos",
+      "destination": "/servicos.html"
+    },
+    {
+      "source": "/ar-condicionado",
+      "destination": "/ar-condicionado.html"
+    },
+    {
+      "source": "/assistencia-tecnica",
+      "destination": "/assistencia-tecnica.html"
+    },
+    {
+      "source": "/sobre",
+      "destination": "/sobre.html"
+    },
+    {
+      "source": "/glossario",
+      "destination": "/glossario.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/servicos/:pagina",
+      "destination": "/servicos/:pagina.html"
+    },
+    {
+      "source": "/blog/:texto",
+      "destination": "/blog/:texto.html"
     }
   ]
 }
