@@ -52,6 +52,7 @@ ficha = {'@context': 'https://schema.org', '@graph': [
 cabeca = '<script type="application/ld+json">' + json.dumps(ficha, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n'
 if sistema: cabeca += f'<meta name="sistema" content="{html.escape(sistema)}">\n'
 pagina = pagina.replace('</head>', cabeca + '</head>', 1).replace('</body>', '<script src="pagina.js"></script>\n</body>')
+pagina = pagina.replace('<link rel="stylesheet" href="fonts/onest.css">', conteudo.FONTE)  # a fonte vai dentro da página: um pedido a menos antes de aparecer
 (saida / 'index.html').write_text(pagina); (saida / 'pagina.js').write_text(motor)
 
 # mapa do site: só o que deve aparecer no Google. As quatro páginas dos ramos continuam com a data da última mudança de texto.

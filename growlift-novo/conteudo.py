@@ -61,6 +61,7 @@ def corpo_html(texto):
                 sai.append('<p>' + linha(' '.join(p)) + '</p>')
     return '\n'.join(sai)
 
+FONTE = '<style>' + (pathlib.Path(__file__).parent / 'publico/fonts/onest.css').read_text().strip().replace('url(', 'url(/fonts/') + '</style>'
 MARCA = '<svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"/><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"/></svg>'
 
 def moldura(caminho, titulo, descricao, miolo, ficha, capa=None, indexa=True, tipo='website', extra=''):
@@ -93,7 +94,7 @@ def moldura(caminho, titulo, descricao, miolo, ficha, capa=None, indexa=True, ti
 <link rel="apple-touch-icon" href="/img/icone-180.png">
 <link rel="alternate" type="application/rss+xml" title="Blog da Growlift" href="/blog/feed.xml">
 <link rel="preload" href="/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/onest.css">
+{FONTE}
 <link rel="stylesheet" href="/doc.css">
 <link rel="stylesheet" href="/blog.css">
 {dados}<script src="/contagem.js" defer></script>

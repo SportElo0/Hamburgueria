@@ -136,7 +136,7 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 .achado { display: flex; align-items: center; gap: 16px; padding: 22px; } .achado i { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--azul); }
 .achado b, .achado span { display: block; } .achado b { font-size: 20px; font-weight: 600; letter-spacing: -.02em; } .achado span { color: var(--cinza); font-size: 16px; }
 .mini { position: relative; overflow: hidden; aspect-ratio: 4 / 3.3; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; background: var(--azul); color: #fff; }
-.mini::after { content: ""; position: absolute; width: 96%; aspect-ratio: 1; right: -46%; bottom: -44%; background: url(img/anel.webp) center / 100% 100%; mix-blend-mode: soft-light; }
+.mini::after { content: ""; position: absolute; width: 96%; aspect-ratio: 1; right: -46%; bottom: -44%; background: url(img/anel.webp) center / 100% 100%; background: image-set(url(img/anel.avif) type("image/avif"), url(img/anel.webp) type("image/webp")) center / 100% 100%; mix-blend-mode: soft-light; }
 .mini b { position: relative; z-index: 1; max-width: 9em; font-size: 34px; line-height: 1.08; font-weight: 600; letter-spacing: -.035em; } .mini span { position: relative; z-index: 1; }
 .pilula { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border-radius: 23px; background: var(--tinta); color: #fff; font-size: 15px; font-weight: 500; } .pilula.clara { background: #fff; color: var(--tinta); } .pilula.vazia { background: #eef0f5; color: var(--tinta); }
 .ver .fala { font-size: 17px; max-width: 88%; } .ver .relogio { font-size: 64px; line-height: 1; font-weight: 500; letter-spacing: -.05em; margin-bottom: 6px; }
@@ -251,10 +251,10 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 @media (prefers-reduced-motion: reduce) { .licenca, .licenca.fora, .lista summary::after, .lista details::details-content { transition: none; } }
 /* rodapé: tudo o que está no do site atual */
 .pe { padding: 52px var(--lado) 40px; border-top: 1px solid #dfe3ea; }
-.pe-cima { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, .8fr); gap: 32px 64px; } .pe .marca { gap: 9px; min-height: 32px; font-size: 17px; } .pe .marca svg { width: 26px; height: auto; }
+.pe-cima { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; } .pe .marca { gap: 9px; min-height: 32px; font-size: 17px; } .pe .marca svg { width: 26px; height: auto; }
 .pe-cima p { margin: 8px 0 0; max-width: 25em; font-size: 15px; line-height: 1.6; color: var(--cinza); text-wrap: pretty; }
 .pe h2 { margin: 0; font-size: 15px; line-height: 32px; font-weight: 600; letter-spacing: -.01em; }
-.pe ul { margin: 2px 0 0; padding: 0; list-style: none; }
+.pe ul { margin: 2px 0 0; padding: 0; list-style: none; } .pe nav ul { columns: 2 128px; column-gap: 16px; }
 .pe li a { display: inline-flex; align-items: center; min-height: 32px; font-size: 15px; color: var(--cinza); text-decoration: none; transition: color .2s; } .pe li a:hover, .pe-base a:hover, .pe-base button:hover { color: var(--azul); }
 .pe-base { margin-top: 32px; padding-top: 20px; border-top: 1px solid #dfe3ea; font-size: 13px; line-height: 1.9; color: var(--cinza); } .pe-base p { margin: 0; max-width: 72em; }
 .junto { white-space: nowrap; } .pe-base a, .pe-base button { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; transition: color .2s; }
@@ -297,7 +297,7 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
   </div>
 
   <div class="anel" aria-hidden="true">
-    <img class="trilho" src="img/anel.webp" alt="" width="2000" height="2000" fetchpriority="high">
+    <picture><source type="image/avif" srcset="img/anel.avif"><img class="trilho" src="img/anel.webp" alt="" width="2000" height="2000" fetchpriority="high"></picture>
     <div class="volta">
       <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"></path></svg></div></div>
       <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg></div></div>
