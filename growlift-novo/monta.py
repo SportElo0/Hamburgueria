@@ -56,6 +56,6 @@ pagina = pagina.replace('<link rel="stylesheet" href="fonts/onest.css">', conteu
 (saida / 'index.html').write_text(pagina); (saida / 'pagina.js').write_text(motor)
 
 # mapa do site: só o que deve aparecer no Google. As quatro páginas dos ramos continuam com a data da última mudança de texto.
-urls = [('', NO_AR)] + sorted(mapa, key=lambda x: (x[0].startswith('blog/'), x[0])) + [(r, '2026-11-25') for r in ('clinicas', 'restaurantes', 'imobiliarias', 'outros')] + [('termos.html', '2026-12-24'), ('privacidade.html', '2026-12-24')]
+urls = [('', NO_AR)] + sorted(mapa, key=lambda x: (x[0].startswith('blog/'), x[0])) + [(r, '2026-12-24') for r in ('clinicas', 'restaurantes', 'imobiliarias', 'outros')] + [('termos.html', '2026-12-24'), ('privacidade.html', '2026-12-24')]
 (saida / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{site}{c}</loc><lastmod>{d}</lastmod></url>\n' for c, d in urls) + '</urlset>\n')
 print('Pronto:', saida, '·', f'ligado a {sistema}' if sistema else 'demonstração', '·', len(urls), 'páginas no mapa do site,', len(posts), 'textos no blog')

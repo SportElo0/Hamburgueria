@@ -39,4 +39,4 @@ O título e a descrição que o Google mostra mudaram. Eles não aparecem dentro
 
 ## Páginas antigas que precisam de vocês
 
-`/clinicas`, `/restaurantes`, `/imobiliarias` e `/outros` já estão no Google e foram mantidas com o texto e o visual de novembro. Elas ainda falam em plano e em prazo de 2 dias úteis, que vocês não usam mais. Não mudei porque é texto comercial. Posso reescrever as quatro no padrão novo, se quiserem.
+`/clinicas`, `/restaurantes`, `/imobiliarias` e `/outros` já estão no Google e foram mantidas com o visual de novembro. Em 24/12/2026 saíram as frases sobre plano e preço por escrito (lista em `paginas-antigas.md`). Ainda falam em "2 dias úteis": falta decidir se esse prazo fica.

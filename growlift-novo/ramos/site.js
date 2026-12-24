@@ -233,13 +233,13 @@
     if (f.business.value.trim().length < 2) return fail('Informe o nome do negócio.', f.business);
     if (digits.length < 10) return fail('Informe um WhatsApp com DDD.', f.whatsapp);
     if (f.city.value.trim().length < 2) return fail('Informe a cidade do negócio.', f.city);
-    if (!f.consent.checked) return fail('Marque a autorização para podermos mandar o plano no WhatsApp.', f.consent);
+    if (!f.consent.checked) return fail('Marque a autorização para podermos chamar você no WhatsApp.', f.consent);
 
     clear();
     button.disabled = true;
     button.textContent = 'Enviando…';
     const wishes = f.wishes.value.trim();
-    // O aceite do site cobre só o diagnóstico e o plano: o sistema não manda mensagem automática
+    // O aceite do site cobre só o diagnóstico: o sistema não manda mensagem automática
     // (aceite_whatsapp: false); o Lucas ou o Antônio respondem à mão.
     const sent = await Promise.allSettled([
       post(form.dataset.endpoint, {
@@ -282,6 +282,6 @@
     const offline = err instanceof TypeError || (err && err.name === 'TimeoutError');
     fail(offline ? 'Sem conexão. Confira a internet e tente de novo.' : err.message);
     button.disabled = false;
-    button.textContent = 'Receber meu plano grátis';
+    button.textContent = 'Pedir diagnóstico grátis';
   });
 })();

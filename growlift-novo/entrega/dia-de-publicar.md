@@ -4,7 +4,7 @@ Só começa depois do ok do Lucas e do Antônio.
 
 ## Antes
 
-- [ ] Textos das páginas novas e do blog lidos e aprovados.
+- [x] Textos das páginas novas e do blog aprovados (24/12/2026).
 - [ ] Marcação de teste de verdade: o convite chega no e-mail e na agenda.
 - [ ] Textos do chat trocados no painel (`textos-do-chat.md`).
 - [ ] Site testado em um iPhone de verdade.
