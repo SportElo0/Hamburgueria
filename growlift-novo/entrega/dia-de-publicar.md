@@ -9,7 +9,7 @@ Só começa depois do ok do Lucas e do Antônio.
 - [ ] Textos do chat trocados no painel (`textos-do-chat.md`).
 - [ ] Site testado em um iPhone de verdade.
 - [ ] `NO_AR` em `monta.py` com a data do dia, e `python3 monta.py https://growlift-sistema.vercel.app` e `python3 confere.py` rodados de novo.
-- [ ] Revisão de segurança rodada (a legal dos textos novos já foi feita, em 24/12, e os pontos foram corrigidos).
+- [ ] Revisão de segurança rodada. A legal das páginas e do blog já foi feita, em 24/12; falta rodar nas cinco ferramentas.
 - [ ] Cópia do site atual guardada (branch `growlift-no-ar`).
 
 ## Publicar
@@ -25,13 +25,15 @@ Só começa depois do ok do Lucas e do Antônio.
 ## Avisar os buscadores (20 minutos, quem tem a senha)
 
 - [ ] **Google Search Console** (search.google.com/search-console): em Sitemaps, enviar `sitemap.xml`.
-- [ ] Ainda lá, em Inspeção de URL, pedir indexação de: `/`, `/servicos`, `/ar-condicionado`, `/assistencia-tecnica`, `/blog`.
+- [ ] Ainda lá, em Inspeção de URL, pedir indexação de: `/`, `/servicos`, `/ar-condicionado`, `/assistencia-tecnica`, `/ferramentas`, `/blog`.
 - [ ] **Bing Webmaster Tools** (bing.com/webmasters): enviar o mesmo `sitemap.xml`. O site já tem o arquivo que comprova o dono.
 - [ ] Rodar `python3 avisa-buscadores.py --enviar`, que avisa o Bing e outros buscadores das páginas novas. O Google não participa desse aviso.
 
 ## Na semana
 
 - [ ] Perfil no Google com os textos de `perfil-do-google.md`.
+- [ ] Outros cadastros, na ordem de `cadastros.md`.
+- [ ] Mandar `/ferramentas` para três conhecidos do ramo e perguntar o que faltou.
 - [ ] Link do site no Instagram.
 - [ ] Um texto do blog por semana no Instagram ou no perfil do Google.
 - [ ] Primeira medição (`medicao.md`).

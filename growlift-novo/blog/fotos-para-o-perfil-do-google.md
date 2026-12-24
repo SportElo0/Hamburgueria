@@ -22,7 +22,7 @@ A foto responde uma dúvida que o cliente não fala em voz alta: "quem é que va
 - Limpe a lente do celular. Parece bobagem, e é metade do problema.
 - Tire de dia, com a luz da janela atrás de você.
 - Fotografe mais longe e corte depois.
-- Combine com a equipe: serviço terminado, uma foto. Em um mês você tem de onde escolher.
+- Combine com a equipe: serviço terminado, uma foto e o [pedido de avaliação](/blog/como-pedir-avaliacao-no-google). Em um mês você tem de onde escolher.
 
 ## Cuidado com a casa do cliente
 
@@ -46,4 +46,4 @@ Guarde a resposta.
 
 ## Um hábito que funciona
 
-Escolha um dia da semana e coloque uma ou duas fotos novas. Não precisa de mais. Um perfil com foto recente mostra que a empresa está trabalhando. Um perfil com a última foto de anos atrás faz a pessoa se perguntar se o telefone ainda é aquele.
+Escolha um dia da semana e coloque uma ou duas fotos novas. Não precisa de mais. Elas são um dos [doze pontos do perfil](/ferramentas/teste-do-perfil-no-google). Um perfil com foto recente mostra que a empresa está trabalhando. Um perfil com a última foto de anos atrás faz a pessoa se perguntar se o telefone ainda é aquele.

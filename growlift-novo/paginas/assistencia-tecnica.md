@@ -3,7 +3,7 @@ tipo: ramo
 nome: Assistência técnica de eletrodomésticos
 frase: Conserto de geladeira, máquina de lavar e outros aparelhos.
 titulo: Sistema para assistência técnica de eletrodomésticos
-google: Sistema para assistência técnica | Growlift
+google: Site e sistema para assistência técnica | Growlift
 descricao: Site, atendente de IA no WhatsApp, retorno de ligação perdida e avaliação no Google para quem conserta geladeira, máquina de lavar e outros eletrodomésticos.
 resumo: Quem está com a geladeira parada chama a primeira assistência que responde. A Growlift monta o atendimento para a sua empresa responder, pedir as informações certas e marcar a visita.
 blog: o-que-perguntar-antes-da-visita-tecnica, respostas-rapidas-whatsapp-assistencia-tecnica, orcamento-pelo-whatsapp-modelo
@@ -37,6 +37,12 @@ Você contrata só o que precisar.
 > **Atendente:** Vamos resolver. Ela solta a água normalmente ou fica com água dentro?
 > **Cliente:** fica com agua
 > **Atendente:** Entendi. Qual é o modelo? Está na etiqueta, que costuma ficar atrás ou na tampa. E em que bairro você está?
+
+## Para usar hoje, de graça
+
+- [Mensagens prontas de WhatsApp](/ferramentas/mensagens-prontas), para copiar já com o nome da sua empresa.
+- [Orçamento para o WhatsApp](/ferramentas/orcamento-pelo-whatsapp), com o total somado.
+- [Teste do perfil no Google](/ferramentas/teste-do-perfil-no-google), em doze pontos.
 
 ## Dúvidas comuns
 

@@ -41,7 +41,7 @@ Só responde quem tem o perfil verificado. O cliente é avisado da sua resposta 
 - Ironia. Ela sempre soa pior escrita.
 - "Nunca tivemos reclamação." A pessoa está reclamando agora.
 - A mesma resposta copiada em todas.
-- Desconto em troca de apagar a avaliação. As regras do Google não permitem.
+- [Desconto em troca](/blog/desconto-em-troca-de-avaliacao) de apagar a avaliação. As regras do Google não permitem.
 
 ## Dá para remover?
 
@@ -53,4 +53,4 @@ Resolva o caso de verdade. Se ficou tudo certo, dá para dizer:
 
 > Que bom que deu certo. Se quiser atualizar a sua avaliação, fique à vontade. Se não, tudo bem também.
 
-E continue pedindo avaliação a todos os clientes. Uma nota ruim no meio de várias honestas parece vida real. Uma nota ruim sozinha num perfil vazio é tudo o que a pessoa vê.
+E continue [pedindo avaliação a todos os clientes](/blog/como-pedir-avaliacao-no-google). Uma nota ruim no meio de várias honestas parece vida real. Uma nota ruim sozinha num perfil vazio é tudo o que a pessoa vê.

@@ -31,9 +31,11 @@ main:focus { outline: none; }
 @container (max-width: 860px) { .chamada { flex-direction: column; align-items: flex-start; border-radius: 36px; } .artigo .resumo { font-size: 18px; } }
 @container (max-width: 520px) { .so-largo { display: none !important; } .papel.artigo { padding: 28px 22px; } .modelo { padding: 18px 20px; } .chamada .acao { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .grupo li a { transition: none; } }
+.fora-da-vista { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.modelo .copia { display: inline-flex; align-items: center; min-height: 44px; margin: 6px 0 -10px; padding: 0; border: 0; background: none; font: 500 15px/1.2 "Onest", Arial, sans-serif; color: #0550cc; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; } .modelo .copia:hover { color: #0b1020; } .modelo .copia:focus-visible { outline: 3px solid #0865fe; outline-offset: 4px; border-radius: 8px; }
 
 .g{margin:52px 0 14px;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.03em} details{margin:0 0 10px;border-radius:28px;background:#fff;overflow:hidden} summary{padding:18px 22px;font-size:17px;line-height:1.35;font-weight:500;cursor:pointer} summary:focus-visible{outline:3px solid #0865fe;outline-offset:-3px;border-radius:28px} details[open] summary{border-bottom:1px solid #e2e6ee} details .papel{margin:0;border-radius:0} .de{font-size:15px!important;margin-top:28px!important}</style></head>
-<body><div class="pagina"><div class="doc"><main><h1>Textos novos para ler e aprovar</h1><p class="abre-doc">São 9 páginas do site e 30 textos do blog. Nada foi publicado. Toque em um título para abrir. Se quiser mudar algum, me diga o título e o que trocar.</p><h2 class="g">Páginas novas do site</h2><details><summary>Site para empresa de serviço, feito para ser encontrado</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> A Growlift cria um site rápido e direto, preparado para as buscas do Google. Em poucos segundos o cliente sabe o que você faz, onde atende e como falar com você.</p><h2>O que ele resolve</h2>
+<body><div class="pagina"><div class="doc"><main><h1>Textos novos para ler e aprovar</h1><p class="abre-doc">São 9 páginas do site, 5 ferramentas e 30 textos do blog. Nada foi publicado. Toque em um título para abrir. Se quiser mudar algum, me diga o título e o que trocar.</p><h2 class="g">Páginas novas do site</h2><details><summary>Site para empresa de serviço, feito para ser encontrado</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> A Growlift cria um site rápido e direto, preparado para as buscas do Google. Em poucos segundos o cliente sabe o que você faz, onde atende e como falar com você.</p><h2>O que ele resolve</h2>
 <p>A pessoa está com um problema e pesquisa no Google. Se o seu site não aparece, ela não sabe que você existe. Se aparece e demora para abrir ou não diz o que você faz, ela volta e escolhe o próximo.</p>
 <h2>Como funciona</h2>
 <ol>
@@ -180,6 +182,12 @@ main:focus { outline: none; }
 <b>Atendente:</b> Depende do local, e eu te ajudo a descobrir. O aparelho já está comprado? Sabe me dizer o modelo?<br>
 <b>Cliente:</b> ja comprei, é de 12 mil btus, vai num apartamento<br>
 <b>Atendente:</b> Perfeito. Em que andar e em que bairro? Vou ver com a equipe o próximo horário de visita.</p></blockquote>
+<h2>Para usar hoje, de graça</h2>
+<ul>
+<li><u>Mensagens prontas de WhatsApp</u>, para copiar já com o nome da sua empresa.</li>
+<li><u>Orçamento para o WhatsApp</u>, com o total somado.</li>
+<li><u>Teste do perfil no Google</u>, em doze pontos.</li>
+</ul>
 <h2>Dúvidas comuns</h2>
 <h3>A IA passa preço?</h3>
 <p>Só os preços que você autorizar. Se o valor depende de visita, ela explica isso e marca a visita.</p>
@@ -206,6 +214,12 @@ main:focus { outline: none; }
 <b>Atendente:</b> Vamos resolver. Ela solta a água normalmente ou fica com água dentro?<br>
 <b>Cliente:</b> fica com agua<br>
 <b>Atendente:</b> Entendi. Qual é o modelo? Está na etiqueta, que costuma ficar atrás ou na tampa. E em que bairro você está?</p></blockquote>
+<h2>Para usar hoje, de graça</h2>
+<ul>
+<li><u>Mensagens prontas de WhatsApp</u>, para copiar já com o nome da sua empresa.</li>
+<li><u>Orçamento para o WhatsApp</u>, com o total somado.</li>
+<li><u>Teste do perfil no Google</u>, em doze pontos.</li>
+</ul>
 <h2>Dúvidas comuns</h2>
 <h3>A IA dá diagnóstico do defeito?</h3>
 <p>Não. Ela junta as informações para o técnico chegar preparado. Quem diz o que é e quanto custa é você.</p>
@@ -270,7 +284,94 @@ main:focus { outline: none; }
 <h3>GEO</h3>
 <p>Deixar as informações claras e confiáveis para que assistentes de IA possam usar e citar. Na prática, é SEO bem feito. Veja <u>o que se sabe até agora</u>.</p>
 <h3>Dados estruturados</h3>
-<p>Ficha escondida no código da página que diz ao buscador o que é cada informação. Precisa bater com o que está escrito na tela.</p></div></details><h2 class="g">Blog: Ser encontrado no Google</h2><details><summary>Como uma empresa de ar-condicionado aparece no Google da cidade</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Complete o Perfil da Empresa no Google, escolha a categoria certa, peça avaliação a todo cliente e tenha um site que diga o que você faz e onde atende. Não existe pagamento para subir no resultado comum.</p><p>Quando alguém pesquisa &quot;instalação de ar-condicionado perto de mim&quot;, o Google costuma mostrar um mapa com algumas empresas e, embaixo, os sites. São dois lugares diferentes, e cada um pede um trabalho.</p>
+<p>Ficha escondida no código da página que diz ao buscador o que é cada informação. Precisa bater com o que está escrito na tela.</p></div></details><h2 class="g">Ferramentas grátis</h2><details><summary>Mensagens prontas de WhatsApp para assistência e ar-condicionado</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Escolha a situação, preencha o que falta e copie. Sem cadastro, e nada do que você digita vem para a Growlift.</p><h2>Quando usar cada uma</h2>
+<ul>
+<li><b>Fora do horário:</b> cole na <u>mensagem de ausência</u> do WhatsApp Business. Diz quando você volta e já pede o modelo.</li>
+<li><b>Perdi a ligação:</b> mande nos primeiros minutos. Veja também <u>quando é melhor ligar de volta</u>.</li>
+<li><b>Visita marcada, véspera e a caminho:</b> as três juntas diminuem a <u>visita perdida</u>.</li>
+<li><b>Orçamento sem resposta:</b> no dia seguinte. Se não vier resposta, há <u>mais duas mensagens e depois você para</u>.</li>
+<li><b>Pedir avaliação:</b> a mesma mensagem para todos os clientes, <u>sem oferecer nada em troca</u>.</li>
+<li><b>Época da limpeza e cliente antigo:</b> só para quem <u>aceitou receber mensagens</u> da sua empresa.</li>
+</ul>
+<h2>Antes de mandar</h2>
+<ol>
+<li><b>Leia em voz alta.</b> Se você não falaria assim no portão do cliente, mude.</li>
+<li><b>Confira os colchetes.</b> O que ainda está entre colchetes é o que falta preencher.</li>
+<li><b>Mande uma vez.</b> Repetir a mesma mensagem cansa e pode fazer o cliente bloquear o número.</li>
+</ol>
+<h2>Dúvidas</h2>
+<h3>Dá para deixar a mensagem salva?</h3>
+<p>Dá. No WhatsApp Business, guarde o texto em <b>Respostas rápidas</b> e chame com um atalho. O passo a passo está no texto das <u>respostas rápidas</u>.</p>
+<h3>O que eu digito fica guardado em algum lugar?</h3>
+<p>Não. A mensagem é montada no seu aparelho e só sai dele se você tocar em <b>Abrir no WhatsApp</b>. Fechou a página, os campos somem.</p></div></details><details><summary>Monte o orçamento e mande pelo WhatsApp</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Preencha, confira o total e copie. A ferramenta avisa quando falta algo que a lei pede no orçamento.</p><h2>O que não pode faltar</h2>
+<p>O artigo 40 do <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor</a> pede que o orçamento separe:</p>
+<ul>
+<li>o valor da mão de obra;</li>
+<li>os materiais e equipamentos;</li>
+<li>a forma de pagamento;</li>
+<li>a data de início e a de término.</li>
+</ul>
+<p>Se você não escrever outra validade, o orçamento vale por dez dias a partir do recebimento. Por isso a ferramenta tem um campo para a data.</p>
+<h2>Um exemplo para ar-condicionado</h2>
+<p>Os dados são inventados, só para mostrar a ordem:</p>
+<blockquote class="modelo"><p><b>Orçamento para Maria</b><br>
+Serviço: instalação de um split de 12.000 BTUs no quarto<br>
+<br>
+Mão de obra: [valor]<br>
+Suporte e tubulação de 3 metros: [valor]<br>
+<b>Total: [valor]</b><br>
+<br>
+Pagamento: Pix ou cartão, depois do teste<br>
+Começa em [data] e termina em [data]</p></blockquote>
+<p>Escreva também o que <b>não</b> está incluído, como metro extra de tubulação, pintura ou ponto elétrico. É dali que saem as discussões.</p>
+<h2>Depois de mandar</h2>
+<p>Termine com uma pergunta e marque na agenda o dia de chamar de novo. Se o cliente sumir, use <u>estas três mensagens</u>. E, se no meio do serviço aparecer outro defeito, <u>pare e peça um novo ok</u> antes de cobrar.</p>
+<h2>Dúvidas</h2>
+<h3>Orçamento pelo WhatsApp vale?</h3>
+<p>Vale como oferta por escrito. O que está ali pode ser cobrado pelo cliente, e o &quot;pode fazer&quot; dele fica registrado na conversa.</p>
+<h3>Os valores ficam guardados aqui?</h3>
+<p>Não. A conta é feita no seu aparelho, e nada vem para a Growlift. O texto só sai dele se você copiar ou tocar em <b>Abrir no WhatsApp</b>.</p></div></details><details><summary>QR Code do WhatsApp e da avaliação no Google</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Crie o link com a mensagem pronta e baixe o código para imprimir. Ele não vence e não passa por nenhum site no meio.</p><h2>Onde colocar</h2>
+<ul>
+<li><b>Etiqueta perto do aparelho,</b> com a data da limpeza e o telefone. Trabalha por você até o próximo serviço.</li>
+<li><b>Carro e uniforme.</b> Use o código do WhatsApp, grande, com o número escrito ao lado.</li>
+<li><b>Verso da ordem de serviço ou da garantia.</b> Use o da avaliação.</li>
+<li><b>Cartão e balcão.</b> Um código só, com uma frase dizendo o que ele faz.</li>
+</ul>
+<h2>Antes de imprimir</h2>
+<ol>
+<li><b>Teste com dois celulares,</b> um iPhone e um Android.</li>
+<li><b>Não imprima menor do que dois centímetros.</b> Para ler de longe, como no carro, faça bem maior.</li>
+<li><b>Deixe a borda branca.</b> Sem ela, muita câmera não reconhece o código.</li>
+<li><b>Escreva o que acontece ao apontar a câmera.</b> Código sem explicação gera desconfiança.</li>
+</ol>
+<h2>Dúvidas</h2>
+<h3>Onde pego o link de avaliação?</h3>
+<p>No perfil da sua empresa no Google, em <b>Ler avaliações</b>. O caminho completo está em <u>como pegar o link e o QR Code de avaliação</u>.</p>
+<h3>O código vence?</h3>
+<p>Não. Ele guarda o próprio endereço, sem serviço no meio. Só para de funcionar se o seu número ou o link de avaliação mudar.</p>
+<h3>Posso dar um brinde para quem avaliar?</h3>
+<p>Não. As regras do Google proíbem. Peça a todos, do mesmo jeito, <u>sem prêmio</u>.</p></div></details><details><summary>Quanto custam os pedidos que ficam sem resposta?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Coloque três números da sua empresa. A conta é sua: não usamos média de mercado nem estatística da internet.</p><h2>Como a conta é feita</h2>
+<p>Pedidos sem resposta por semana, vezes a parte que costuma fechar, vezes o valor médio do serviço. Para o mês, multiplicamos por 4,3, que é a média de semanas em um mês.</p>
+<p>É uma estimativa do que está em jogo, não uma promessa. Responder a todos não faz todos fecharem, e parte dessas pessoas talvez só quisesse uma informação.</p>
+<h2>Não sabe os números?</h2>
+<p>Então comece por eles. Durante sete dias, anote cada pedido que chegar, a hora e o que aconteceu. O modelo da folha está no <u>teste de uma semana</u>.</p>
+<p>Não esqueça as ligações. A lista de chamadas do celular mostra os números desconhecidos que ficaram <u>sem retorno</u>.</p>
+<h2>O que fazer com o resultado</h2>
+<ul>
+<li><b>Deu pouco?</b> Ótimo. Arrume a <u>mensagem de ausência</u> e siga em frente. Talvez você não precise de sistema nenhum.</li>
+<li><b>Deu mais do que você imaginava?</b> Veja em que hora os pedidos se perdem. Se for durante o serviço, comece pelo <u>retorno de ligação perdida</u>. Se for à noite, pela <u>atendente de IA no WhatsApp</u>.</li>
+<li><b>Vai gastar para resolver?</b> Compare o custo com esse número, e não com a promessa de quem vende.</li>
+</ul></div></details><details><summary>O seu perfil no Google está completo? Confira em doze pontos</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Abra o seu perfil em outra aba e marque o que já está certo. No fim, a lista mostra o que arrumar primeiro.</p><h2>De onde vem esta lista</h2>
+<p>Das orientações do próprio Google sobre <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">como melhorar a classificação local</a>, <a href="https://support.google.com/business/answer/3038177?hl=pt-BR" target="_blank" rel="noopener">como representar a empresa</a> e <a href="https://support.google.com/business/answer/3474122?hl=pt-BR" target="_blank" rel="noopener">como receber mais avaliações</a>. A ordem é a que a gente usa: primeiro o que impede de aparecer, depois o que ajuda a ser escolhido.</p>
+<h2>O que doze pontos não fazem</h2>
+<p>Um perfil completo não garante o primeiro lugar. O Google olha três coisas: o quanto o perfil combina com a busca, a distância de quem procura e o quanto a empresa é conhecida. Na distância, você quase não mexe. Nas outras duas, sim.</p>
+<h2>Dúvidas</h2>
+<h3>Quanto custa ter o perfil?</h3>
+<p>Nada. O Perfil da Empresa no Google é gratuito. Desconfie de quem liga cobrando para &quot;manter o seu cadastro no Google&quot;.</p>
+<h3>Trabalho em casa. Preciso mostrar o endereço?</h3>
+<p>Não. Quem atende na casa do cliente deve <u>esconder o endereço</u> e informar a área de atendimento.</p>
+<h3>Quanto tempo leva para mudar alguma coisa?</h3>
+<p>Algumas edições aparecem logo, outras passam por revisão do Google. E melhorar a posição leva mais tempo do que arrumar o cadastro, porque depende também das avaliações que vão chegando.</p></div></details><details><summary>As nove mensagens da ferramenta</summary><div class="papel artigo"><p><b>Fora do horário.</b> Oi! Aqui é da [nome da empresa]. A gente responde a partir das [hora]. Para adiantar, me manda o modelo do aparelho, o que está acontecendo e o seu bairro. Assim já volto com o horário da visita. (Dica: Só escreva uma hora que você cumpre.)</p><p><b>Perdi a ligação.</b> Oi! Aqui é [seu nome], da [nome da empresa]. Vi que você ligou e eu estava em um serviço. Em que posso ajudar? (Dica: Mande uma só. Se a pessoa não responder, não insista.)</p><p><b>Visita marcada.</b> Marcado: [dia], entre [hora e hora], em [endereço]. Precisa ter um adulto em casa. Se mudar, me avisa até a véspera que a gente troca sem problema. (Dica: Prometa um período, não uma hora exata.)</p><p><b>Véspera da visita.</b> Oi, [nome do cliente]! Amanhã, entre [hora e hora], a gente passa aí para ver o aparelho. Está confirmado? Se não puder, me fala agora que eu encaixo em outro dia. (Dica: Se não vier resposta até o fim do dia, ligue.)</p><p><b>A caminho.</b> [nome do cliente], estou saindo para aí. Chego em uns [minutos] minutos. (Dica: Mande parado, antes de sair com o carro.)</p><p><b>Orçamento sem resposta.</b> Oi, [nome do cliente]! Aqui é da [nome da empresa]. Conseguiu ver o orçamento? Ficou alguma dúvida no que está incluído? (Dica: Pergunte sobre a dúvida, não sobre a decisão.)</p><p><b>Pedir avaliação.</b> Oi, [nome do cliente]! A [nome da empresa] agradece a confiança. Se puder contar como foi o atendimento, leva um minuto: [link de avaliação] (Dica: Peça a todos os clientes que aceitaram receber mensagens, sem oferecer nada em troca.)</p><p><b>Época da limpeza.</b> Oi, [nome do cliente]! Aqui é da [nome da empresa]. A última limpeza do seu ar foi em [mês]. Quer que eu veja um horário para a próxima? Se não quiser mais receber esses avisos, responda SAIR. (Dica: Só para quem aceitou receber mensagens da sua empresa.)</p><p><b>Cliente antigo.</b> Oi, [nome do cliente]! Aqui é [seu nome], da [nome da empresa]. A gente fez um serviço aí em [mês]. Está tudo certo com o aparelho? Se preferir não receber mais mensagens, responda SAIR. (Dica: Só para quem aceitou receber mensagens da sua empresa.)</p></div></details><details><summary>Os doze pontos do teste do perfil</summary><div class="papel artigo"><p><b>O perfil está verificado.</b> Abra o perfil com a conta da empresa. Se aparecer o pedido de verificação, faça antes de tudo.</p><p><b>O nome é só o nome da empresa.</b> Tire serviço, cidade e promoção do nome. Deixe o que está na nota e no carro.</p><p><b>A categoria principal é o serviço que mais sustenta a empresa.</b> Escolha a opção mais específica da lista do Google para o seu serviço principal.</p><p><b>O telefone e o WhatsApp estão certos.</b> Ligue para o número que aparece no perfil e veja se toca na mão certa.</p><p><b>O endereço aparece só se o cliente pode ir até lá.</b> Atende na casa do cliente? Esconda o endereço e informe a área de atendimento.</p><p><b>O horário está certo, com os feriados.</b> Atualize o horário e já deixe marcados os próximos feriados.</p><p><b>Cada serviço está na lista, com uma frase.</b> Escreva instalação, limpeza e conserto em linhas separadas, com as palavras do cliente.</p><p><b>Todo cliente recebe o pedido de avaliação.</b> Coloque o pedido como último passo de cada serviço, igual para todos.</p><p><b>As avaliações são respondidas.</b> Escolha um dia da semana para responder, inclusive as boas.</p><p><b>As fotos são do seu trabalho e dos últimos três meses.</b> Coloque uma ou duas fotos novas por semana, sem mostrar dados do cliente.</p><p><b>A descrição diz o que você faz, onde atende e como chamar.</b> Escreva em três frases, sem &quot;a melhor&quot; nem &quot;a número 1&quot;.</p><p><b>O perfil leva a um site com os mesmos dados.</b> Nome, telefone e cidade precisam ser iguais no site e no perfil.</p></div></details><h2 class="g">Blog: Ser encontrado no Google</h2><details><summary>Como uma empresa de ar-condicionado aparece no Google da cidade</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Complete o Perfil da Empresa no Google, escolha a categoria certa, peça avaliação a todo cliente e tenha um site que diga o que você faz e onde atende. Não existe pagamento para subir no resultado comum.</p><p>Quando alguém pesquisa &quot;instalação de ar-condicionado perto de mim&quot;, o Google costuma mostrar um mapa com algumas empresas e, embaixo, os sites. São dois lugares diferentes, e cada um pede um trabalho.</p>
 <h2>O que o Google olha no mapa</h2>
 <p>O próprio Google diz que são três coisas:</p>
 <ul>
@@ -283,17 +384,17 @@ main:focus { outline: none; }
 <ol>
 <li><b>Verifique o perfil.</b> Sem verificação você não responde avaliação nem controla o que aparece.</li>
 <li><b>Acerte a categoria principal.</b> Ela diz ao Google o que você é. Escolha a mais específica que descreva o seu serviço principal.</li>
-<li><b>Liste os serviços.</b> Instalação, limpeza, conserto e carga de gás são buscas diferentes. Escreva cada um.</li>
+<li><b>Liste os serviços.</b> Instalação, limpeza, conserto e carga de gás são buscas diferentes. <u>Escreva cada um</u>.</li>
 <li><b>Confira telefone e horário.</b> Inclua feriados. Pouca coisa irrita mais do que ligar para uma empresa que dizia estar aberta.</li>
 <li><b>Coloque fotos do seu trabalho.</b> Equipamento instalado, equipe uniformizada, carro da empresa.</li>
-<li><b>Peça avaliação a todo cliente.</b> Depois de cada serviço, com o link pronto.</li>
+<li><b>Peça avaliação a todo cliente.</b> Depois de cada serviço, com o <u>link pronto</u>.</li>
 <li><b>Ligue o perfil a um site.</b> O site explica o que não cabe no perfil.</li>
 </ol>
 <h2>E o resultado de baixo, com os sites</h2>
-<p>Aí entram as páginas. Se o seu site tem uma página só, dizendo &quot;soluções em climatização&quot;, o Google não sabe se você limpa, instala ou vende. Uma página para instalação e outra para limpeza respondem a duas buscas diferentes.</p>
+<p>Aí entram as páginas. Se o seu site tem uma página só, dizendo &quot;soluções em climatização&quot;, o Google não sabe se você limpa, instala ou vende. <u>Uma página para instalação e outra para limpeza</u> respondem a duas buscas diferentes.</p>
 <p>Escreva como o cliente fala. Ele pesquisa &quot;ar-condicionado pingando&quot;, não &quot;drenagem de condensado&quot;.</p>
 <h2>O que dá para fazer hoje em vinte minutos</h2>
-<p>Pesquise o seu serviço e o nome da sua cidade numa janela anônima. Anote três coisas: se você aparece, o que está errado no seu perfil e o que o primeiro colocado mostra que você não mostra. Essa lista vale mais do que qualquer truque.</p>
+<p>Pesquise o seu serviço e o nome da sua cidade numa janela anônima. Anote três coisas: se você aparece, o que está errado no seu perfil e o que o primeiro colocado mostra que você não mostra. Essa lista vale mais do que qualquer truque. Para conferir o perfil ponto a ponto, use o <u>teste do perfil no Google</u>.</p>
 <p>O resultado muda conforme o lugar de onde a pessoa pesquisa. Se você aparece bem no seu bairro e some no bairro vizinho, isso é a distância funcionando, não um defeito.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para melhorar a classificação local</a></p></div></details><details><summary>Categoria e serviços no perfil do Google: como preencher sem atirar para todo lado</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> A categoria principal deve ser o serviço que mais sustenta a empresa, na opção mais específica que existir. As outras categorias e a lista de serviços completam, mas só com o que você faz de verdade.</p><p>A categoria é uma das primeiras coisas que a gente pergunta quando olha um perfil, porque é comum estar errada. Uma empresa que só conserta geladeira aparece como &quot;loja de eletrodomésticos&quot; e recebe ligação de quem quer comprar uma geladeira nova.</p>
 <h2>Como escolher a principal</h2>
 <p>Responda uma pergunta: <b>se você pudesse fazer um serviço só, qual manteria a empresa de pé?</b> Essa é a categoria principal.</p>
@@ -314,7 +415,7 @@ main:focus { outline: none; }
 <p>Use para dizer o que você faz, onde atende e como a pessoa pede. Escreva para gente, não para o buscador. Evite &quot;a melhor&quot;, &quot;a número 1&quot; e outras frases que você não consegue provar.</p>
 <blockquote class="modelo"><p>Consertamos geladeira, máquina de lavar e micro-ondas na sua casa, em [cidade] e região. Você manda o modelo e o defeito pelo WhatsApp, a gente marca a visita e passa o orçamento antes de começar.</p></blockquote>
 <h2>Revise a cada estação</h2>
-<p>Quem trabalha com climatização tem um perfil de verão e outro de inverno. Não precisa trocar a categoria toda hora. Mas vale conferir se os serviços da época estão na lista, se o horário mudou e se as fotos não são de três anos atrás.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3038177?hl=pt-BR" target="_blank" rel="noopener">Google: diretrizes para representar a empresa</a> · <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para melhorar a classificação local</a></p></div></details><details><summary>Dá para aparecer no ChatGPT quando alguém pede uma indicação?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Dá para aumentar a chance, não para garantir. As IAs usam páginas que conseguem ler e informações que se confirmam em mais de um lugar. O caminho é o mesmo de uma boa busca no Google, sem truque secreto.</p><p>Cada vez mais gente pergunta para a IA o que antes digitava no Google: &quot;quem conserta geladeira em Santos?&quot;. É natural querer estar na resposta. Também já tem gente vendendo atalho para isso.</p>
+<p>Quem trabalha com climatização tem um perfil de verão e outro de inverno. Não precisa trocar a categoria toda hora. Mas vale conferir se os serviços da época estão na lista, se o horário mudou e se as <u>fotos</u> não são de três anos atrás. O <u>teste do perfil</u> mostra, em doze pontos, o que mais falta.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3038177?hl=pt-BR" target="_blank" rel="noopener">Google: diretrizes para representar a empresa</a> · <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para melhorar a classificação local</a></p></div></details><details><summary>Dá para aparecer no ChatGPT quando alguém pede uma indicação?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Dá para aumentar a chance, não para garantir. As IAs usam páginas que conseguem ler e informações que se confirmam em mais de um lugar. O caminho é o mesmo de uma boa busca no Google, sem truque secreto.</p><p>Cada vez mais gente pergunta para a IA o que antes digitava no Google: &quot;quem conserta geladeira em Santos?&quot;. É natural querer estar na resposta. Também já tem gente vendendo atalho para isso.</p>
 <h2>O que se sabe</h2>
 <p><b>O ChatGPT precisa conseguir ler o site.</b> A OpenAI tem um robô próprio para a busca, o OAI-SearchBot. Se o site bloqueia esse robô, ele não aparece nas respostas da busca do ChatGPT. É uma configuração simples de conferir com quem fez o site.</p>
 <p><b>O Google diz que não existe truque separado.</b> No guia dele sobre IA, a orientação é continuar com o básico bem feito: página que pode ser encontrada, conteúdo útil e próprio, informação clara. O guia também diz que arquivos especiais para IA, como o llms.txt, são ignorados pela Busca.</p>
@@ -322,9 +423,9 @@ main:focus { outline: none; }
 <h2>O que ajuda uma empresa local</h2>
 <ul>
 <li><b>Dizer com todas as letras o que faz e onde atende.</b> &quot;Conserto de máquina de lavar em Santos e São Vicente&quot; é uma frase que a IA consegue usar. &quot;Soluções completas para o seu lar&quot; não é.</li>
-<li><b>Ter os mesmos dados em todo lugar.</b> Nome, telefone e cidade iguais no site, no perfil do Google e no Instagram.</li>
-<li><b>Responder perguntas reais, com a resposta logo na primeira frase.</b></li>
-<li><b>Ter avaliações de verdade no Google.</b></li>
+<li><b>Ter os mesmos dados em todo lugar.</b> Nome, telefone e cidade iguais no site, no <u>perfil do Google</u> e no Instagram.</li>
+<li><b>Responder perguntas reais, com a resposta logo na primeira frase.</b> Uma <u>página para cada serviço</u> é um bom lugar.</li>
+<li><b>Ter <u>avaliações de verdade</u> no Google.</b></li>
 <li><b>Ser citado por outros.</b> Fornecedor, associação comercial, jornal do bairro, parceiro que indica.</li>
 <li><b>Texto que existe na página,</b> não só dentro de uma imagem.</li>
 </ul>
@@ -358,7 +459,7 @@ main:focus { outline: none; }
 <li>Limpe a lente do celular. Parece bobagem, e é metade do problema.</li>
 <li>Tire de dia, com a luz da janela atrás de você.</li>
 <li>Fotografe mais longe e corte depois.</li>
-<li>Combine com a equipe: serviço terminado, uma foto. Em um mês você tem de onde escolher.</li>
+<li>Combine com a equipe: serviço terminado, uma foto e o <u>pedido de avaliação</u>. Em um mês você tem de onde escolher.</li>
 </ul>
 <h2>Cuidado com a casa do cliente</h2>
 <p>A foto é do seu trabalho, mas a sala é de outra pessoa. Antes de publicar, olhe se aparece:</p>
@@ -377,17 +478,17 @@ main:focus { outline: none; }
 <li><b>Arte cheia de texto com promoção.</b> No celular ninguém lê.</li>
 </ul>
 <h2>Um hábito que funciona</h2>
-<p>Escolha um dia da semana e coloque uma ou duas fotos novas. Não precisa de mais. Um perfil com foto recente mostra que a empresa está trabalhando. Um perfil com a última foto de anos atrás faz a pessoa se perguntar se o telefone ainda é aquele.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para melhorar a classificação local</a></p></div></details><details><summary>Vale a pena fazer uma página para cada serviço e cada cidade?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Uma página para cada serviço quase sempre vale a pena. Uma página para cada cidade só vale quando você tem algo próprio para dizer sobre ela. Copiar o texto trocando o nome da cidade pode prejudicar o site.</p><p>São duas perguntas parecidas com respostas bem diferentes.</p>
+<p>Escolha um dia da semana e coloque uma ou duas fotos novas. Não precisa de mais. Elas são um dos <u>doze pontos do perfil</u>. Um perfil com foto recente mostra que a empresa está trabalhando. Um perfil com a última foto de anos atrás faz a pessoa se perguntar se o telefone ainda é aquele.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/7091?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para melhorar a classificação local</a></p></div></details><details><summary>Vale a pena fazer uma página para cada serviço e cada cidade?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Uma página para cada serviço quase sempre vale a pena. Uma página para cada cidade só vale quando você tem algo próprio para dizer sobre ela. Copiar o texto trocando o nome da cidade pode prejudicar o site.</p><p>São duas perguntas parecidas com respostas bem diferentes.</p>
 <h2>Uma página para cada serviço: sim</h2>
 <p>Quem procura &quot;limpeza de ar-condicionado&quot; e quem procura &quot;instalação de ar-condicionado&quot; está em momentos diferentes. Um já tem o aparelho. O outro talvez nem tenha comprado. A mesma página não atende bem os dois.</p>
 <p>Cada página de serviço pode ter:</p>
 <ul>
 <li>para quem é e quando a pessoa precisa disso;</li>
 <li>o que está incluído e o que não está;</li>
-<li>o que você precisa saber antes de ir (modelo, tipo de parede, andar, foto do local);</li>
+<li><u>o que você precisa saber antes de ir</u> (modelo, tipo de parede, andar, foto do local);</li>
 <li>quanto tempo costuma levar, com a sua experiência;</li>
 <li>as dúvidas que você mais ouve sobre aquele serviço;</li>
-<li>o botão para chamar.</li>
+<li>o botão para chamar no WhatsApp, <u>com a mensagem já escrita</u>.</li>
 </ul>
 <p>Se você não consegue preencher isso sem repetir a página vizinha, talvez os dois serviços sejam um só.</p>
 <h2>Uma página para cada cidade: depende</h2>
@@ -399,7 +500,7 @@ main:focus { outline: none; }
 <li>dias da semana em que a equipe está naquela região;</li>
 <li>condições diferentes de deslocamento.</li>
 </ul>
-<p>Não tem nada disso? Então liste as cidades que você atende na página principal e siga em frente. É honesto e suficiente.</p>
+<p>Não tem nada disso? Então liste as cidades que você atende na <u>página principal</u> e siga em frente. É honesto e suficiente.</p>
 <h2>Como decidir em um minuto</h2>
 <p>Pergunte: <b>se um cliente dessa cidade abrir essa página, ele descobre algo que não descobriria na página principal?</b> Se sim, faça. Se não, não faça.</p>
 <h2>Por onde começar</h2>
@@ -422,17 +523,17 @@ main:focus { outline: none; }
 <ul>
 <li><b>Usar o endereço de um amigo</b> ou de uma caixa postal para parecer mais perto do centro. Isso vai contra as regras, e o perfil pode ser suspenso.</li>
 <li><b>Criar um perfil para cada cidade</b> sem ter equipe e endereço de verdade em cada uma.</li>
-<li><b>Encher o nome da empresa de palavras.</b> O nome é o que está na sua nota, no uniforme e no carro. &quot;Clima Sul Ar-condicionado Instalação Barato&quot; não é nome.</li>
+<li><b>Encher o nome da empresa de palavras.</b> O nome é o que está na sua nota, no uniforme e no carro. &quot;Clima Sul Ar-condicionado Instalação Barato&quot; não é nome. O lugar disso é a <u>lista de serviços</u>.</li>
 </ul>
 <h2>E a verificação?</h2>
-<p>O Google precisa confirmar que a empresa existe. O método é ele quem escolhe, e um dos mais comuns é o vídeo gravado pelo celular. Para quem trabalha de casa, ajuda ter à mão o que prova a atividade: ferramentas, carro com adesivo, uniforme, material de trabalho e um documento da empresa.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/2853879?hl=pt-BR" target="_blank" rel="noopener">Google: gerenciar o endereço da empresa</a> · <a href="https://support.google.com/business/answer/3038177?hl=pt-BR" target="_blank" rel="noopener">Google: diretrizes para representar a empresa</a></p></div></details><details><summary>O que colocar no site de uma assistência técnica</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> O site precisa responder cinco perguntas em poucos segundos: o que você conserta, onde atende, como funciona o orçamento, quando atende e como falar com você. O resto é complemento.</p><p>Quem entra no site de uma assistência técnica está com um problema em casa. A geladeira parou, a roupa está molhada dentro da máquina. A pessoa não quer conhecer a história da empresa. Quer saber se você resolve.</p>
+<p>O Google precisa confirmar que a empresa existe. O método é ele quem escolhe, e um dos mais comuns é o vídeo gravado pelo celular. Para quem trabalha de casa, ajuda ter à mão o que prova a atividade: ferramentas, carro com adesivo, uniforme, material de trabalho e um documento da empresa. Depois de verificado, confira os <u>doze pontos do perfil</u>.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/2853879?hl=pt-BR" target="_blank" rel="noopener">Google: gerenciar o endereço da empresa</a> · <a href="https://support.google.com/business/answer/3038177?hl=pt-BR" target="_blank" rel="noopener">Google: diretrizes para representar a empresa</a></p></div></details><details><summary>O que colocar no site de uma assistência técnica</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> O site precisa responder cinco perguntas em poucos segundos: o que você conserta, onde atende, como funciona o orçamento, quando atende e como falar com você. O resto é complemento.</p><p>Quem entra no site de uma assistência técnica está com um problema em casa. A geladeira parou, a roupa está molhada dentro da máquina. A pessoa não quer conhecer a história da empresa. Quer saber se você resolve.</p>
 <h2>As cinco respostas da primeira tela</h2>
 <ol>
 <li><b>O que você conserta.</b> &quot;Conserto de geladeira, máquina de lavar e micro-ondas&quot;, com essas palavras.</li>
 <li><b>Onde você atende.</b> Cidade e, se ajudar, os bairros.</li>
 <li><b>Como funciona.</b> Vai até a casa? Cobra visita? O orçamento sai na hora?</li>
 <li><b>Quando atende.</b> Dias, horários e se tem plantão.</li>
-<li><b>Como falar.</b> Um botão de WhatsApp e um telefone que abre a ligação ao tocar.</li>
+<li><b>Como falar.</b> Um <u>botão de WhatsApp</u> e um telefone que abre a ligação ao tocar.</li>
 </ol>
 <p>Se a pessoa precisa rolar a página para descobrir se você atende a cidade dela, ela já voltou para o Google.</p>
 <h2>O que ajuda logo abaixo</h2>
@@ -441,7 +542,7 @@ main:focus { outline: none; }
 <li><b>O passo a passo do atendimento.</b> Manda o modelo, marca a visita, recebe o orçamento, aprova, a gente conserta.</li>
 <li><b>A regra da taxa de visita.</b> Se você cobra, diga. Se desconta do conserto, diga também. Omitir isso gera discussão na porta.</li>
 <li><b>A garantia do serviço,</b> com o prazo que você realmente dá por escrito.</li>
-<li><b>Fotos suas,</b> da sua bancada e da sua equipe.</li>
+<li><b><u>Fotos suas</u>,</b> da sua bancada e da sua equipe.</li>
 </ul>
 <h2>O que a lei pede</h2>
 <p>Se o site oferece ou contrata serviço, ele precisa mostrar quem está por trás: nome da empresa ou do responsável, CNPJ ou CPF, endereço e contato, em lugar fácil de achar. O rodapé resolve essa parte. Se a pessoa também contrata ou paga pelo site, mostre ainda o preço total, a forma de pagamento, o prazo, as restrições e como desistir. Se tem formulário, tenha também uma política de privacidade que diga o que você faz com os dados.</p>
@@ -463,7 +564,7 @@ main:focus { outline: none; }
 <li>Você atende poucos clientes grandes, sempre os mesmos.</li>
 <li>Você ainda está testando qual serviço vai oferecer.</li>
 </ul>
-<p>Nesses casos, arrume o perfil do Google antes de pensar em site. É gratuito e resolve boa parte.</p>
+<p>Nesses casos, arrume o <u>perfil do Google</u> antes de pensar em site. É gratuito e resolve boa parte.</p>
 <h2>Quando o site começa a fazer falta</h2>
 <ul>
 <li>Você perde tempo respondendo sempre as mesmas perguntas.</li>
@@ -483,7 +584,7 @@ main:focus { outline: none; }
 </ol>
 <p>Uma foto e uma resposta rendem em três lugares.</p>
 <h2>Se for ter um site, que seja simples</h2>
-<p>Uma página clara, rápida no celular, com o que você faz, onde atende e um botão para chamar. Dá para crescer depois. O que não funciona é um site bonito que leva oito segundos para abrir na rua, com sinal ruim.</p></div></details><h2 class="g">Blog: Atendimento no WhatsApp</h2><details><summary>Como funciona uma atendente de IA no WhatsApp da empresa</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Ela lê a mensagem do cliente, responde com as informações que você passou, faz as perguntas do primeiro contato e marca o horário. Quando não sabe ou quando o cliente pede, chama alguém da equipe.</p><p>Esqueça o &quot;digite 1 para vendas, 2 para assistência&quot;. Uma atendente de IA conversa. O cliente escreve do jeito dele, com erro de digitação e áudio, e ela entende o pedido.</p>
+<p><u>Uma página clara</u>, rápida no celular, com o que você faz, onde atende e um botão para chamar. Dá para crescer depois. O que não funciona é um site bonito que leva oito segundos para abrir na rua, com sinal ruim.</p></div></details><h2 class="g">Blog: Atendimento no WhatsApp</h2><details><summary>Como funciona uma atendente de IA no WhatsApp da empresa</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Ela lê a mensagem do cliente, responde com as informações que você passou, faz as perguntas do primeiro contato e marca o horário. Quando não sabe ou quando o cliente pede, chama alguém da equipe.</p><p>Esqueça o &quot;digite 1 para vendas, 2 para assistência&quot;. Uma <u>atendente de IA</u> conversa. O cliente escreve do jeito dele, com erro de digitação e áudio, e ela entende o pedido.</p>
 <h2>O caminho de uma conversa</h2>
 <p>Um exemplo inventado, às 22h de um domingo:</p>
 <blockquote class="modelo"><p><b>Cliente:</b> boa noite meu ar parou d gelar</p></blockquote>
@@ -492,7 +593,7 @@ main:focus { outline: none; }
 <blockquote class="modelo"><p><b>Atendente:</b> Entendi. Qual é o modelo do aparelho e em que bairro você está? Tenho visita na terça entre 9h e 11h ou na quarta entre 14h e 16h.</p></blockquote>
 <p>Na segunda de manhã, o pedido já está na agenda, com modelo, bairro e horário. Ninguém da equipe precisou ficar acordado.</p>
 <h2>De onde vêm as respostas</h2>
-<p>Do que <b>você</b> contou: serviços, cidades, horários, regra da visita, formas de pagamento, dúvidas comuns. Bem montada, ela não busca resposta na internet nem inventa. Se perguntarem algo que não está ali, ela diz que vai confirmar e chama alguém.</p>
+<p>Do que <b>você</b> contou: serviços, cidades, horários, regra da visita, formas de pagamento, dúvidas comuns. Bem montada, ela <u>não busca resposta na internet nem inventa</u>. Se perguntarem algo que não está ali, ela diz que vai confirmar e chama alguém.</p>
 <p>Por isso o resultado depende mais da qualidade das informações do que da tecnologia.</p>
 <h2>Quando ela chama uma pessoa</h2>
 <ul>
@@ -508,7 +609,7 @@ main:focus { outline: none; }
 <li>A lista de serviços e o que você não faz.</li>
 <li>Cidades e bairros atendidos.</li>
 <li>Dias e horários de visita.</li>
-<li>As dez perguntas que mais chegam, com a resposta que você daria.</li>
+<li><u>As dez perguntas que mais chegam</u>, com a resposta que você daria.</li>
 <li>Quem recebe os casos que ela passar adiante, e em que horário.</li>
 </ol>
 <p>Boa parte disso está nas suas conversas antigas. Vale uma tarde.</p>
@@ -520,7 +621,7 @@ main:focus { outline: none; }
 <p>Porque não sabe o que perguntar. Ela não conhece a diferença entre um defeito simples e um compressor queimado. O preço é a única coisa que dá para comparar. O seu trabalho é dar a ela outra coisa para comparar.</p>
 <h2>Se o preço é fixo, diga</h2>
 <blockquote class="modelo"><p>Oi! A limpeza do split fica em [valor] por aparelho. Inclui a parte interna, os filtros e o teste no final. Quantos aparelhos são e em que bairro?</p></blockquote>
-<p>Esconder um preço que existe só irrita. E dizer o que está incluído evita ser comparado com quem cobra menos e faz menos.</p>
+<p>Esconder um preço que existe só irrita. E <u>dizer o que está incluído</u> evita ser comparado com quem cobra menos e faz menos.</p>
 <h2>Se depende, explique em uma frase</h2>
 <blockquote class="modelo"><p>Oi! Depende do defeito, porque pode ser uma peça simples ou uma mais cara. O que ela está fazendo?</p></blockquote>
 <p>Depois da resposta:</p>
@@ -536,7 +637,7 @@ main:focus { outline: none; }
 <blockquote class="modelo"><p>Entendo. Só confere se está incluído [item] e se tem garantia por escrito. No nosso, tem. Se quiser, seguro o horário de quinta para você até o fim do dia.</p></blockquote>
 <p>Sem falar mal do outro e sem dar desconto no susto. Quem baixa o preço na primeira frase ensina o cliente a sempre pedir.</p>
 <h2>E quando ela some</h2>
-<p>Acontece, e nem sempre é preço. Mande uma mensagem no dia seguinte, com uma pergunta fácil de responder. Uma, não cinco.</p><p class="de">De onde vem: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor</a></p></div></details><details><summary>Mensagem de ausência no WhatsApp: sete modelos para copiar</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Uma boa mensagem de ausência diz quando você volta e já pede a informação que falta para adiantar o serviço. &quot;Estamos fora do horário&quot; sozinho manda o cliente procurar outro.</p><p>São dez da noite, a geladeira parou e a pessoa escreve para três empresas. Duas respondem &quot;no momento não estamos disponíveis&quot;. A terceira responde &quot;abrimos às 8h, já me manda o modelo e uma foto que você entra na primeira visita&quot;. Para quem você voltaria?</p>
+<p>Acontece, e nem sempre é preço. <u>Mande uma mensagem no dia seguinte</u>, com uma pergunta fácil de responder. Uma, não cinco.</p><p class="de">De onde vem: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor</a></p></div></details><details><summary>Mensagem de ausência no WhatsApp: sete modelos para assistência técnica</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Uma boa mensagem de ausência diz quando você volta e já pede a informação que falta para adiantar o serviço. &quot;Estamos fora do horário&quot; sozinho manda o cliente procurar outro.</p><p>São dez da noite, a geladeira parou e a pessoa escreve para três empresas. Duas respondem &quot;no momento não estamos disponíveis&quot;. A terceira responde &quot;abrimos às 8h, já me manda o modelo e uma foto que você entra na primeira visita&quot;. Para quem você voltaria?</p>
 <h2>O que toda mensagem de ausência precisa ter</h2>
 <ol>
 <li><b>Quando você responde,</b> com hora. &quot;Em breve&quot; não é hora.</li>
@@ -544,6 +645,7 @@ main:focus { outline: none; }
 <li><b>Uma saída para urgência,</b> se você tiver uma de verdade.</li>
 </ol>
 <h2>Os modelos</h2>
+<p>Quer com o nome da sua empresa já escrito? <u>Preencha e copie</u>.</p>
 <p><b>Noite, dia de semana</b></p>
 <blockquote class="modelo"><p>Oi! Aqui é da [empresa]. A gente responde a partir das 8h. Para adiantar, me manda o modelo do aparelho, o que está acontecendo e o seu bairro. Assim já volto com o horário da visita.</p></blockquote>
 <p><b>Fim de semana</b></p>
@@ -566,17 +668,17 @@ main:focus { outline: none; }
 <li><b>Esquecer ligada.</b> Mensagem de férias em pleno março espanta cliente.</li>
 <li><b>Mandar um texto de dez linhas.</b> Quem está com problema lê duas.</li>
 </ul>
-<p>A mensagem de ausência segura o cliente por algumas horas. Se a maior parte dos seus pedidos chega à noite, talvez valha ter alguém, ou uma atendente de IA, respondendo de verdade nesse horário.</p><p class="de">De onde vem: <a href="https://faq.whatsapp.com/2565868990219715/?locale=pt_BR" target="_blank" rel="noopener">WhatsApp: como usar mensagens de ausência</a></p></div></details><details><summary>O que uma atendente de IA não deve fazer no seu WhatsApp</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Ela não deve inventar preço ou prazo, fingir que é gente quando perguntam, mandar propaganda a quem não pediu nem segurar um cliente que quer falar com uma pessoa.</p><p>Quem vende IA costuma falar só do que ela faz. A lista do que ela <b>não</b> faz diz mais sobre a qualidade do serviço.</p>
+<p>A mensagem de ausência segura o cliente por algumas horas. Se a maior parte dos seus pedidos chega à noite, talvez valha ter alguém, ou uma <u>atendente de IA</u>, respondendo de verdade nesse horário.</p><p class="de">De onde vem: <a href="https://faq.whatsapp.com/2565868990219715/?locale=pt_BR" target="_blank" rel="noopener">WhatsApp: como usar mensagens de ausência</a></p></div></details><details><summary>O que uma atendente de IA não deve fazer no seu WhatsApp</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Ela não deve inventar preço ou prazo, fingir que é gente quando perguntam, mandar propaganda a quem não pediu nem segurar um cliente que quer falar com uma pessoa.</p><p>Quem vende IA costuma falar só do que ela faz. A lista do que ela <b>não</b> faz diz mais sobre a qualidade do serviço.</p>
 <h2>Os seis limites</h2>
 <p><b>1. Não inventar.</b> Se não sabe o prazo da peça, a resposta certa é &quot;vou confirmar com a equipe&quot;. O que a empresa oferece por escrito pode ser cobrado pelo cliente, e não importa que quem escreveu foi uma IA.</p>
 <p><b>2. Não fingir.</b> Ela pode ter nome e conversar bem. Mas, perguntada a sério, não diz que é uma pessoa.</p>
 <p><b>3. Não prender o cliente.</b> &quot;Quero falar com alguém&quot; encerra a conversa com a IA. Sem insistir, sem repetir o menu.</p>
 <p><b>4. Não dar orientação de risco.</b> Cheiro de queimado, de gás ou faísca não é assunto para passo a passo no chat. Com cheiro de gás, a pessoa não acende nada nem mexe em interruptor ou tomada: abre as janelas, fecha o registro se for seguro, sai de casa e liga de fora para os Bombeiros (193). Com queimado ou faísca, desliga no disjuntor, só se der com segurança, e espera quem sabe.</p>
-<p><b>5. Não chamar quem não autorizou.</b> Responder quem escreveu é atendimento. Escrever para quem nunca aceitou é propaganda sem permissão, e pode custar o número da empresa.</p>
+<p><b>5. Não chamar quem não autorizou.</b> Responder quem escreveu é atendimento. Escrever para <u>quem nunca aceitou</u> é propaganda sem permissão, e pode custar o número da empresa.</p>
 <p><b>6. Não pedir dado que não precisa.</b> Para marcar visita bastam nome, endereço, aparelho e contato. Documento, senha e número de cartão não entram na conversa.</p>
 <h2>Perguntas para fazer a quem vende</h2>
 <ul>
-<li>Isso usa a plataforma oficial do WhatsApp?</li>
+<li>Isso usa a <u>plataforma oficial do WhatsApp</u>?</li>
 <li>A conta e o número ficam no nome da minha empresa?</li>
 <li>De onde ela tira as respostas? Como eu corrijo uma resposta errada?</li>
 <li>O que acontece quando ela não sabe?</li>
@@ -597,7 +699,7 @@ main:focus { outline: none; }
 </ul>
 <p>As respostas dizem se ela está pronta. É melhor achar o problema você do que o cliente.</p>
 <h2>E continue lendo</h2>
-<p>Na primeira semana, leia todas as conversas. Depois, algumas por semana. Você vai corrigir respostas e, de quebra, descobrir perguntas que o seu site deveria responder.</p><p class="de">De onde vem: <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp: política de mensagens comerciais</a> · <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor</a></p></div></details><details><summary>O que perguntar ao cliente antes da visita técnica</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Pergunte aparelho, modelo, sintoma, endereço e acesso antes de sair. São cinco respostas que cabem numa conversa de dois minutos e evitam a viagem perdida.</p><p>Ir até o cliente e descobrir que faltou a peça, que o aparelho era outro ou que o prédio não deixa entrar depois das 17h custa a mesma gasolina de um serviço pago. Quase tudo isso se resolve antes, por mensagem.</p>
+<p>Na primeira semana, leia todas as conversas. Depois, algumas por semana. Você vai corrigir respostas e, de quebra, descobrir perguntas que <u>o seu site</u> deveria responder.</p><p class="de">De onde vem: <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp: política de mensagens comerciais</a> · <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor</a></p></div></details><details><summary>O que perguntar ao cliente antes da visita técnica</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Pergunte aparelho, modelo, sintoma, endereço e acesso antes de sair. São cinco respostas que cabem numa conversa de dois minutos e evitam a viagem perdida.</p><p>Ir até o cliente e descobrir que faltou a peça, que o aparelho era outro ou que o prédio não deixa entrar depois das 17h custa a mesma gasolina de um serviço pago. Quase tudo isso se resolve antes, por mensagem.</p>
 <h2>As cinco que valem para qualquer serviço</h2>
 <ol>
 <li><b>Qual é o aparelho e o modelo?</b> Peça a foto da etiqueta. O cliente erra o modelo, a etiqueta não.</li>
@@ -629,15 +731,15 @@ main:focus { outline: none; }
 <li>Está pingando, com cheiro ou gelando pouco? Aí talvez não seja só limpeza.</li>
 </ul>
 <h2>Pergunte uma coisa de cada vez</h2>
-<p>Mandar as dez perguntas de uma vez parece formulário de banco. Comece pela que mais importa:</p>
+<p>Mandar as dez perguntas de uma vez parece formulário de banco. Comece pela que mais importa, e deixe salva como <u>resposta rápida</u>:</p>
 <blockquote class="modelo"><p>Oi, [nome]! Consigo ver isso para você. Me manda uma foto da etiqueta do aparelho?</p></blockquote>
 <p>Depois:</p>
 <blockquote class="modelo"><p>Perfeito. E o que ele está fazendo de estranho?</p></blockquote>
-<p>A conversa anda, e o cliente sente que tem gente do outro lado.</p>
+<p>A conversa anda, e o cliente sente que tem gente do outro lado. Com as respostas na mão, encaixe a visita na <u>agenda por região</u>.</p>
 <h2>Avise sobre segurança</h2>
 <p>Se a pessoa contar que tem cheiro de queimado, faísca ou água perto da tomada, a primeira resposta não é sobre agenda. É pedir para não tocar no aparelho nem no plugue, desligar o disjuntor, se der para fazer isso com segurança, e esperar alguém olhar. Com cheiro de gás, a pessoa não mexe em nada elétrico, sai de casa e liga de fora para os Bombeiros (193).</p></div></details><details><summary>Como preparar o atendimento para o verão antes de o telefone não parar</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Antes do calor, deixe prontos a mensagem com o próximo dia livre, o critério de quem é atendido primeiro, os horários por região e a lista de quem quer ser chamado se abrir vaga.</p><p>Quem trabalha com ar-condicionado conhece a cena: três dias de calor e chega em uma manhã o que chegava em uma semana. Nessa hora ninguém organiza nada. O que não foi preparado antes vira cliente sem resposta.</p>
 <h2>Duas ou três semanas antes</h2>
-<p><b>Chame quem já é cliente.</b> Quem autorizou receber mensagens pode ser lembrado da limpeza antes da correria. É bom para os dois: a pessoa pega um horário melhor e você enche os dias calmos.</p>
+<p><b>Chame quem já é cliente.</b> Quem autorizou receber mensagens pode ser <u>lembrado da limpeza</u> antes da correria. É bom para os dois: a pessoa pega um horário melhor e você enche os dias calmos.</p>
 <p><b>Decida quem vem primeiro.</b> Escreva o critério, para a equipe não decidir no grito. Um exemplo:</p>
 <ol>
 <li>Casa com bebê, idoso ou pessoa doente.</li>
@@ -645,7 +747,7 @@ main:focus { outline: none; }
 <li>Cliente com serviço nosso na garantia.</li>
 <li>Os outros, por ordem de chegada.</li>
 </ol>
-<p><b>Separe a agenda por região.</b> Segunda na zona norte, terça na praia, e assim por diante. Menos trânsito é mais visita.</p>
+<p><b><u>Separe a agenda por região</u>.</b> Segunda na zona norte, terça na praia, e assim por diante. Menos trânsito é mais visita.</p>
 <p><b>Confira o estoque do que mais sai.</b> Aparelho parado por falta de uma peça simples ocupa duas visitas.</p>
 <h2>As mensagens que precisam estar prontas</h2>
 <p><b>Agenda cheia</b></p>
@@ -663,7 +765,7 @@ main:focus { outline: none; }
 <li><b>Deixe folga no fim do dia.</b> O serviço das 15h sempre atrasa.</li>
 </ul>
 <h2>Depois do pico</h2>
-<p>Tire uma hora para olhar o que aconteceu: quantos pedidos chegaram, quantos ficaram sem resposta, em que horário eles vinham. Esse papel é o melhor argumento para decidir se no próximo verão você precisa de mais um técnico, de alguém no atendimento ou de uma atendente de IA.</p></div></details><details><summary>12 respostas rápidas de WhatsApp para assistência técnica e climatização</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Salve as respostas que você digita todo dia no WhatsApp Business e chame cada uma com uma barra e um atalho. O segredo é terminar sempre com uma pergunta que leva ao próximo passo.</p><p>Abra o seu WhatsApp e procure a última vez que você explicou como funciona a visita. Provavelmente foi hoje. A resposta rápida existe para isso: você escreve uma vez, bem escrito, e chama com <code>/visita</code>.</p>
+<p>Tire uma hora para olhar o que aconteceu: quantos pedidos chegaram, quantos ficaram sem resposta, em que horário eles vinham. Esse papel é o melhor argumento para decidir se no próximo verão você precisa de mais um técnico, de alguém no atendimento ou de uma <u>atendente de IA</u>.</p></div></details><details><summary>12 respostas rápidas de WhatsApp para assistência técnica e climatização</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Salve as respostas que você digita todo dia no WhatsApp Business e chame cada uma com uma barra e um atalho. O segredo é terminar sempre com uma pergunta que leva ao próximo passo.</p><p>Abra o seu WhatsApp e procure a última vez que você explicou como funciona a visita. Provavelmente foi hoje. A resposta rápida existe para isso: você escreve uma vez, bem escrito, e chama com <code>/visita</code>.</p>
 <p>No WhatsApp Business dá para guardar até 50. Doze bem escolhidas já mudam o dia.</p>
 <h2>Primeiro contato</h2>
 <p><b>/oi</b></p>
@@ -694,23 +796,23 @@ main:focus { outline: none; }
 <p><b>/naofazemos</b></p>
 <blockquote class="modelo"><p>Esse serviço a gente não faz, e prefiro te falar logo. Posso te indicar alguém que faz?</p></blockquote>
 <h2>Como cadastrar</h2>
-<p>Nas ferramentas comerciais do aplicativo, abra <b>Respostas rápidas</b>, toque em adicionar, cole o texto e escolha o atalho. Na conversa, digite a barra e o atalho aparece. Antes de enviar, troque o que está entre colchetes. Uma mensagem com &quot;[nome]&quot; no lugar do nome é pior do que nenhuma.</p>
+<p>Nas ferramentas comerciais do aplicativo, abra <b>Respostas rápidas</b>, toque em adicionar, cole o texto e escolha o atalho. Na conversa, digite a barra e o atalho aparece. Antes de enviar, troque o que está entre colchetes, ou <u>preencha na ferramenta</u> e copie já com os nomes. Uma mensagem com &quot;[nome]&quot; no lugar do nome é pior do que nenhuma.</p>
 <h2>Ajuste ao seu jeito</h2>
-<p>Leia cada texto em voz alta. Se você não falaria assim no portão do cliente, reescreva. E apague o que não vale para você: se cobra a visita, isso precisa estar no <code>/visita</code>.</p><p class="de">De onde vem: <a href="https://faq.whatsapp.com/1791149784551042/?locale=pt_BR" target="_blank" rel="noopener">WhatsApp: como usar respostas rápidas</a></p></div></details><details><summary>WhatsApp comum, WhatsApp Business ou WhatsApp oficial: qual usar na empresa</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Para uma ou duas pessoas atendendo, o aplicativo WhatsApp Business costuma bastar, e ele é gratuito. A plataforma oficial faz sentido quando várias pessoas ou um sistema precisam responder pelo mesmo número.</p><p>São três coisas com nomes parecidos, e a confusão custa dinheiro: tem gente pagando por sistema sem precisar e gente perdendo cliente porque continua no aplicativo comum.</p>
+<p>Leia cada texto em voz alta. Se você não falaria assim no portão do cliente, reescreva. E apague o que não vale para você: se <u>cobra a visita</u>, isso precisa estar no <code>/visita</code>.</p><p class="de">De onde vem: <a href="https://faq.whatsapp.com/1791149784551042/?locale=pt_BR" target="_blank" rel="noopener">WhatsApp: como usar respostas rápidas</a></p></div></details><details><summary>WhatsApp comum, WhatsApp Business ou WhatsApp oficial: qual usar na empresa</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Para uma ou duas pessoas atendendo, o aplicativo WhatsApp Business costuma bastar, e ele é gratuito. A plataforma oficial faz sentido quando várias pessoas ou um sistema precisam responder pelo mesmo número.</p><p>São três coisas com nomes parecidos, e a confusão custa dinheiro: tem gente pagando por sistema sem precisar e gente perdendo cliente porque continua no aplicativo comum.</p>
 <h2>1. WhatsApp comum</h2>
 <p>É o do uso pessoal. Funciona para começar, mas mistura a foto do aniversário com o pedido do cliente. Não tem horário de funcionamento, etiquetas nem catálogo.</p>
 <h2>2. Aplicativo WhatsApp Business</h2>
 <p>É gratuito e feito para negócio pequeno. Além de conversar, você tem:</p>
 <ul>
 <li>perfil com endereço, horário e site;</li>
-<li>mensagem de saudação e de ausência;</li>
-<li>respostas rápidas, que você chama digitando uma barra;</li>
+<li>mensagem de saudação e de <u>ausência</u>;</li>
+<li><u>respostas rápidas</u>, que você chama digitando uma barra;</li>
 <li>etiquetas ou listas para separar as conversas;</li>
 <li>catálogo de serviços.</li>
 </ul>
 <p><b>Serve bem se</b> uma ou duas pessoas respondem e dão conta do volume.</p>
 <h2>3. Plataforma oficial, a &quot;API&quot;</h2>
-<p>Aqui não tem aplicativo. O seu número é ligado a um sistema, e é por ele que a equipe responde. É o que permite ter várias pessoas no mesmo número, guardar o histórico num lugar só e usar uma atendente de IA de forma permitida pela Meta.</p>
+<p>Aqui não tem aplicativo. O seu número é ligado a um sistema, e é por ele que a equipe responde. É o que permite ter várias pessoas no mesmo número, guardar o histórico num lugar só e usar uma <u>atendente de IA</u> de forma permitida pela Meta.</p>
 <p>Algumas regras mudam:</p>
 <ul>
 <li><b>Janela de 24 horas.</b> Quando o cliente escreve, você pode responder livremente por 24 horas. Depois disso, só com um modelo de mensagem aprovado pela Meta.</li>
@@ -740,7 +842,7 @@ main:focus { outline: none; }
 <ul>
 <li>nome e telefone;</li>
 <li>endereço, bairro e como entrar;</li>
-<li>aparelho, modelo e defeito;</li>
+<li><u>aparelho, modelo e defeito</u>;</li>
 <li>o que foi combinado sobre valor de visita;</li>
 <li>peça que precisa levar;</li>
 <li>período combinado.</li>
@@ -753,24 +855,24 @@ main:focus { outline: none; }
 <p>Trocar de ferramenta não conserta agenda sem regra. Defina a regra primeiro.</p>
 <h2>A rotina que segura a semana</h2>
 <ul>
-<li><b>Fim do dia:</b> confirme as visitas do dia seguinte e olhe a rota.</li>
+<li><b>Fim do dia:</b> <u>confirme as visitas do dia seguinte</u> e olhe a rota.</li>
 <li><b>Começo do dia:</b> confira as peças antes de sair.</li>
 <li><b>Entre uma visita e outra:</b> avise o próximo que você está a caminho.</li>
 <li><b>Sexta à tarde:</b> veja o que ficou para trás e remarque antes que o cliente cobre.</li>
 </ul>
-<p>Faça isso por duas semanas e compare: quantas visitas por dia, quantas viagens perdidas. É assim que você descobre se precisa de mais um técnico ou só de uma rota melhor.</p></div></details><details><summary>Como atender o telefone quando você está com a mão no serviço</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Não atenda no meio do serviço. Combine horários fixos de retorno, deixe a caixa postal e a mensagem de ausência dizendo quando você volta e passe a chamada para outra pessoa se houver.</p><p>Se você atende, o cliente que está pagando fica olhando para o relógio. Se não atende, perde o próximo. Esse aperto é de quase todo mundo que trabalha com as próprias mãos.</p>
+<p>Faça isso por duas semanas e compare: quantas visitas por dia, quantas <u>viagens perdidas</u>. É assim que você descobre se precisa de mais um técnico ou só de uma rota melhor.</p></div></details><details><summary>Como atender o telefone quando você está com a mão no serviço</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Não atenda no meio do serviço. Combine horários fixos de retorno, deixe a caixa postal e a mensagem de ausência dizendo quando você volta e passe a chamada para outra pessoa se houver.</p><p>Se você atende, o cliente que está pagando fica olhando para o relógio. Se não atende, perde o próximo. Esse aperto é de quase todo mundo que trabalha com as próprias mãos.</p>
 <h2>Primeiro, o que não fazer</h2>
 <p><b>Não atenda com ferramenta na mão, em altura ou mexendo com energia.</b> Nenhum pedido vale isso.</p>
 <p><b>Não atenda para dizer &quot;te ligo já&quot;.</b> Você interrompeu o serviço, a pessoa ficou sem resposta e agora existe uma promessa para esquecer.</p>
 <h2>Cinco jeitos de resolver</h2>
-<p><b>1. Horário de retorno combinado com você mesmo.</b> Ao terminar cada serviço, antes de ligar o carro, cinco minutos para responder. É de graça e funciona com até uns poucos contatos por dia.</p>
+<p><b>1. Horário de retorno combinado com você mesmo.</b> Ao terminar cada serviço, antes de ligar o carro, cinco minutos para <u>responder quem ligou</u>. É de graça e funciona com até uns poucos contatos por dia.</p>
 <p><b>2. Uma gravação que ajuda.</b> Se a sua linha tem caixa postal, grave:</p>
 <blockquote class="modelo"><p>Aqui é da [empresa]. Estamos em atendimento. Mande o que você precisa no WhatsApp, neste mesmo número, que a resposta é mais rápida.</p></blockquote>
-<p><b>3. Mensagem de ausência no WhatsApp</b> com a hora em que você responde. Ela só ajuda se a hora for cumprida.</p>
+<p><b>3. <u>Mensagem de ausência no WhatsApp</u></b> com a hora em que você responde. Ela só ajuda se a hora for cumprida.</p>
 <p><b>4. Outra pessoa no telefone.</b> Pode ser alguém da família por meio período ou um funcionário. O importante é ter por escrito o que essa pessoa pode responder: cidades, horários livres, valor da visita e o que perguntar.</p>
-<p><b>5. Um sistema que responde na hora.</b> Quem ligou e não foi atendido pode aceitar uma mensagem no WhatsApp, e uma atendente de IA adianta modelo, bairro e horário. Você só confirma quando desce da escada.</p>
+<p><b>5. Um sistema que responde na hora.</b> Quem ligou e não foi atendido <u>pode aceitar uma mensagem no WhatsApp</u>, e uma atendente de IA adianta modelo, bairro e horário. Você só confirma quando desce da escada.</p>
 <h2>Qual escolher</h2>
-<p>Olhe para uma semana comum:</p>
+<p>Olhe para uma semana comum, ou <u>conte os pedidos por sete dias</u>:</p>
 <ul>
 <li><b>Poucas ligações por dia:</b> o jeito 1 e o 3 resolvem.</li>
 <li><b>Ligação o tempo todo, com agenda para preencher:</b> o 4 ou o 5.</li>
@@ -781,6 +883,7 @@ main:focus { outline: none; }
 <blockquote class="modelo"><p>Estou esperando uma ligação sobre a sua peça. Se tocar, atendo rapidinho, tudo bem?</p></blockquote>
 <p>Ninguém se incomoda com o que foi avisado. O que incomoda é o técnico conversando no corredor sem explicar.</p></div></details><details><summary>O cliente não estava em casa: como evitar a visita perdida</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Confirme na véspera pedindo uma resposta, avise quando estiver a caminho e combine antes o que acontece se não houver ninguém. Muitas visitas perdidas são esquecimento, não má vontade.</p><p>Você atravessa a cidade, toca o interfone e nada. Liga, cai na caixa postal. Meia hora depois chega a mensagem: &quot;nossa, esqueci&quot;. Ninguém paga essa hora.</p>
 <h2>As três mensagens</h2>
+<p>Dá para <u>preencher e copiar as três</u> sem digitar tudo de novo.</p>
 <p><b>1. Quando marca</b></p>
 <blockquote class="modelo"><p>Marcado: [dia], entre [hora] e [hora], em [endereço]. Precisa ter um adulto em casa. Se mudar, me avisa até a véspera que a gente troca sem problema.</p></blockquote>
 <p><b>2. Na véspera, pedindo resposta</b></p>
@@ -805,7 +908,7 @@ main:focus { outline: none; }
 <p>Anote por um mês por que cada visita se perdeu. Costuma cair em três grupos:</p>
 <ul>
 <li><b>Esqueceu:</b> falta a mensagem da véspera.</li>
-<li><b>Desistiu ou resolveu com outro:</b> o prazo ficou longo.</li>
+<li><b>Desistiu ou resolveu com outro:</b> o prazo ficou longo. Ajuda <u>organizar os dias por região</u>.</li>
 <li><b>Achou que era outra hora:</b> o combinado não estava escrito.</li>
 </ul>
 <p>Cada um tem uma solução diferente. Sem anotar, tudo vira &quot;cliente é assim mesmo&quot;.</p></div></details><details><summary>Mandei o orçamento e o cliente sumiu. Quando e como chamar de novo</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Chame no dia seguinte com uma pergunta simples, de novo perto do vencimento e uma última vez para encerrar. Três mensagens bastam. Depois disso, deixe a porta aberta e pare.</p><p>Silêncio não é &quot;não&quot;. Às vezes a pessoa mostrou para o marido, ficou de pensar, a vida passou por cima e a sua mensagem desceu na lista.</p>
@@ -821,12 +924,12 @@ main:focus { outline: none; }
 <h2>Depois da terceira, pare</h2>
 <p>Orçamento pedido pelo cliente é uma conversa que ele começou. Isso não vira autorização para mandar promoção toda semana. Quer manter contato? Pergunte:</p>
 <blockquote class="modelo"><p>Posso te avisar quando tiver vaga para limpeza na sua região? Se preferir que não, sem problema.</p></blockquote>
-<p>E guarde a resposta.</p>
+<p>E <u>guarde a resposta</u>.</p>
 <h2>Onde o orçamento se perde</h2>
 <p>Antes de culpar o preço, confira:</p>
 <ul>
 <li><b>Demorou para chegar?</b> Três dias depois, o cliente já resolveu.</li>
-<li><b>Estava claro?</b> Um total solto, sem o que inclui, é difícil de defender em casa.</li>
+<li><b>Estava claro?</b> Um total solto, sem o que inclui, é difícil de defender em casa. Use um <u>modelo com tudo separado</u>.</li>
 <li><b>Terminou com uma pergunta?</b> &quot;Segue orçamento&quot; não pede resposta. &quot;Posso marcar para quinta?&quot; pede.</li>
 </ul>
 <h2>Um controle que cabe numa folha</h2>
@@ -848,7 +951,7 @@ main:focus { outline: none; }
 <p>Os dois têm hora.</p>
 <ul>
 <li><b>Ligue</b> se a chamada foi há poucos minutos, se o número é fixo ou se a pessoa tentou mais de uma vez.</li>
-<li><b>Mande mensagem</b> se você ainda está no serviço, se já é noite ou se ligou de volta e ninguém atendeu.</li>
+<li><b>Mande mensagem</b> se você <u>ainda está no serviço</u>, se já é noite ou se ligou de volta e ninguém atendeu.</li>
 </ul>
 <p>Quando ligar e não atenderem, deixe a mensagem logo depois:</p>
 <blockquote class="modelo"><p>Tentei te ligar agora. Se for mais fácil por aqui, é só me contar o que precisa.</p></blockquote>
@@ -859,9 +962,9 @@ main:focus { outline: none; }
 <ol>
 <li><b>Duas horas fixas por dia</b> para olhar a lista de chamadas, como na hora do almoço e às 17h.</li>
 <li><b>Uma pessoa responsável,</b> com nome. &quot;Alguém vê&quot; quer dizer ninguém.</li>
-<li><b>Retorno pelo sistema:</b> quem ligou ouve uma gravação curta e pode aceitar receber uma mensagem no WhatsApp na mesma hora. A equipe continua dali.</li>
+<li><b><u>Retorno pelo sistema</u>:</b> quem ligou ouve uma gravação curta e pode aceitar receber uma mensagem no WhatsApp na mesma hora. A equipe continua dali.</li>
 </ol>
-<p>Comece pela primeira ainda hoje. Abra a lista de chamadas da última semana e conte quantos números desconhecidos ficaram sem retorno. O número costuma surpreender.</p><p class="de">De onde vem: <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp: política de mensagens comerciais</a></p></div></details><details><summary>Como mandar orçamento pelo WhatsApp: modelo e o que a lei pede</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> O orçamento precisa separar mão de obra, peças, forma de pagamento e datas de início e término. Se você não escrever outro prazo, ele vale por dez dias a partir do recebimento.</p><p>&quot;Fica [valor], posso fazer?&quot; é um orçamento curto demais. Ele deixa a dúvida do que está incluído, e é dela que nascem as discussões.</p>
+<p>Comece pela primeira ainda hoje. Abra a lista de chamadas da última semana e conte <u>quantos números desconhecidos ficaram sem retorno</u>. O número costuma surpreender.</p><p class="de">De onde vem: <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp: política de mensagens comerciais</a></p></div></details><details><summary>Como mandar orçamento pelo WhatsApp: modelo e o que a lei pede</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> O orçamento precisa separar mão de obra, peças, forma de pagamento e datas de início e término. Se você não escrever outro prazo, ele vale por dez dias a partir do recebimento.</p><p>&quot;Fica [valor], posso fazer?&quot; é um orçamento curto demais. Ele deixa a dúvida do que está incluído, e é dela que nascem as discussões.</p>
 <h2>O modelo</h2>
 <blockquote class="modelo"><p><b>Orçamento para [nome]</b><br>
 Aparelho: [tipo, marca e modelo]<br>
@@ -877,7 +980,7 @@ Garantia do serviço: [prazo]<br>
 Este orçamento vale até [data].<br>
 <br>
 Posso seguir?</p></blockquote>
-<p>Copie, salve como resposta rápida e preencha a cada vez.</p>
+<p>Copie, salve como resposta rápida e preencha a cada vez. Ou <u>preencha na ferramenta</u>, que soma as peças e avisa o que falta.</p>
 <h2>O que a lei pede</h2>
 <p>O artigo 40 do Código de Defesa do Consumidor diz que quem presta serviço deve entregar um orçamento antes de começar, com:</p>
 <ul>
@@ -901,7 +1004,7 @@ Posso seguir?</p></blockquote>
 <h2>Mande no momento certo</h2>
 <p>Orçamento bom é o que chega enquanto o cliente ainda está pensando no problema. Se você precisa de um dia para achar o preço da peça, diga isso:</p>
 <blockquote class="modelo"><p>Preciso confirmar o preço de uma peça. Te mando o orçamento amanhã até as [hora].</p></blockquote>
-<p>E mande até essa hora.</p><p class="de">De onde vem: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor, artigos 26, 40 e 49</a></p></div></details><details><summary>Quantos pedidos a sua empresa perde? Descubra em uma semana</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Durante sete dias, anote todo pedido que chegar, o horário, em quanto tempo foi respondido e como terminou. No fim, você sabe onde perde mais e o que arrumar primeiro, sem gastar nada.</p><p>Pergunte a um dono de empresa quantos clientes ele atendeu na semana passada e ele sabe. Pergunte quantos chamaram e não foram atendidos. Aí vem o silêncio.</p>
+<p>E mande até essa hora. Se depois o cliente sumir, veja <u>quando chamar de novo</u>.</p><p class="de">De onde vem: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor, artigos 26, 40 e 49</a></p></div></details><details><summary>Quantos pedidos a sua empresa perde? Descubra em uma semana</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Durante sete dias, anote todo pedido que chegar, o horário, em quanto tempo foi respondido e como terminou. No fim, você sabe onde perde mais e o que arrumar primeiro, sem gastar nada.</p><p>Pergunte a um dono de empresa quantos clientes ele atendeu na semana passada e ele sabe. Pergunte quantos chamaram e não foram atendidos. Aí vem o silêncio.</p>
 <p>Não existe estatística da internet que responda isso por você. O número que importa é o seu, e dá para descobrir em sete dias.</p>
 <h2>O teste</h2>
 <p>Pegue uma folha e faça seis colunas:</p>
@@ -923,13 +1026,13 @@ Posso seguir?</p></blockquote>
 <li><b>Quantos chegaram fora do horário?</b></li>
 <li><b>Quantos orçamentos foram e quantos fecharam?</b></li>
 </ul>
-<p>Agora olhe a coluna 5 de cima a baixo. O problema aparece sozinho.</p>
+<p>Agora olhe a coluna 5 de cima a baixo. O problema aparece sozinho. Para ver quanto isso pesa no mês, coloque os números na <u>conta dos pedidos perdidos</u>.</p>
 <h2>O que cada resultado diz</h2>
-<p><b>Muita ligação perdida.</b> O gargalo é o telefone tocando durante o serviço. Comece pelo retorno.</p>
-<p><b>Muito pedido à noite e no fim de semana.</b> Você atende bem, só que na hora errada para o cliente. Comece pela mensagem de ausência e pense em quem responde nesse horário.</p>
+<p><b>Muita ligação perdida.</b> O gargalo é o telefone tocando durante o serviço. Comece pelo <u>retorno</u>.</p>
+<p><b>Muito pedido à noite e no fim de semana.</b> Você atende bem, só que na hora errada para o cliente. Comece pela <u>mensagem de ausência</u> e pense em quem responde nesse horário.</p>
 <p><b>Todo mundo recebe resposta, pouca gente marca.</b> Olhe a conversa. Provavelmente ela termina sem uma pergunta ou sem oferecer um horário.</p>
-<p><b>Muito orçamento, pouco fechamento.</b> Veja quanto tempo levou para mandar e se alguém chamou de novo.</p>
-<p><b>Quase nenhum pedido.</b> Aí o problema vem antes: a empresa não está sendo encontrada. Comece pelo perfil do Google.</p>
+<p><b>Muito orçamento, pouco fechamento.</b> Veja quanto tempo levou para mandar e se alguém <u>chamou de novo</u>.</p>
+<p><b>Quase nenhum pedido.</b> Aí o problema vem antes: a empresa não está sendo encontrada. Comece pelo <u>perfil do Google</u>.</p>
 <h2>Uma mudança por vez</h2>
 <p>Escolha <b>um</b> ponto e mude por duas semanas. Só um. Depois, repita o teste e compare. Se você mudar cinco coisas de uma vez, não vai saber qual funcionou.</p>
 <h2>Vale para decidir gasto também</h2>
@@ -951,14 +1054,14 @@ Posso seguir?</p></blockquote>
 <p>Uma avaliação que diz &quot;instalou dois splits no quarto andar e deixou tudo limpo&quot; ajuda o próximo cliente mais do que &quot;ótimo, recomendo&quot;.</p>
 <h2>O que não fazer</h2>
 <ul>
-<li>Oferecer desconto, brinde ou sorteio em troca.</li>
+<li><u>Oferecer desconto, brinde ou sorteio</u> em troca.</li>
 <li>Pedir para parente e funcionário avaliar.</li>
 <li>Comprar pacote de avaliações.</li>
 <li>Avaliar no lugar do cliente, com o celular dele.</li>
 </ul>
 <h2>Faça virar rotina</h2>
-<p>O pedido só funciona se não depender de lembrar. Coloque como último passo de todo serviço, junto com &quot;recolher as ferramentas&quot;. Quem usa um sistema pode deixar o convite sair sozinho quando o serviço é marcado como concluído, igual para todos os clientes que aceitaram receber mensagens. Para os outros, mostre o QR Code na hora.</p>
-<p>E responda as que chegarem, inclusive as boas. Um &quot;obrigado, [nome], qualquer coisa estamos aqui&quot; mostra que tem gente cuidando.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3474122?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para receber mais avaliações</a> · <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR" target="_blank" rel="noopener">Google: conteúdo proibido e restrito</a></p></div></details><details><summary>Posso dar desconto em troca de avaliação no Google?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Não. O Google proíbe oferecer dinheiro, desconto, brinde ou serviço grátis em troca de avaliação, mesmo que você não peça nota alta. Pedir a clientes reais, sem oferecer nada, é permitido.</p><p>A ideia aparece em todo grupo de donos de empresa: &quot;avalie a gente e ganhe 10% na próxima limpeza&quot;. Parece inofensivo. As regras do Google dizem que não pode.</p>
+<p>O pedido só funciona se não depender de lembrar. Coloque como último passo de todo serviço, junto com &quot;recolher as ferramentas&quot;. Quem usa um sistema pode deixar o convite sair sozinho quando o serviço é marcado como concluído, igual para todos os clientes que aceitaram receber mensagens. Para os outros, mostre o <u>QR Code</u> na hora.</p>
+<p>E <u>responda as que chegarem</u>, inclusive as boas. Um &quot;obrigado, [nome], qualquer coisa estamos aqui&quot; mostra que tem gente cuidando.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3474122?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para receber mais avaliações</a> · <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR" target="_blank" rel="noopener">Google: conteúdo proibido e restrito</a></p></div></details><details><summary>Posso dar desconto em troca de avaliação no Google?</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Não. O Google proíbe oferecer dinheiro, desconto, brinde ou serviço grátis em troca de avaliação, mesmo que você não peça nota alta. Pedir a clientes reais, sem oferecer nada, é permitido.</p><p>A ideia aparece em todo grupo de donos de empresa: &quot;avalie a gente e ganhe 10% na próxima limpeza&quot;. Parece inofensivo. As regras do Google dizem que não pode.</p>
 <h2>O que é proibido</h2>
 <ul>
 <li><b>Pagar ou premiar:</b> dinheiro, desconto, produto ou serviço grátis em troca de publicar, mudar ou apagar uma avaliação.</li>
@@ -974,10 +1077,10 @@ Posso seguir?</p></blockquote>
 <p>Dá para perguntar como foi o serviço e resolver o que saiu errado. O que não dá é deixar de oferecer o Google a quem deu nota baixa. O convite tem que ser igual para todos.</p>
 <h2>O que fazer no lugar</h2>
 <p><b>Peça sempre, a todo mundo.</b> É o que mais funciona, e quase ninguém faz com constância.</p>
-<p><b>Facilite.</b> Link direto, na hora certa, com uma frase.</p>
+<p><b>Facilite.</b> <u>Link direto</u>, na hora certa, <u>com uma frase</u>.</p>
 <p><b>Explique o motivo verdadeiro:</b></p>
 <blockquote class="modelo"><p>Somos uma empresa pequena, e muita gente nos encontra pelas avaliações. Se puder contar como foi, ajuda bastante: [link]</p></blockquote>
-<p><b>Responda as que chegam.</b> Quem vê que o dono lê tem mais vontade de escrever.</p>
+<p><b><u>Responda as que chegam</u>.</b> Quem vê que o dono lê tem mais vontade de escrever.</p>
 <h2>Quero agradecer os meus clientes. Posso?</h2>
 <p>Claro. O que não pode é ligar o agrado à avaliação. Um desconto para todo cliente antigo na limpeza de fim de ano, com ou sem avaliação, é só um bom atendimento. A diferença está em não haver troca.</p>
 <p>Já ofereceu desconto por avaliação antes? Pare de oferecer. Cumpra o que já prometeu e não peça para ninguém mudar o que escreveu. O Google pode remover essas avaliações.</p><p class="de">De onde vem: <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR" target="_blank" rel="noopener">Google: conteúdo proibido e restrito</a></p></div></details><details><summary>Como pegar o link e o QR Code de avaliação da sua empresa no Google</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Com a conta da empresa, abra o seu perfil no Google, entre em Ler avaliações e use a opção de pedir ou compartilhar avaliações. Ali aparecem o link e o QR Code.</p><p>&quot;Procura a gente lá no Google e avalia&quot; parece simples. Só que a pessoa precisa achar o nome certo, abrir o perfil, descer até as avaliações e achar o botão. Muita gente desiste no meio. O link pula tudo isso.</p>
@@ -989,12 +1092,12 @@ Posso seguir?</p></blockquote>
 <li>Procure a opção de <b>pedir</b> ou <b>compartilhar</b> avaliações.</li>
 <li>Copie o link.</li>
 </ol>
-<p>O QR Code aparece no mesmo lugar. Se não aparecer no celular, tente pelo computador. O Google muda os nomes dos botões de vez em quando, então o texto pode estar um pouco diferente.</p>
+<p>O QR Code aparece no mesmo lugar. Se não aparecer no celular, tente pelo computador ou <u>crie o código a partir do link</u>. O Google muda os nomes dos botões de vez em quando, então o texto pode estar um pouco diferente.</p>
 <h2>Teste antes de espalhar</h2>
 <p>Mande o link para alguém de confiança e peça para abrir <b>sem publicar nada</b>. Confira se abriu a empresa certa. Link de avaliação errado manda elogio para o concorrente.</p>
 <h2>Onde usar o link</h2>
 <ul>
-<li><b>Na mensagem de fim de serviço,</b> como resposta rápida no WhatsApp.</li>
+<li><b>Na mensagem de fim de serviço,</b> como <u>resposta rápida</u> no WhatsApp.</li>
 <li><b>Na assinatura do e-mail,</b> se você manda nota ou orçamento por ali.</li>
 <li><b>No site,</b> num cantinho do rodapé.</li>
 </ul>
@@ -1010,7 +1113,7 @@ Posso seguir?</p></blockquote>
 <h2>Três cuidados</h2>
 <p><b>Não empreste o seu celular para o cliente avaliar.</b> A avaliação tem que sair da conta dele, no aparelho dele.</p>
 <p><b>Não filtre antes.</b> Aquela página que pergunta &quot;gostou?&quot; e só mostra o Google para quem diz sim é uma forma de esconder nota baixa, e as regras do Google não permitem selecionar só avaliação positiva.</p>
-<p><b>Não prometa nada em troca.</b> Nem desconto, nem brinde.</p>
+<p><b>Não prometa nada em troca.</b> <u>Nem desconto, nem brinde</u>.</p>
 <h2>Depois que o link estiver rodando</h2>
 <p>Olhe as avaliações uma vez por semana, em dia fixo. Responda, agradeça e anote o que se repete. Se três pessoas elogiam a pontualidade, isso merece estar no seu site. Se duas reclamam que ninguém respondeu, você já sabe por onde começar.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3474122?hl=pt-BR" target="_blank" rel="noopener">Google: dicas para receber mais avaliações</a></p></div></details><details><summary>Como responder uma avaliação negativa no Google sem piorar a situação</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Responda com calma, reconheça o que aconteceu, diga o que vai fazer e leve a conversa para o privado. Você está escrevendo mais para o próximo cliente do que para quem reclamou.</p><p>A primeira vontade é explicar que o cliente está errado, com data, hora e print. Espere uma hora antes de escrever. Quem lê de fora não sabe quem tem razão. Só vê como você trata as pessoas.</p>
 <h2>Antes de responder</h2>
@@ -1035,14 +1138,14 @@ Posso seguir?</p></blockquote>
 <li>Ironia. Ela sempre soa pior escrita.</li>
 <li>&quot;Nunca tivemos reclamação.&quot; A pessoa está reclamando agora.</li>
 <li>A mesma resposta copiada em todas.</li>
-<li>Desconto em troca de apagar a avaliação. As regras do Google não permitem.</li>
+<li><u>Desconto em troca</u> de apagar a avaliação. As regras do Google não permitem.</li>
 </ul>
 <h2>Dá para remover?</h2>
 <p>Só se a avaliação quebra as regras: ofensa, propaganda, conteúdo falso de quem nunca foi cliente, conflito de interesse. Você pode denunciar pelo próprio perfil, e quem decide é o Google. Não gostar do que foi escrito não é motivo para remoção.</p>
 <h2>O que fazer depois</h2>
 <p>Resolva o caso de verdade. Se ficou tudo certo, dá para dizer:</p>
 <blockquote class="modelo"><p>Que bom que deu certo. Se quiser atualizar a sua avaliação, fique à vontade. Se não, tudo bem também.</p></blockquote>
-<p>E continue pedindo avaliação a todos os clientes. Uma nota ruim no meio de várias honestas parece vida real. Uma nota ruim sozinha num perfil vazio é tudo o que a pessoa vê.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3474050?hl=pt-BR" target="_blank" rel="noopener">Google: gerenciar avaliações de clientes</a> · <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR" target="_blank" rel="noopener">Google: conteúdo proibido e restrito</a></p></div></details><h2 class="g">Blog: Clientes antigos</h2><details><summary>Lembrete de limpeza de ar-condicionado: como transformar um serviço em vários</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> No fim de cada limpeza, combine a data da próxima, anote e chame o cliente algumas semanas antes. O intervalo depende do uso e do manual do fabricante, então defina caso a caso.</p><p>O dentista já marca a próxima consulta antes de você levantar da cadeira. Quem cuida de ar-condicionado tem o mesmo motivo para fazer isso, e quase ninguém faz.</p>
+<p>E continue <u>pedindo avaliação a todos os clientes</u>. Uma nota ruim no meio de várias honestas parece vida real. Uma nota ruim sozinha num perfil vazio é tudo o que a pessoa vê.</p><p class="de">De onde vem: <a href="https://support.google.com/business/answer/3474050?hl=pt-BR" target="_blank" rel="noopener">Google: gerenciar avaliações de clientes</a> · <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR" target="_blank" rel="noopener">Google: conteúdo proibido e restrito</a></p></div></details><h2 class="g">Blog: Clientes antigos</h2><details><summary>Lembrete de limpeza de ar-condicionado: como transformar um serviço em vários</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> No fim de cada limpeza, combine a data da próxima, anote e chame o cliente algumas semanas antes. O intervalo depende do uso e do manual do fabricante, então defina caso a caso.</p><p>O dentista já marca a próxima consulta antes de você levantar da cadeira. Quem cuida de ar-condicionado tem o mesmo motivo para fazer isso, e quase ninguém faz.</p>
 <h2>O intervalo certo é o do cliente</h2>
 <p>Não existe um número que sirva para todos. Um aparelho de quarto usado à noite não é igual ao de uma cozinha de restaurante. Leve em conta:</p>
 <ul>
@@ -1063,8 +1166,9 @@ Posso seguir?</p></blockquote>
 <li>mês sugerido para o próximo;</li>
 <li>se autorizou o lembrete.</li>
 </ul>
-<p>Uma etiqueta discreta perto do aparelho, com a data da limpeza e o seu telefone, trabalha por você o ano todo.</p>
+<p>Uma etiqueta discreta perto do aparelho, com a data da limpeza, o seu telefone e um <u>QR Code do WhatsApp</u>, trabalha por você o ano todo.</p>
 <h2>As mensagens</h2>
+<p>Copie daqui ou <u>preencha com os seus dados</u>.</p>
 <p><b>Algumas semanas antes</b></p>
 <blockquote class="modelo"><p>Oi, [nome]! Aqui é da [empresa]. Está chegando a época da limpeza dos [número] aparelhos aí da [casa ou loja]. Quer deixar marcado? Tenho [dia] e [dia]. Se não quiser mais os lembretes, responda SAIR.</p></blockquote>
 <p><b>Se não responder, uma vez só</b></p>
@@ -1072,9 +1176,9 @@ Posso seguir?</p></blockquote>
 <p><b>Quando o cliente responde &quot;agora não&quot;</b></p>
 <blockquote class="modelo"><p>Combinado! Te chamo em [mês]. Se começar a pingar ou gelar menos antes disso, me avisa.</p></blockquote>
 <h2>Use a época a seu favor</h2>
-<p>Os pedidos se juntam no calor. O lembrete serve para puxar parte deles para as semanas calmas. Se você oferecer uma condição melhor para quem marca antes, escreva a condição com clareza: até quando vale e o que inclui.</p>
+<p>Os pedidos <u>se juntam no calor</u>. O lembrete serve para puxar parte deles para as semanas calmas. Se você oferecer uma condição melhor para quem marca antes, escreva a condição com clareza: até quando vale e o que inclui.</p>
 <h2>Comece com o que você já tem</h2>
-<p>Abra a agenda do ano passado e anote quem fez limpeza. Se essas pessoas ainda não deram autorização, não mande uma campanha. Fale com elas quando entrarem em contato ou no próximo serviço, e faça a pergunta. Daqui para frente, todo serviço termina com ela.</p>
+<p>Abra a agenda do ano passado e <u>anote quem fez limpeza</u>. Se essas pessoas ainda não deram autorização, não mande uma campanha. Fale com elas quando entrarem em contato ou no próximo serviço, e faça a pergunta. Daqui para frente, todo serviço termina com ela.</p>
 <p>Com o tempo, os lembretes podem ajudar a preencher parte da agenda. É menos dependência do calor e do telefone tocar.</p><p class="de">De onde vem: <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp: política de mensagens comerciais</a></p></div></details><details><summary>Como organizar a lista de clientes da empresa em uma tarde</summary><div class="papel artigo"><p class="resumo"><b>Em resumo:</b> Junte os contatos em uma planilha com nome, contato, serviço, data e autorização para receber mensagens. Comece pelos últimos seis meses e guarde só o que você realmente usa.</p><p>&quot;João Geladeira&quot;, &quot;Maria Ar Cond Praia&quot;, &quot;Cliente do Zé&quot;. Se a sua agenda do celular é assim, a lista de clientes existe. Só está escondida.</p>
 <h2>As colunas</h2>
 <div class="quadro"><table><thead><tr><th scope="col">Coluna</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><th scope="row">Nome</th><td>Maria (nome fictício)</td></tr><tr><th scope="row">WhatsApp</th><td>com DDD</td></tr><tr><th scope="row">Bairro</th><td>Boqueirão</td></tr><tr><th scope="row">Aparelho</th><td>2 splits</td></tr><tr><th scope="row">Último serviço</th><td>limpeza</td></tr><tr><th scope="row">Data</th><td>mês e ano</td></tr><tr><th scope="row">Próximo contato</th><td>mês sugerido</td></tr><tr><th scope="row">Aceitou mensagens?</th><td>sim, em [data]</td></tr></tbody></table></div>
@@ -1085,11 +1189,11 @@ Posso seguir?</p></blockquote>
 <li><b>Comece pelos últimos seis meses.</b> É o que você lembra e o que mais rende.</li>
 <li><b>Olhe em dois lugares:</b> conversas do WhatsApp e ordens de serviço.</li>
 <li><b>Preencha primeiro nome, contato, serviço e data.</b> O resto vem com o tempo.</li>
-<li><b>Marque com uma cor</b> quem tem serviço que se repete.</li>
+<li><b>Marque com uma cor</b> quem tem <u>serviço que se repete</u>.</li>
 <li><b>Pare depois de duas horas.</b> Lista de cinquenta clientes completos vale mais do que quinhentos nomes soltos.</li>
 </ol>
 <h2>A coluna que ninguém tem</h2>
-<p>&quot;Aceitou mensagens?&quot; é a que decide o que você pode fazer. Sem ela, a lista serve para atender quem chama. Com ela, serve para chamar.</p>
+<p>&quot;Aceitou mensagens?&quot; é a que decide o que você pode fazer. Sem ela, a lista serve para atender quem chama. Com ela, serve para <u>chamar de volta</u>.</p>
 <p>Quem não respondeu ainda fica como &quot;não perguntei&quot;. Pergunte no próximo contato, sem pressa.</p>
 <h2>O que a lei muda no seu dia</h2>
 <p>A lei de proteção de dados vale também para empresa pequena, com algumas regras mais simples. Na prática:</p>
@@ -1106,7 +1210,7 @@ Posso seguir?</p></blockquote>
 <h2>Quem chamar primeiro</h2>
 <p>Nem todos ao mesmo tempo. Comece por estes:</p>
 <ol>
-<li><b>Quem fez um serviço que se repete,</b> como limpeza de ar-condicionado.</li>
+<li><b>Quem fez um serviço que se repete,</b> como <u>limpeza de ar-condicionado</u>.</li>
 <li><b>Quem ficou satisfeito,</b> e você lembra disso.</li>
 <li><b>Quem pediu orçamento e não fechou,</b> se faz pouco tempo e a pessoa aceitou novo contato.</li>
 </ol>
@@ -1114,9 +1218,9 @@ Posso seguir?</p></blockquote>
 <h2>A autorização vem antes</h2>
 <p>O WhatsApp exige que a pessoa tenha aceitado receber mensagens da sua empresa, e a lei de proteção de dados pede um motivo válido para usar o contato. O caminho mais seguro é perguntar no fim de cada serviço:</p>
 <blockquote class="modelo"><p>Posso te avisar por aqui quando estiver na época da próxima limpeza? Se preferir que não, tudo bem.</p></blockquote>
-<p>Guarde o &quot;pode&quot; e a data. É esse &quot;pode&quot; que faz a mensagem do ano que vem ser bem-vinda.</p>
+<p><u>Guarde o &quot;pode&quot; e a data</u>. É esse &quot;pode&quot; que faz a mensagem do ano que vem ser bem-vinda.</p>
 <h2>A mensagem</h2>
-<p>Três partes: quem você é, o motivo e uma pergunta.</p>
+<p>Três partes: quem você é, o motivo e uma pergunta. Dá para <u>preencher e copiar aqui</u>.</p>
 <blockquote class="modelo"><p>Oi, [nome]! Aqui é o [seu nome], da [empresa]. A gente instalou o ar do seu quarto em [mês]. Está tudo certo com ele? Se preferir não receber mais mensagens, responda SAIR.</p></blockquote>
 <p>Parece simples demais? É esse o ponto. É uma conversa, não um panfleto. Se a pessoa responder que está tudo bem, você já foi lembrado.</p>
 <p>Para serviço que se repete:</p>

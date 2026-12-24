@@ -1,5 +1,6 @@
 # Transforma os textos de blog/ e paginas/ em páginas prontas. Quem chama é o monta.py.
 import html, json, pathlib, re, sys
+import ferramentas
 SITE = 'https://growlift.com.br'
 TEMAS = {  # chave: (nome no blog, serviço ligado ao tema)
     'google': ('Ser encontrado no Google', 'servicos/site-para-empresas'),
@@ -47,7 +48,8 @@ def corpo_html(texto):
             elif a.startswith('>'):
                 falas = []
                 while L and L[0].startswith('>'): falas.append(linha(L[0][1:].strip())); L = L[1:]
-                sai.append('<blockquote class="modelo"><p>' + '<br>\n'.join(falas) + '</p></blockquote>')
+                copia = '' if any(x.startswith(('<b>Cliente:', '<b>Atendente:')) for x in falas) else '<button class="copia" type="button" data-copia="">Copiar</button>'
+                sai.append('<blockquote class="modelo"><p>' + '<br>\n'.join(falas) + '</p>' + copia + '</blockquote>')
             elif a.startswith('- ') or re.match(r'\d+\. ', a):
                 tag = 'ul' if a.startswith('- ') else 'ol'; itens = []
                 while L and (L[0].startswith('- ') if tag == 'ul' else re.match(r'\d+\. ', L[0])): itens.append('<li>' + linha(re.sub(r'^(- |\d+\. )', '', L[0])) + '</li>'); L = L[1:]
@@ -65,6 +67,9 @@ FONTE = '<style>' + (pathlib.Path(__file__).parent / 'publico/fonts/onest.css').
 MARCA = '<svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"/><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"/></svg>'
 
 def moldura(caminho, titulo, descricao, miolo, ficha, capa=None, indexa=True, tipo='website', extra=''):
+    app = re.search(r'data-app="(\w+)"', miolo)
+    scripts = [x for x, usa in (('qr', app and app[1] == 'qr'), ('copiar', 'data-copia' in miolo), ('ferramentas', app)) if usa]
+    junto = ('<link rel="stylesheet" href="/ferramentas.css">\n' if app else '') + ('<noscript><style>.copia,.oficina .botoes{display:none!important}</style></noscript>\n' if 'copiar' in scripts else '') + ''.join(f'<script src="/{x}.js" defer></script>\n' for x in scripts)
     url = f'{SITE}/{caminho}'; img = f'{SITE}/img/{capa}' if capa else f'{SITE}/img/og.jpg'
     robos = '' if indexa else '<meta name="robots" content="noindex, follow">\n'
     canonico = f'<link rel="canonical" href="{url}">\n' if indexa else ''
@@ -97,16 +102,16 @@ def moldura(caminho, titulo, descricao, miolo, ficha, capa=None, indexa=True, ti
 {FONTE}
 <link rel="stylesheet" href="/doc.css">
 <link rel="stylesheet" href="/blog.css">
-{dados}<script src="/contagem.js" defer></script>
+{junto}{dados}<script src="/contagem.js" defer></script>
 </head>
 <body>
 <a class="pula" href="#conteudo">Pular para o conteúdo</a>
 <div class="pagina"><div class="doc">
-<header class="topo"><a href="/" aria-label="Growlift, página inicial">{MARCA} Growlift</a><nav aria-label="Principal"><a href="/servicos">Serviços</a><a href="/blog">Blog</a><a class="so-largo" href="/#contato">Contato</a></nav></header>
+<header class="topo"><a href="/" aria-label="Growlift, página inicial">{MARCA} Growlift</a><nav aria-label="Principal"><a href="/servicos">Serviços</a><a href="/blog">Blog</a><a class="so-largo" href="/ferramentas">Ferramentas</a><a class="so-largo" href="/#contato">Contato</a></nav></header>
 <main id="conteudo" tabindex="-1">
 {miolo}
 </main>
-<footer class="rodape"><nav aria-label="Rodapé"><a href="/">Início</a><a href="/servicos">Serviços</a><a href="/blog">Blog</a><a href="/glossario">Glossário</a><a href="/sobre">Sobre</a><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp</a><a href="/privacidade.html">Privacidade</a><a href="/termos.html">Termos</a></nav>
+<footer class="rodape"><nav aria-label="Rodapé"><a href="/">Início</a><a href="/servicos">Serviços</a><a href="/blog">Blog</a><a href="/ferramentas">Ferramentas</a><a href="/glossario">Glossário</a><a href="/sobre">Sobre</a><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp</a><a href="/privacidade.html">Privacidade</a><a href="/termos.html">Termos</a></nav>
 <p>© {extra or '2026'} Growlift · 69.611.450 LUCAS CORREA ENNSER · CNPJ 69.611.450/0001-17 · Rua Barão de Monte Mor, 55, Real Parque, São Paulo/SP, CEP 05687-010</p></footer>
 </div></div>
 </body>
@@ -161,28 +166,36 @@ def monta(aqui, saida, no_ar, org):
     # página que lista o blog
     grupos = ''.join(cartoes([(f'blog/{s}', p['titulo'], p['descricao']) for s, p in posts.items() if p['tema'] == t], n).replace('<section class="grupo"', f'<section class="grupo" id="{t}"') for t, (n, _) in TEMAS.items())
     d = 'Textos curtos e modelos prontos para empresas de serviço: aparecer no Google, responder no WhatsApp, organizar a agenda e pedir avaliação.'
-    grava('blog', moldura('blog', 'Blog da Growlift: Google, WhatsApp e atendimento', d, f'<h1>Blog</h1>\n<p class="abre-doc">Textos curtos e modelos prontos para quem tem empresa de serviço e pouco tempo.</p>\n{grupos}\n{chamada()}', [org, {'@type': 'Blog', '@id': SITE + '/blog#blog', 'name': 'Blog da Growlift', 'url': SITE + '/blog', 'inLanguage': 'pt-BR', 'description': d, 'publisher': dono}, trilha(SITE + '/blog', ('Início', ''), ('Blog', 'blog'))], capa('blog'), extra=ano)); mapa.append(('blog', no_ar))
+    grava('blog', moldura('blog', 'Blog da Growlift: Google, WhatsApp e atendimento', d, f'<h1>Blog</h1>\n<p class="abre-doc">Textos curtos e modelos prontos para quem tem empresa de serviço e pouco tempo. Prefere só preencher e copiar? Use as <a href="/ferramentas">ferramentas grátis</a>.</p>\n{grupos}\n{chamada()}', [org, {'@type': 'Blog', '@id': SITE + '/blog#blog', 'name': 'Blog da Growlift', 'url': SITE + '/blog', 'inLanguage': 'pt-BR', 'description': d, 'publisher': dono}, trilha(SITE + '/blog', ('Início', ''), ('Blog', 'blog'))], capa('blog'), extra=ano)); mapa.append(('blog', no_ar))
     # serviços, ramos, sobre e glossário
+    caixa = [pags[f'ferramenta-{x}'] for x in ('mensagens', 'orcamento', 'qr', 'conta', 'perfil')]
     for k, p in pags.items():
         c = p['endereco']; url = f'{SITE}/{c}'; tipo = p['tipo']; ficha = [org]; depois = ''
         if tipo == 'indice':
             corpo = cartoes([(s['endereco'], s['nome'], s['frase']) for s in servicos.values()], 'Os cinco serviços') + cartoes([(r['endereco'], r['nome'], r['frase']) for r in ramos] + ja, 'Para o seu ramo') + chamada()
             miolo = f'<h1>{e(p["titulo"])}</h1>\n<p class="abre-doc">{linha(p["resumo"])}</p>\n{corpo}'
             ficha += [{'@type': 'ItemList', '@id': url + '#lista', 'name': p['titulo'], 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': s['nome'], 'url': f'{SITE}/{s["endereco"]}'} for i, s in enumerate(servicos.values())]}, trilha(url, ('Início', ''), ('Serviços', c))]
+        elif tipo == 'caixa':
+            miolo = f'<h1>{e(p["titulo"])}</h1>\n<p class="abre-doc">{linha(p["resumo"])}</p>\n' + cartoes([(x['endereco'], x['nome'], x['frase']) for x in caixa], 'Escolha uma') + chamada()
+            ficha += [{'@type': 'ItemList', '@id': url + '#lista', 'name': p['titulo'], 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': x['nome'], 'url': f'{SITE}/{x["endereco"]}'} for i, x in enumerate(caixa)]}, trilha(url, ('Início', ''), ('Ferramentas', c))]
         else:
-            topo = {'servico': migalhas(('Serviços', 'servicos')), 'ramo': migalhas(('Serviços', 'servicos'))}.get(tipo, '')
+            topo = {'ferramenta': migalhas(('Ferramentas', 'ferramentas')), 'servico': migalhas(('Serviços', 'servicos')), 'ramo': migalhas(('Serviços', 'servicos'))}.get(tipo, '')
             if p['blog']: depois = cartoes([(f'blog/{v}', posts[v]['titulo'], posts[v]['descricao']) for v in p['blog']], 'Do blog')
             miolo = f'''<article>
 {topo}
 <h1>{e(p['titulo'])}</h1>
 <p class="abre-doc">{linha(p['resumo'])}</p>
+{ferramentas.APPS[p['app']]() if tipo == 'ferramenta' else ''}
 <div class="papel artigo">
 {corpo_html(p['corpo'])}
 </div>
 </article>
 {chamada()}
 {depois}'''
-            if tipo == 'servico': ficha += [{'@type': 'Service', '@id': url + '#servico', 'name': p['nome'], 'serviceType': p['nome'], 'description': texto_puro(linha(p['resumo'])), 'url': url, 'provider': dono, 'areaServed': {'@type': 'Country', 'name': 'Brasil'}}, trilha(url, ('Início', ''), ('Serviços', 'servicos'), (p['nome'], c))]
+            if tipo == 'ferramenta':
+                miolo += '\n' + cartoes([(x['endereco'], x['nome'], x['frase']) for x in caixa if x is not p], 'Outras ferramentas grátis')
+                ficha += [{'@type': 'WebApplication', '@id': url + '#ferramenta', 'name': p['nome'], 'description': p['descricao'], 'url': url, 'inLanguage': 'pt-BR', 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Qualquer navegador', 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'BRL'}, 'provider': dono}, trilha(url, ('Início', ''), ('Ferramentas', 'ferramentas'), (p['nome'], c))]
+            elif tipo == 'servico': ficha += [{'@type': 'Service', '@id': url + '#servico', 'name': p['nome'], 'serviceType': p['nome'], 'description': texto_puro(linha(p['resumo'])), 'url': url, 'provider': dono, 'areaServed': {'@type': 'Country', 'name': 'Brasil'}}, trilha(url, ('Início', ''), ('Serviços', 'servicos'), (p['nome'], c))]
             elif tipo == 'ramo': ficha += [{'@type': 'WebPage', '@id': url + '#pagina', 'name': p['titulo'], 'description': p['descricao'], 'url': url, 'inLanguage': 'pt-BR', 'isPartOf': {'@id': SITE + '/#site'}, 'about': dono}, trilha(url, ('Início', ''), ('Serviços', 'servicos'), (p['nome'], c))]
             elif tipo == 'sobre': ficha += [{'@type': 'AboutPage', '@id': url + '#pagina', 'name': p['titulo'], 'url': url, 'inLanguage': 'pt-BR', 'isPartOf': {'@id': SITE + '/#site'}, 'mainEntity': dono}]
             elif tipo == 'glossario':

@@ -30,7 +30,7 @@ Se você já sabe o que a maioria quer, facilite mais:
 Os dois têm hora.
 
 - **Ligue** se a chamada foi há poucos minutos, se o número é fixo ou se a pessoa tentou mais de uma vez.
-- **Mande mensagem** se você ainda está no serviço, se já é noite ou se ligou de volta e ninguém atendeu.
+- **Mande mensagem** se você [ainda está no serviço](/blog/atender-telefone-durante-o-servico), se já é noite ou se ligou de volta e ninguém atendeu.
 
 Quando ligar e não atenderem, deixe a mensagem logo depois:
 
@@ -46,6 +46,6 @@ O problema da ligação perdida é que ninguém percebe quantas foram. Três for
 
 1. **Duas horas fixas por dia** para olhar a lista de chamadas, como na hora do almoço e às 17h.
 2. **Uma pessoa responsável,** com nome. "Alguém vê" quer dizer ninguém.
-3. **Retorno pelo sistema:** quem ligou ouve uma gravação curta e pode aceitar receber uma mensagem no WhatsApp na mesma hora. A equipe continua dali.
+3. **[Retorno pelo sistema](/servicos/ligacao-perdida):** quem ligou ouve uma gravação curta e pode aceitar receber uma mensagem no WhatsApp na mesma hora. A equipe continua dali.
 
-Comece pela primeira ainda hoje. Abra a lista de chamadas da última semana e conte quantos números desconhecidos ficaram sem retorno. O número costuma surpreender.
+Comece pela primeira ainda hoje. Abra a lista de chamadas da última semana e conte [quantos números desconhecidos ficaram sem retorno](/blog/quantos-pedidos-a-empresa-perde). O número costuma surpreender.

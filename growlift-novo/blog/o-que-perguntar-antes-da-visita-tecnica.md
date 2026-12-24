@@ -39,7 +39,7 @@ Ir até o cliente e descobrir que faltou a peça, que o aparelho era outro ou qu
 
 ## Pergunte uma coisa de cada vez
 
-Mandar as dez perguntas de uma vez parece formulário de banco. Comece pela que mais importa:
+Mandar as dez perguntas de uma vez parece formulário de banco. Comece pela que mais importa, e deixe salva como [resposta rápida](/blog/respostas-rapidas-whatsapp-assistencia-tecnica):
 
 > Oi, [nome]! Consigo ver isso para você. Me manda uma foto da etiqueta do aparelho?
 
@@ -47,7 +47,7 @@ Depois:
 
 > Perfeito. E o que ele está fazendo de estranho?
 
-A conversa anda, e o cliente sente que tem gente do outro lado.
+A conversa anda, e o cliente sente que tem gente do outro lado. Com as respostas na mão, encaixe a visita na [agenda por região](/blog/agenda-de-visitas-tecnicas).
 
 ## Avise sobre segurança
 

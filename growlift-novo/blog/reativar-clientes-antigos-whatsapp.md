@@ -1,5 +1,5 @@
 titulo: Como chamar um cliente antigo de volta sem parecer propaganda
-google: Reativar clientes antigos pelo WhatsApp: modelos
+google: Reativar clientes antigos: modelos para assistência
 descricao: Quem chamar primeiro, o que escrever e quando parar. Modelos de reativação de clientes antigos para assistência técnica e climatização.
 tema: antigos
 resumo: Chame quem aceitou receber mensagens, com um motivo ligado ao serviço que a pessoa já fez, uma pergunta simples e uma saída fácil. Uma mensagem boa para dez pessoas certas rende mais do que a mesma para mil.
@@ -13,7 +13,7 @@ Seu cliente do ano passado gostou do serviço. Ele só não lembra o seu nome. Q
 
 Nem todos ao mesmo tempo. Comece por estes:
 
-1. **Quem fez um serviço que se repete,** como limpeza de ar-condicionado.
+1. **Quem fez um serviço que se repete,** como [limpeza de ar-condicionado](/blog/lembrete-de-limpeza-de-ar-condicionado).
 2. **Quem ficou satisfeito,** e você lembra disso.
 3. **Quem pediu orçamento e não fechou,** se faz pouco tempo e a pessoa aceitou novo contato.
 
@@ -25,11 +25,11 @@ O WhatsApp exige que a pessoa tenha aceitado receber mensagens da sua empresa, e
 
 > Posso te avisar por aqui quando estiver na época da próxima limpeza? Se preferir que não, tudo bem.
 
-Guarde o "pode" e a data. É esse "pode" que faz a mensagem do ano que vem ser bem-vinda.
+[Guarde o "pode" e a data](/blog/organizar-lista-de-clientes). É esse "pode" que faz a mensagem do ano que vem ser bem-vinda.
 
 ## A mensagem
 
-Três partes: quem você é, o motivo e uma pergunta.
+Três partes: quem você é, o motivo e uma pergunta. Dá para [preencher e copiar aqui](/ferramentas/mensagens-prontas#antigo).
 
 > Oi, [nome]! Aqui é o [seu nome], da [empresa]. A gente instalou o ar do seu quarto em [mês]. Está tudo certo com ele? Se preferir não receber mais mensagens, responda SAIR.
 

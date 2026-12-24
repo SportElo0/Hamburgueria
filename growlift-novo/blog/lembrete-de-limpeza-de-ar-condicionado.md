@@ -31,9 +31,11 @@ Diga ao cliente o motivo, não só a data:
 - mês sugerido para o próximo;
 - se autorizou o lembrete.
 
-Uma etiqueta discreta perto do aparelho, com a data da limpeza e o seu telefone, trabalha por você o ano todo.
+Uma etiqueta discreta perto do aparelho, com a data da limpeza, o seu telefone e um [QR Code do WhatsApp](/ferramentas/link-e-qr-code), trabalha por você o ano todo.
 
 ## As mensagens
+
+Copie daqui ou [preencha com os seus dados](/ferramentas/mensagens-prontas#limpeza).
 
 **Algumas semanas antes**
 
@@ -49,10 +51,10 @@ Uma etiqueta discreta perto do aparelho, com a data da limpeza e o seu telefone,
 
 ## Use a época a seu favor
 
-Os pedidos se juntam no calor. O lembrete serve para puxar parte deles para as semanas calmas. Se você oferecer uma condição melhor para quem marca antes, escreva a condição com clareza: até quando vale e o que inclui.
+Os pedidos [se juntam no calor](/blog/preparar-atendimento-para-o-verao). O lembrete serve para puxar parte deles para as semanas calmas. Se você oferecer uma condição melhor para quem marca antes, escreva a condição com clareza: até quando vale e o que inclui.
 
 ## Comece com o que você já tem
 
-Abra a agenda do ano passado e anote quem fez limpeza. Se essas pessoas ainda não deram autorização, não mande uma campanha. Fale com elas quando entrarem em contato ou no próximo serviço, e faça a pergunta. Daqui para frente, todo serviço termina com ela.
+Abra a agenda do ano passado e [anote quem fez limpeza](/blog/organizar-lista-de-clientes). Se essas pessoas ainda não deram autorização, não mande uma campanha. Fale com elas quando entrarem em contato ou no próximo serviço, e faça a pergunta. Daqui para frente, todo serviço termina com ela.
 
 Com o tempo, os lembretes podem ajudar a preencher parte da agenda. É menos dependência do calor e do telefone tocar.

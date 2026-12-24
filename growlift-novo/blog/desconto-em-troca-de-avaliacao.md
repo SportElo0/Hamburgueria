@@ -31,13 +31,13 @@ Dá para perguntar como foi o serviço e resolver o que saiu errado. O que não 
 
 **Peça sempre, a todo mundo.** É o que mais funciona, e quase ninguém faz com constância.
 
-**Facilite.** Link direto, na hora certa, com uma frase.
+**Facilite.** [Link direto](/blog/link-e-qr-code-de-avaliacao-do-google), na hora certa, [com uma frase](/ferramentas/mensagens-prontas#avaliacao).
 
 **Explique o motivo verdadeiro:**
 
 > Somos uma empresa pequena, e muita gente nos encontra pelas avaliações. Se puder contar como foi, ajuda bastante: [link]
 
-**Responda as que chegam.** Quem vê que o dono lê tem mais vontade de escrever.
+**[Responda as que chegam](/blog/responder-avaliacao-negativa).** Quem vê que o dono lê tem mais vontade de escrever.
 
 ## Quero agradecer os meus clientes. Posso?
 

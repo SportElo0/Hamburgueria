@@ -1,6 +1,6 @@
 titulo: Como mandar orçamento pelo WhatsApp: modelo e o que a lei pede
-google: Orçamento pelo WhatsApp: modelo pronto e regras
-descricao: Um modelo de orçamento de serviço para copiar no WhatsApp, os itens que o Código de Defesa do Consumidor pede e por quanto tempo ele vale.
+google: Orçamento de conserto pelo WhatsApp: modelo e regras
+descricao: Modelo de orçamento de conserto e de ar-condicionado para copiar no WhatsApp, os itens que a lei pede e por quanto tempo o orçamento vale.
 tema: agenda
 resumo: O orçamento precisa separar mão de obra, peças, forma de pagamento e datas de início e término. Se você não escrever outro prazo, ele vale por dez dias a partir do recebimento.
 veja: cliente-pergunta-quanto-custa-no-whatsapp, cliente-nao-respondeu-o-orcamento, agenda-de-visitas-tecnicas
@@ -25,7 +25,7 @@ fonte: Código de Defesa do Consumidor, artigos 26, 40 e 49 | https://www.planal
 >
 > Posso seguir?
 
-Copie, salve como resposta rápida e preencha a cada vez.
+Copie, salve como resposta rápida e preencha a cada vez. Ou [preencha na ferramenta](/ferramentas/orcamento-pelo-whatsapp), que soma as peças e avisa o que falta.
 
 ## O que a lei pede
 
@@ -60,4 +60,4 @@ Orçamento bom é o que chega enquanto o cliente ainda está pensando no problem
 
 > Preciso confirmar o preço de uma peça. Te mando o orçamento amanhã até as [hora].
 
-E mande até essa hora.
+E mande até essa hora. Se depois o cliente sumir, veja [quando chamar de novo](/blog/cliente-nao-respondeu-o-orcamento).

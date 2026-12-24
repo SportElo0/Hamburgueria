@@ -15,21 +15,21 @@ Se você atende, o cliente que está pagando fica olhando para o relógio. Se n�
 
 ## Cinco jeitos de resolver
 
-**1. Horário de retorno combinado com você mesmo.** Ao terminar cada serviço, antes de ligar o carro, cinco minutos para responder. É de graça e funciona com até uns poucos contatos por dia.
+**1. Horário de retorno combinado com você mesmo.** Ao terminar cada serviço, antes de ligar o carro, cinco minutos para [responder quem ligou](/blog/ligacao-perdida-o-que-responder). É de graça e funciona com até uns poucos contatos por dia.
 
 **2. Uma gravação que ajuda.** Se a sua linha tem caixa postal, grave:
 
 > Aqui é da [empresa]. Estamos em atendimento. Mande o que você precisa no WhatsApp, neste mesmo número, que a resposta é mais rápida.
 
-**3. Mensagem de ausência no WhatsApp** com a hora em que você responde. Ela só ajuda se a hora for cumprida.
+**3. [Mensagem de ausência no WhatsApp](/blog/mensagem-de-ausencia-whatsapp-modelos)** com a hora em que você responde. Ela só ajuda se a hora for cumprida.
 
 **4. Outra pessoa no telefone.** Pode ser alguém da família por meio período ou um funcionário. O importante é ter por escrito o que essa pessoa pode responder: cidades, horários livres, valor da visita e o que perguntar.
 
-**5. Um sistema que responde na hora.** Quem ligou e não foi atendido pode aceitar uma mensagem no WhatsApp, e uma atendente de IA adianta modelo, bairro e horário. Você só confirma quando desce da escada.
+**5. Um sistema que responde na hora.** Quem ligou e não foi atendido [pode aceitar uma mensagem no WhatsApp](/servicos/ligacao-perdida), e uma atendente de IA adianta modelo, bairro e horário. Você só confirma quando desce da escada.
 
 ## Qual escolher
 
-Olhe para uma semana comum:
+Olhe para uma semana comum, ou [conte os pedidos por sete dias](/blog/quantos-pedidos-a-empresa-perde):
 
 - **Poucas ligações por dia:** o jeito 1 e o 3 resolvem.
 - **Ligação o tempo todo, com agenda para preencher:** o 4 ou o 5.

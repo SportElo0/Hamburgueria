@@ -16,7 +16,7 @@ Porque não sabe o que perguntar. Ela não conhece a diferença entre um defeito
 
 > Oi! A limpeza do split fica em [valor] por aparelho. Inclui a parte interna, os filtros e o teste no final. Quantos aparelhos são e em que bairro?
 
-Esconder um preço que existe só irrita. E dizer o que está incluído evita ser comparado com quem cobra menos e faz menos.
+Esconder um preço que existe só irrita. E [dizer o que está incluído](/blog/orcamento-pelo-whatsapp-modelo) evita ser comparado com quem cobra menos e faz menos.
 
 ## Se depende, explique em uma frase
 
@@ -48,4 +48,4 @@ Sem falar mal do outro e sem dar desconto no susto. Quem baixa o preço na prime
 
 ## E quando ela some
 
-Acontece, e nem sempre é preço. Mande uma mensagem no dia seguinte, com uma pergunta fácil de responder. Uma, não cinco.
+Acontece, e nem sempre é preço. [Mande uma mensagem no dia seguinte](/blog/cliente-nao-respondeu-o-orcamento), com uma pergunta fácil de responder. Uma, não cinco.

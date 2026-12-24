@@ -22,20 +22,20 @@ O Google também avisa que não dá para pagar nem pedir para subir nesse result
 
 1. **Verifique o perfil.** Sem verificação você não responde avaliação nem controla o que aparece.
 2. **Acerte a categoria principal.** Ela diz ao Google o que você é. Escolha a mais específica que descreva o seu serviço principal.
-3. **Liste os serviços.** Instalação, limpeza, conserto e carga de gás são buscas diferentes. Escreva cada um.
+3. **Liste os serviços.** Instalação, limpeza, conserto e carga de gás são buscas diferentes. [Escreva cada um](/blog/categoria-e-servicos-no-perfil-do-google).
 4. **Confira telefone e horário.** Inclua feriados. Pouca coisa irrita mais do que ligar para uma empresa que dizia estar aberta.
 5. **Coloque fotos do seu trabalho.** Equipamento instalado, equipe uniformizada, carro da empresa.
-6. **Peça avaliação a todo cliente.** Depois de cada serviço, com o link pronto.
+6. **Peça avaliação a todo cliente.** Depois de cada serviço, com o [link pronto](/blog/link-e-qr-code-de-avaliacao-do-google).
 7. **Ligue o perfil a um site.** O site explica o que não cabe no perfil.
 
 ## E o resultado de baixo, com os sites
 
-Aí entram as páginas. Se o seu site tem uma página só, dizendo "soluções em climatização", o Google não sabe se você limpa, instala ou vende. Uma página para instalação e outra para limpeza respondem a duas buscas diferentes.
+Aí entram as páginas. Se o seu site tem uma página só, dizendo "soluções em climatização", o Google não sabe se você limpa, instala ou vende. [Uma página para instalação e outra para limpeza](/blog/pagina-para-cada-servico-e-cidade) respondem a duas buscas diferentes.
 
 Escreva como o cliente fala. Ele pesquisa "ar-condicionado pingando", não "drenagem de condensado".
 
 ## O que dá para fazer hoje em vinte minutos
 
-Pesquise o seu serviço e o nome da sua cidade numa janela anônima. Anote três coisas: se você aparece, o que está errado no seu perfil e o que o primeiro colocado mostra que você não mostra. Essa lista vale mais do que qualquer truque.
+Pesquise o seu serviço e o nome da sua cidade numa janela anônima. Anote três coisas: se você aparece, o que está errado no seu perfil e o que o primeiro colocado mostra que você não mostra. Essa lista vale mais do que qualquer truque. Para conferir o perfil ponto a ponto, use o [teste do perfil no Google](/ferramentas/teste-do-perfil-no-google).
 
 O resultado muda conforme o lugar de onde a pessoa pesquisa. Se você aparece bem no seu bairro e some no bairro vizinho, isso é a distância funcionando, não um defeito.

@@ -1,6 +1,6 @@
-titulo: Mensagem de ausência no WhatsApp: sete modelos para copiar
-google: Mensagem de ausência no WhatsApp Business: 7 modelos
-descricao: Sete modelos de mensagem de ausência para noite, fim de semana, feriado e dia de muito serviço, e como programar no WhatsApp Business.
+titulo: Mensagem de ausência no WhatsApp: sete modelos para assistência técnica
+google: Mensagem de ausência para assistência técnica: 7 modelos
+descricao: Sete modelos de mensagem de ausência no WhatsApp Business para quem conserta e instala: noite, fim de semana, feriado, férias e dia de muito serviço.
 tema: whatsapp
 resumo: Uma boa mensagem de ausência diz quando você volta e já pede a informação que falta para adiantar o serviço. "Estamos fora do horário" sozinho manda o cliente procurar outro.
 veja: respostas-rapidas-whatsapp-assistencia-tecnica, ligacao-perdida-o-que-responder, atendente-de-ia-no-whatsapp-como-funciona
@@ -15,6 +15,8 @@ São dez da noite, a geladeira parou e a pessoa escreve para três empresas. Dua
 3. **Uma saída para urgência,** se você tiver uma de verdade.
 
 ## Os modelos
+
+Quer com o nome da sua empresa já escrito? [Preencha e copie](/ferramentas/mensagens-prontas#ausencia).
 
 **Noite, dia de semana**
 
@@ -54,4 +56,4 @@ No aplicativo, abra as ferramentas comerciais e procure **Mensagem de ausência*
 - **Esquecer ligada.** Mensagem de férias em pleno março espanta cliente.
 - **Mandar um texto de dez linhas.** Quem está com problema lê duas.
 
-A mensagem de ausência segura o cliente por algumas horas. Se a maior parte dos seus pedidos chega à noite, talvez valha ter alguém, ou uma atendente de IA, respondendo de verdade nesse horário.
+A mensagem de ausência segura o cliente por algumas horas. Se a maior parte dos seus pedidos chega à noite, talvez valha ter alguém, ou uma [atendente de IA](/blog/atendente-de-ia-no-whatsapp-como-funciona), respondendo de verdade nesse horário.

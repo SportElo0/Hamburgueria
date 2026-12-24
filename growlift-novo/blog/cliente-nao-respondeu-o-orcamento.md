@@ -31,14 +31,14 @@ Orçamento pedido pelo cliente é uma conversa que ele começou. Isso não vira 
 
 > Posso te avisar quando tiver vaga para limpeza na sua região? Se preferir que não, sem problema.
 
-E guarde a resposta.
+E [guarde a resposta](/blog/organizar-lista-de-clientes).
 
 ## Onde o orçamento se perde
 
 Antes de culpar o preço, confira:
 
 - **Demorou para chegar?** Três dias depois, o cliente já resolveu.
-- **Estava claro?** Um total solto, sem o que inclui, é difícil de defender em casa.
+- **Estava claro?** Um total solto, sem o que inclui, é difícil de defender em casa. Use um [modelo com tudo separado](/ferramentas/orcamento-pelo-whatsapp).
 - **Terminou com uma pergunta?** "Segue orçamento" não pede resposta. "Posso marcar para quinta?" pede.
 
 ## Um controle que cabe numa folha

@@ -41,13 +41,13 @@ Uma avaliação que diz "instalou dois splits no quarto andar e deixou tudo limp
 
 ## O que não fazer
 
-- Oferecer desconto, brinde ou sorteio em troca.
+- [Oferecer desconto, brinde ou sorteio](/blog/desconto-em-troca-de-avaliacao) em troca.
 - Pedir para parente e funcionário avaliar.
 - Comprar pacote de avaliações.
 - Avaliar no lugar do cliente, com o celular dele.
 
 ## Faça virar rotina
 
-O pedido só funciona se não depender de lembrar. Coloque como último passo de todo serviço, junto com "recolher as ferramentas". Quem usa um sistema pode deixar o convite sair sozinho quando o serviço é marcado como concluído, igual para todos os clientes que aceitaram receber mensagens. Para os outros, mostre o QR Code na hora.
+O pedido só funciona se não depender de lembrar. Coloque como último passo de todo serviço, junto com "recolher as ferramentas". Quem usa um sistema pode deixar o convite sair sozinho quando o serviço é marcado como concluído, igual para todos os clientes que aceitaram receber mensagens. Para os outros, mostre o [QR Code](/ferramentas/link-e-qr-code) na hora.
 
-E responda as que chegarem, inclusive as boas. Um "obrigado, [nome], qualquer coisa estamos aqui" mostra que tem gente cuidando.
+E [responda as que chegarem](/blog/responder-avaliacao-negativa), inclusive as boas. Um "obrigado, [nome], qualquer coisa estamos aqui" mostra que tem gente cuidando.

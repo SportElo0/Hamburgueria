@@ -33,8 +33,8 @@ Pense pelo outro lado: se um pedido vier da cidade mais longe da lista, você va
 
 - **Usar o endereço de um amigo** ou de uma caixa postal para parecer mais perto do centro. Isso vai contra as regras, e o perfil pode ser suspenso.
 - **Criar um perfil para cada cidade** sem ter equipe e endereço de verdade em cada uma.
-- **Encher o nome da empresa de palavras.** O nome é o que está na sua nota, no uniforme e no carro. "Clima Sul Ar-condicionado Instalação Barato" não é nome.
+- **Encher o nome da empresa de palavras.** O nome é o que está na sua nota, no uniforme e no carro. "Clima Sul Ar-condicionado Instalação Barato" não é nome. O lugar disso é a [lista de serviços](/blog/categoria-e-servicos-no-perfil-do-google).
 
 ## E a verificação?
 
-O Google precisa confirmar que a empresa existe. O método é ele quem escolhe, e um dos mais comuns é o vídeo gravado pelo celular. Para quem trabalha de casa, ajuda ter à mão o que prova a atividade: ferramentas, carro com adesivo, uniforme, material de trabalho e um documento da empresa.
+O Google precisa confirmar que a empresa existe. O método é ele quem escolhe, e um dos mais comuns é o vídeo gravado pelo celular. Para quem trabalha de casa, ajuda ter à mão o que prova a atividade: ferramentas, carro com adesivo, uniforme, material de trabalho e um documento da empresa. Depois de verificado, confira os [doze pontos do perfil](/ferramentas/teste-do-perfil-no-google).

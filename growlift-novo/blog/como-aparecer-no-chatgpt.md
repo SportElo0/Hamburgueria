@@ -20,9 +20,9 @@ Cada vez mais gente pergunta para a IA o que antes digitava no Google: "quem con
 ## O que ajuda uma empresa local
 
 - **Dizer com todas as letras o que faz e onde atende.** "Conserto de máquina de lavar em Santos e São Vicente" é uma frase que a IA consegue usar. "Soluções completas para o seu lar" não é.
-- **Ter os mesmos dados em todo lugar.** Nome, telefone e cidade iguais no site, no perfil do Google e no Instagram.
-- **Responder perguntas reais, com a resposta logo na primeira frase.**
-- **Ter avaliações de verdade no Google.**
+- **Ter os mesmos dados em todo lugar.** Nome, telefone e cidade iguais no site, no [perfil do Google](/ferramentas/teste-do-perfil-no-google) e no Instagram.
+- **Responder perguntas reais, com a resposta logo na primeira frase.** Uma [página para cada serviço](/blog/pagina-para-cada-servico-e-cidade) é um bom lugar.
+- **Ter [avaliações de verdade](/blog/como-pedir-avaliacao-no-google) no Google.**
 - **Ser citado por outros.** Fornecedor, associação comercial, jornal do bairro, parceiro que indica.
 - **Texto que existe na página,** não só dentro de uma imagem.
 

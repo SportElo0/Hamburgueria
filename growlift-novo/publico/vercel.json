@@ -124,6 +124,14 @@
       "destination": "/blog.html"
     },
     {
+      "source": "/ferramentas",
+      "destination": "/ferramentas.html"
+    },
+    {
+      "source": "/ferramentas/:pagina",
+      "destination": "/ferramentas/:pagina.html"
+    },
+    {
       "source": "/servicos/:pagina",
       "destination": "/servicos/:pagina.html"
     },

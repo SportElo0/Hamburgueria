@@ -68,8 +68,8 @@ No WhatsApp Business dá para guardar até 50. Doze bem escolhidas já mudam o d
 
 ## Como cadastrar
 
-Nas ferramentas comerciais do aplicativo, abra **Respostas rápidas**, toque em adicionar, cole o texto e escolha o atalho. Na conversa, digite a barra e o atalho aparece. Antes de enviar, troque o que está entre colchetes. Uma mensagem com "[nome]" no lugar do nome é pior do que nenhuma.
+Nas ferramentas comerciais do aplicativo, abra **Respostas rápidas**, toque em adicionar, cole o texto e escolha o atalho. Na conversa, digite a barra e o atalho aparece. Antes de enviar, troque o que está entre colchetes, ou [preencha na ferramenta](/ferramentas/mensagens-prontas) e copie já com os nomes. Uma mensagem com "[nome]" no lugar do nome é pior do que nenhuma.
 
 ## Ajuste ao seu jeito
 
-Leia cada texto em voz alta. Se você não falaria assim no portão do cliente, reescreva. E apague o que não vale para você: se cobra a visita, isso precisa estar no `/visita`.
+Leia cada texto em voz alta. Se você não falaria assim no portão do cliente, reescreva. E apague o que não vale para você: se [cobra a visita](/blog/cliente-pergunta-quanto-custa-no-whatsapp), isso precisa estar no `/visita`.

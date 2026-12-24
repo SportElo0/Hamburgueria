@@ -30,12 +30,12 @@ Oito colunas. Se você não vai usar uma informação, não peça. Documento e d
 2. **Comece pelos últimos seis meses.** É o que você lembra e o que mais rende.
 3. **Olhe em dois lugares:** conversas do WhatsApp e ordens de serviço.
 4. **Preencha primeiro nome, contato, serviço e data.** O resto vem com o tempo.
-5. **Marque com uma cor** quem tem serviço que se repete.
+5. **Marque com uma cor** quem tem [serviço que se repete](/blog/lembrete-de-limpeza-de-ar-condicionado).
 6. **Pare depois de duas horas.** Lista de cinquenta clientes completos vale mais do que quinhentos nomes soltos.
 
 ## A coluna que ninguém tem
 
-"Aceitou mensagens?" é a que decide o que você pode fazer. Sem ela, a lista serve para atender quem chama. Com ela, serve para chamar.
+"Aceitou mensagens?" é a que decide o que você pode fazer. Sem ela, a lista serve para atender quem chama. Com ela, serve para [chamar de volta](/blog/reativar-clientes-antigos-whatsapp).
 
 Quem não respondeu ainda fica como "não perguntei". Pergunte no próximo contato, sem pressa.
 

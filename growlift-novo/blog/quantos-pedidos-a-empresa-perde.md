@@ -32,19 +32,19 @@ No sétimo dia, conte:
 - **Quantos chegaram fora do horário?**
 - **Quantos orçamentos foram e quantos fecharam?**
 
-Agora olhe a coluna 5 de cima a baixo. O problema aparece sozinho.
+Agora olhe a coluna 5 de cima a baixo. O problema aparece sozinho. Para ver quanto isso pesa no mês, coloque os números na [conta dos pedidos perdidos](/ferramentas/pedidos-perdidos).
 
 ## O que cada resultado diz
 
-**Muita ligação perdida.** O gargalo é o telefone tocando durante o serviço. Comece pelo retorno.
+**Muita ligação perdida.** O gargalo é o telefone tocando durante o serviço. Comece pelo [retorno](/blog/ligacao-perdida-o-que-responder).
 
-**Muito pedido à noite e no fim de semana.** Você atende bem, só que na hora errada para o cliente. Comece pela mensagem de ausência e pense em quem responde nesse horário.
+**Muito pedido à noite e no fim de semana.** Você atende bem, só que na hora errada para o cliente. Comece pela [mensagem de ausência](/blog/mensagem-de-ausencia-whatsapp-modelos) e pense em quem responde nesse horário.
 
 **Todo mundo recebe resposta, pouca gente marca.** Olhe a conversa. Provavelmente ela termina sem uma pergunta ou sem oferecer um horário.
 
-**Muito orçamento, pouco fechamento.** Veja quanto tempo levou para mandar e se alguém chamou de novo.
+**Muito orçamento, pouco fechamento.** Veja quanto tempo levou para mandar e se alguém [chamou de novo](/blog/cliente-nao-respondeu-o-orcamento).
 
-**Quase nenhum pedido.** Aí o problema vem antes: a empresa não está sendo encontrada. Comece pelo perfil do Google.
+**Quase nenhum pedido.** Aí o problema vem antes: a empresa não está sendo encontrada. Comece pelo [perfil do Google](/ferramentas/teste-do-perfil-no-google).
 
 ## Uma mudança por vez
 

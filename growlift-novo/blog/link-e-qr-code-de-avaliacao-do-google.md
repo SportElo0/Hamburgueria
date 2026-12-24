@@ -16,7 +16,7 @@ fonte: Google: dicas para receber mais avaliações | https://support.google.com
 4. Procure a opção de **pedir** ou **compartilhar** avaliações.
 5. Copie o link.
 
-O QR Code aparece no mesmo lugar. Se não aparecer no celular, tente pelo computador. O Google muda os nomes dos botões de vez em quando, então o texto pode estar um pouco diferente.
+O QR Code aparece no mesmo lugar. Se não aparecer no celular, tente pelo computador ou [crie o código a partir do link](/ferramentas/link-e-qr-code#avaliacao). O Google muda os nomes dos botões de vez em quando, então o texto pode estar um pouco diferente.
 
 ## Teste antes de espalhar
 
@@ -24,7 +24,7 @@ Mande o link para alguém de confiança e peça para abrir **sem publicar nada**
 
 ## Onde usar o link
 
-- **Na mensagem de fim de serviço,** como resposta rápida no WhatsApp.
+- **Na mensagem de fim de serviço,** como [resposta rápida](/blog/respostas-rapidas-whatsapp-assistencia-tecnica) no WhatsApp.
 - **Na assinatura do e-mail,** se você manda nota ou orçamento por ali.
 - **No site,** num cantinho do rodapé.
 
@@ -46,7 +46,7 @@ Código sozinho, sem explicação, ninguém lê. Muita gente desconfia, e com ra
 
 **Não filtre antes.** Aquela página que pergunta "gostou?" e só mostra o Google para quem diz sim é uma forma de esconder nota baixa, e as regras do Google não permitem selecionar só avaliação positiva.
 
-**Não prometa nada em troca.** Nem desconto, nem brinde.
+**Não prometa nada em troca.** [Nem desconto, nem brinde](/blog/desconto-em-troca-de-avaliacao).
 
 ## Depois que o link estiver rodando
 

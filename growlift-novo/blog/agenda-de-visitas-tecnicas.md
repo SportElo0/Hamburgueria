@@ -25,7 +25,7 @@ O cliente escolhe, e a rota continua fazendo sentido.
 
 - nome e telefone;
 - endereço, bairro e como entrar;
-- aparelho, modelo e defeito;
+- [aparelho, modelo e defeito](/blog/o-que-perguntar-antes-da-visita-tecnica);
 - o que foi combinado sobre valor de visita;
 - peça que precisa levar;
 - período combinado.
@@ -44,9 +44,9 @@ Trocar de ferramenta não conserta agenda sem regra. Defina a regra primeiro.
 
 ## A rotina que segura a semana
 
-- **Fim do dia:** confirme as visitas do dia seguinte e olhe a rota.
+- **Fim do dia:** [confirme as visitas do dia seguinte](/ferramentas/mensagens-prontas#vespera) e olhe a rota.
 - **Começo do dia:** confira as peças antes de sair.
 - **Entre uma visita e outra:** avise o próximo que você está a caminho.
 - **Sexta à tarde:** veja o que ficou para trás e remarque antes que o cliente cobre.
 
-Faça isso por duas semanas e compare: quantas visitas por dia, quantas viagens perdidas. É assim que você descobre se precisa de mais um técnico ou só de uma rota melhor.
+Faça isso por duas semanas e compare: quantas visitas por dia, quantas [viagens perdidas](/blog/cliente-nao-estava-em-casa). É assim que você descobre se precisa de mais um técnico ou só de uma rota melhor.

@@ -19,7 +19,7 @@ A gente faz sites, então seria fácil responder "precisa" e pronto. Mas a respo
 - Você atende poucos clientes grandes, sempre os mesmos.
 - Você ainda está testando qual serviço vai oferecer.
 
-Nesses casos, arrume o perfil do Google antes de pensar em site. É gratuito e resolve boa parte.
+Nesses casos, arrume o [perfil do Google](/ferramentas/teste-do-perfil-no-google) antes de pensar em site. É gratuito e resolve boa parte.
 
 ## Quando o site começa a fazer falta
 
@@ -44,4 +44,4 @@ Uma foto e uma resposta rendem em três lugares.
 
 ## Se for ter um site, que seja simples
 
-Uma página clara, rápida no celular, com o que você faz, onde atende e um botão para chamar. Dá para crescer depois. O que não funciona é um site bonito que leva oito segundos para abrir na rua, com sinal ruim.
+[Uma página clara](/blog/site-de-assistencia-tecnica-o-que-colocar), rápida no celular, com o que você faz, onde atende e um botão para chamar. Dá para crescer depois. O que não funciona é um site bonito que leva oito segundos para abrir na rua, com sinal ruim.

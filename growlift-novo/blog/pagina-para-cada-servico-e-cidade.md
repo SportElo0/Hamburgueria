@@ -16,10 +16,10 @@ Cada página de serviço pode ter:
 
 - para quem é e quando a pessoa precisa disso;
 - o que está incluído e o que não está;
-- o que você precisa saber antes de ir (modelo, tipo de parede, andar, foto do local);
+- [o que você precisa saber antes de ir](/blog/o-que-perguntar-antes-da-visita-tecnica) (modelo, tipo de parede, andar, foto do local);
 - quanto tempo costuma levar, com a sua experiência;
 - as dúvidas que você mais ouve sobre aquele serviço;
-- o botão para chamar.
+- o botão para chamar no WhatsApp, [com a mensagem já escrita](/ferramentas/link-e-qr-code).
 
 Se você não consegue preencher isso sem repetir a página vizinha, talvez os dois serviços sejam um só.
 
@@ -34,7 +34,7 @@ Agora, uma página de cidade com conteúdo próprio é outra coisa. Ela faz sent
 - dias da semana em que a equipe está naquela região;
 - condições diferentes de deslocamento.
 
-Não tem nada disso? Então liste as cidades que você atende na página principal e siga em frente. É honesto e suficiente.
+Não tem nada disso? Então liste as cidades que você atende na [página principal](/blog/site-de-assistencia-tecnica-o-que-colocar) e siga em frente. É honesto e suficiente.
 
 ## Como decidir em um minuto
 

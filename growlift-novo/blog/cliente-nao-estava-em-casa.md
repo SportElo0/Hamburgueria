@@ -9,6 +9,8 @@ Você atravessa a cidade, toca o interfone e nada. Liga, cai na caixa postal. Me
 
 ## As três mensagens
 
+Dá para [preencher e copiar as três](/ferramentas/mensagens-prontas#marcada) sem digitar tudo de novo.
+
 **1. Quando marca**
 
 > Marcado: [dia], entre [hora] e [hora], em [endereço]. Precisa ter um adulto em casa. Se mudar, me avisa até a véspera que a gente troca sem problema.
@@ -48,7 +50,7 @@ E use o bom senso. Quem sempre avisa e um dia teve um imprevisto merece um "tudo
 Anote por um mês por que cada visita se perdeu. Costuma cair em três grupos:
 
 - **Esqueceu:** falta a mensagem da véspera.
-- **Desistiu ou resolveu com outro:** o prazo ficou longo.
+- **Desistiu ou resolveu com outro:** o prazo ficou longo. Ajuda [organizar os dias por região](/blog/agenda-de-visitas-tecnicas).
 - **Achou que era outra hora:** o combinado não estava escrito.
 
 Cada um tem uma solução diferente. Sem anotar, tudo vira "cliente é assim mesmo".

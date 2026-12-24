@@ -42,4 +42,4 @@ Use para dizer o que você faz, onde atende e como a pessoa pede. Escreva para g
 
 ## Revise a cada estação
 
-Quem trabalha com climatização tem um perfil de verão e outro de inverno. Não precisa trocar a categoria toda hora. Mas vale conferir se os serviços da época estão na lista, se o horário mudou e se as fotos não são de três anos atrás.
+Quem trabalha com climatização tem um perfil de verão e outro de inverno. Não precisa trocar a categoria toda hora. Mas vale conferir se os serviços da época estão na lista, se o horário mudou e se as [fotos](/blog/fotos-para-o-perfil-do-google) não são de três anos atrás. O [teste do perfil](/ferramentas/teste-do-perfil-no-google) mostra, em doze pontos, o que mais falta.

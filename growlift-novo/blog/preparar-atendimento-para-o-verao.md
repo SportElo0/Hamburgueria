@@ -9,7 +9,7 @@ Quem trabalha com ar-condicionado conhece a cena: três dias de calor e chega em
 
 ## Duas ou três semanas antes
 
-**Chame quem já é cliente.** Quem autorizou receber mensagens pode ser lembrado da limpeza antes da correria. É bom para os dois: a pessoa pega um horário melhor e você enche os dias calmos.
+**Chame quem já é cliente.** Quem autorizou receber mensagens pode ser [lembrado da limpeza](/blog/lembrete-de-limpeza-de-ar-condicionado) antes da correria. É bom para os dois: a pessoa pega um horário melhor e você enche os dias calmos.
 
 **Decida quem vem primeiro.** Escreva o critério, para a equipe não decidir no grito. Um exemplo:
 
@@ -18,7 +18,7 @@ Quem trabalha com ar-condicionado conhece a cena: três dias de calor e chega em
 3. Cliente com serviço nosso na garantia.
 4. Os outros, por ordem de chegada.
 
-**Separe a agenda por região.** Segunda na zona norte, terça na praia, e assim por diante. Menos trânsito é mais visita.
+**[Separe a agenda por região](/blog/agenda-de-visitas-tecnicas).** Segunda na zona norte, terça na praia, e assim por diante. Menos trânsito é mais visita.
 
 **Confira o estoque do que mais sai.** Aparelho parado por falta de uma peça simples ocupa duas visitas.
 
@@ -47,4 +47,4 @@ Essa última parece perder venda. Na prática, é a que o cliente lembra no inve
 
 ## Depois do pico
 
-Tire uma hora para olhar o que aconteceu: quantos pedidos chegaram, quantos ficaram sem resposta, em que horário eles vinham. Esse papel é o melhor argumento para decidir se no próximo verão você precisa de mais um técnico, de alguém no atendimento ou de uma atendente de IA.
+Tire uma hora para olhar o que aconteceu: quantos pedidos chegaram, quantos ficaram sem resposta, em que horário eles vinham. Esse papel é o melhor argumento para decidir se no próximo verão você precisa de mais um técnico, de alguém no atendimento ou de uma [atendente de IA](/servicos/atendente-de-ia-no-whatsapp).

@@ -3,7 +3,7 @@ tipo: ramo
 nome: Empresas de ar-condicionado
 frase: Instalação, limpeza e conserto de ar-condicionado.
 titulo: Sistema para empresas de instalação e limpeza de ar-condicionado
-google: Sistema para empresa de ar-condicionado | Growlift
+google: Site e sistema para empresa de ar-condicionado | Growlift
 descricao: Site, atendente de IA no WhatsApp, retorno de ligação perdida, avaliação e lembrete de limpeza para empresas de instalação e manutenção de ar-condicionado.
 resumo: Você instala, a gente cuida do cliente. A Growlift monta o atendimento da sua empresa de ar-condicionado: do primeiro contato no WhatsApp ao lembrete da próxima limpeza.
 blog: aparecer-no-google-ar-condicionado, preparar-atendimento-para-o-verao, lembrete-de-limpeza-de-ar-condicionado
@@ -34,6 +34,12 @@ Você contrata só o que precisar.
 > **Atendente:** Depende do local, e eu te ajudo a descobrir. O aparelho já está comprado? Sabe me dizer o modelo?
 > **Cliente:** ja comprei, é de 12 mil btus, vai num apartamento
 > **Atendente:** Perfeito. Em que andar e em que bairro? Vou ver com a equipe o próximo horário de visita.
+
+## Para usar hoje, de graça
+
+- [Mensagens prontas de WhatsApp](/ferramentas/mensagens-prontas), para copiar já com o nome da sua empresa.
+- [Orçamento para o WhatsApp](/ferramentas/orcamento-pelo-whatsapp), com o total somado.
+- [Teste do perfil no Google](/ferramentas/teste-do-perfil-no-google), em doze pontos.
 
 ## Dúvidas comuns
 

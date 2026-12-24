@@ -19,8 +19,8 @@ São três coisas com nomes parecidos, e a confusão custa dinheiro: tem gente p
 É gratuito e feito para negócio pequeno. Além de conversar, você tem:
 
 - perfil com endereço, horário e site;
-- mensagem de saudação e de ausência;
-- respostas rápidas, que você chama digitando uma barra;
+- mensagem de saudação e de [ausência](/blog/mensagem-de-ausencia-whatsapp-modelos);
+- [respostas rápidas](/blog/respostas-rapidas-whatsapp-assistencia-tecnica), que você chama digitando uma barra;
 - etiquetas ou listas para separar as conversas;
 - catálogo de serviços.
 
@@ -28,7 +28,7 @@ São três coisas com nomes parecidos, e a confusão custa dinheiro: tem gente p
 
 ## 3. Plataforma oficial, a "API"
 
-Aqui não tem aplicativo. O seu número é ligado a um sistema, e é por ele que a equipe responde. É o que permite ter várias pessoas no mesmo número, guardar o histórico num lugar só e usar uma atendente de IA de forma permitida pela Meta.
+Aqui não tem aplicativo. O seu número é ligado a um sistema, e é por ele que a equipe responde. É o que permite ter várias pessoas no mesmo número, guardar o histórico num lugar só e usar uma [atendente de IA](/blog/atendente-de-ia-no-whatsapp-como-funciona) de forma permitida pela Meta.
 
 Algumas regras mudam:
 

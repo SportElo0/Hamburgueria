@@ -19,13 +19,13 @@ Quem vende IA costuma falar só do que ela faz. A lista do que ela **não** faz 
 
 **4. Não dar orientação de risco.** Cheiro de queimado, de gás ou faísca não é assunto para passo a passo no chat. Com cheiro de gás, a pessoa não acende nada nem mexe em interruptor ou tomada: abre as janelas, fecha o registro se for seguro, sai de casa e liga de fora para os Bombeiros (193). Com queimado ou faísca, desliga no disjuntor, só se der com segurança, e espera quem sabe.
 
-**5. Não chamar quem não autorizou.** Responder quem escreveu é atendimento. Escrever para quem nunca aceitou é propaganda sem permissão, e pode custar o número da empresa.
+**5. Não chamar quem não autorizou.** Responder quem escreveu é atendimento. Escrever para [quem nunca aceitou](/blog/reativar-clientes-antigos-whatsapp) é propaganda sem permissão, e pode custar o número da empresa.
 
 **6. Não pedir dado que não precisa.** Para marcar visita bastam nome, endereço, aparelho e contato. Documento, senha e número de cartão não entram na conversa.
 
 ## Perguntas para fazer a quem vende
 
-- Isso usa a plataforma oficial do WhatsApp?
+- Isso usa a [plataforma oficial do WhatsApp](/blog/whatsapp-business-ou-api-oficial)?
 - A conta e o número ficam no nome da minha empresa?
 - De onde ela tira as respostas? Como eu corrijo uma resposta errada?
 - O que acontece quando ela não sabe?
@@ -50,4 +50,4 @@ As respostas dizem se ela está pronta. É melhor achar o problema você do que 
 
 ## E continue lendo
 
-Na primeira semana, leia todas as conversas. Depois, algumas por semana. Você vai corrigir respostas e, de quebra, descobrir perguntas que o seu site deveria responder.
+Na primeira semana, leia todas as conversas. Depois, algumas por semana. Você vai corrigir respostas e, de quebra, descobrir perguntas que [o seu site](/blog/site-de-assistencia-tecnica-o-que-colocar) deveria responder.
