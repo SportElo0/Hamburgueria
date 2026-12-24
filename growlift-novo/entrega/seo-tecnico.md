@@ -92,3 +92,9 @@ Um texto do blog, uma página de serviço e duas ferramentas tiraram 100 em toda
 - **Sem `llms.txt`.** O Google diz que ignora esse arquivo.
 - **Sem página para cada cidade.** Páginas quase iguais trocando o nome da cidade vão contra as regras do Google.
 - **Sem estrelas nem avaliações na ficha**, porque ainda não há avaliações de clientes para mostrar.
+
+## Ligações da página inicial (24/12/2026)
+
+- A página inicial não tinha link para nenhum dos cinco serviços, nem para assistência técnica, Sobre ou Ferramentas. Agora cada uma das cinco partes tem um link discreto (`.leia-mais`) e o rodapé leva às páginas dos dois ramos do foco.
+- O rodapé da inicial e das quatro páginas por ramo antigas diz o que a Growlift é, com a mesma frase de `/sobre` e dos dados estruturados. Se a frase mudar, mudar nos três lugares.
+- Os dados da empresa ganharam o campo `image` (`img/og.jpg`).
