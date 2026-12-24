@@ -54,4 +54,4 @@ Ela pode ter nome e falar com naturalidade. Mas, se o cliente perguntar a sério
 
 ## Para quem faz sentido
 
-Para quem recebe pedido fora do horário, para quem atende com o celular no bolso e a mão ocupada e para quem repete as mesmas respostas o dia inteiro. Se você recebe três mensagens por dia e responde todas em cinco minutos, ainda não precisa disso.
+Para quem recebe pedido fora do horário, para quem atende com o celular no bolso e a mão ocupada e para quem repete as mesmas respostas o dia inteiro. Se você recebe três mensagens por dia e responde todas em cinco minutos, ainda não precisa disso. Se ficou na dúvida, veja [contratar uma empresa ou montar sozinho](/blog/contratar-ou-montar-atendente-de-ia).

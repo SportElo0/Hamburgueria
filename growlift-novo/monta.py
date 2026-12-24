@@ -37,7 +37,7 @@ shutil.copytree(aqui / 'ramos', saida, dirs_exist_ok=True)
 site = conteudo.SITE + '/'
 duvidas = re.findall(r'<details name="duvidas"><summary>(.*?)</summary><p>(.*?)</p></details>', pagina)
 descricao = html.unescape(re.search(r'<meta name="description" content="([^"]+)"', pagina)[1]); titulo = html.unescape(re.search(r'<title>(.*?)</title>', pagina)[1])
-org = {'@type': 'Organization', '@id': site + '#org', 'name': 'Growlift', 'legalName': '69.611.450 LUCAS CORREA ENNSER', 'taxID': '69.611.450/0001-17', 'url': site, 'logo': site + 'img/logo.png',
+org = {'@type': 'Organization', '@id': site + '#org', 'name': 'Growlift', 'legalName': '69.611.450 LUCAS CORREA ENNSER', 'taxID': '69.611.450/0001-17', 'url': site, 'logo': site + 'img/logo.png', 'image': site + 'img/og.jpg',
        'description': 'A Growlift é uma empresa de São Paulo que monta sites, atendentes de IA no WhatsApp e automações para empresas que atendem clientes pelo WhatsApp.', 'email': 'contato@growlift.com.br', 'telephone': '+55 11 94227-9336',
        'address': {'@type': 'PostalAddress', 'streetAddress': 'Rua Barão de Monte Mor, 55, Real Parque', 'addressLocality': 'São Paulo', 'addressRegion': 'SP', 'postalCode': '05687-010', 'addressCountry': 'BR'},
        'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer service', 'telephone': '+55 11 94227-9336', 'email': 'contato@growlift.com.br', 'availableLanguage': 'pt-BR', 'areaServed': 'BR'},
