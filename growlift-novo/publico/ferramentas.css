@@ -21,3 +21,4 @@
 @container (max-width: 860px) { .oficina { margin-top: 36px; border-radius: 36px; } }
 @container (max-width: 520px) { .oficina { padding: 24px 18px; gap: 32px; border-radius: 32px; } .pede { gap: 34px; } .linhas { gap: 18px 14px; } .linhas:not(.duas) { grid-template-columns: minmax(0, 1fr); } .ficha span { min-height: 44px; padding: 0 16px; font-size: 15px; } .fichas { gap: 8px; } .linha input { padding: 0 16px; } .saida { margin: 0 -2px; border-radius: 28px; } .peca { gap: 14px; } .botao { flex-basis: 100%; } }
 @media (prefers-reduced-motion: reduce) { .oficina * { transition: none !important; } }
+.dica-topo { margin: -8px 0 18px; }

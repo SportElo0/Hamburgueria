@@ -68,7 +68,7 @@ Um texto do blog, uma página de serviço e duas ferramentas tiraram 100 em toda
 - As cinco ferramentas: 100 verificações em celular e computador (contas, datas, valores com ponto e vírgula, texto copiado). O QR Code foi lido de volta por um leitor.
 - O mesmo site no motor do Safari (WebKit), em tela de celular e de computador: todas as páginas, a chave, o formulário e as ferramentas.
 - A página inicial foi comparada foto a foto com a de antes: só mudaram o rodapé e o tom do link "Ver mais dúvidas". O anel tem diferenças de compressão que não se veem.
-- Revisão legal automática das páginas e dos 30 textos: todos os pontos foram corrigidos, incluindo a orientação para cheiro de gás. As ferramentas usam as mesmas mensagens, mas foram feitas depois e ainda passam por ela antes de publicar. Ela não substitui um advogado.
+- Revisão legal automática das páginas e dos 30 textos: todos os pontos foram corrigidos, incluindo a orientação para cheiro de gás. As ferramentas, as quatro páginas antigas e a privacidade passaram por ela no mesmo dia. Ela não substitui um advogado.
 
 ## O que não foi testado
 

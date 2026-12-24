@@ -6,7 +6,7 @@ frase: Preencha mão de obra e peças. O total e o texto saem prontos.
 titulo: Monte o orçamento e mande pelo WhatsApp
 google: Montar orçamento de serviço para o WhatsApp, grátis
 descricao: Preencha mão de obra, peças, pagamento e datas. A ferramenta soma, avisa o que falta e monta o texto do orçamento para você mandar pelo WhatsApp.
-resumo: Preencha, confira o total e copie. A ferramenta avisa quando falta algo que a lei pede no orçamento.
+resumo: Preencha, confira o total e copie. Liste também os materiais que vai usar: a lei pede no orçamento.
 blog: orcamento-pelo-whatsapp-modelo, cliente-nao-respondeu-o-orcamento, cliente-pergunta-quanto-custa-no-whatsapp
 ---
 ## O que não pode faltar

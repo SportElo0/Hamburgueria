@@ -17,7 +17,7 @@
 | Receber meu plano grátis | Pedir diagnóstico grátis |
 | Você recebe no WhatsApp o diagnóstico e o plano para o seu negócio. | Você recebe no WhatsApp o diagnóstico do seu negócio. |
 | O diagnóstico e o plano são grátis e sem compromisso. | O diagnóstico é grátis e sem compromisso. |
-| Depende do que o seu negócio precisa. Por isso não tem tabela fixa: o preço vem no plano, por escrito, depois do diagnóstico, e só começa se você aprovar. | Depende do que o seu negócio precisa. Por isso não tem tabela fixa: o valor é mensal, por serviço, falado na conversa do diagnóstico, e nada começa sem o seu ok. |
+| Depende do que o seu negócio precisa. Por isso não tem tabela fixa: o preço vem no plano, por escrito, depois do diagnóstico, e só começa se você aprovar. | Depende do que o seu negócio precisa. Por isso não tem tabela fixa: o valor é mensal, por serviço, falado na conversa do diagnóstico. Antes de começar, ele vem na proposta e no contrato, e nada começa sem o seu ok. |
 | Se fizer parte do plano, sim | Se fizer parte do que você contratar, sim |
 | A gente mostra a estimativa no plano. | A gente mostra a estimativa antes de começar. |
 | A Growlift cobra o valor combinado no plano | A Growlift cobra o valor combinado |

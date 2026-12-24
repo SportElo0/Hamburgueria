@@ -18,4 +18,4 @@ O desenho aprovado tela por tela em 23/12/2026: “Fechado, mas atendendo.”, a
 
 **Para publicar:** a pasta `pronto/` inteira entra no lugar da pasta `growlift/`; o passo a passo está em `entrega/dia-de-publicar.md`. `/clinicas`, `/restaurantes`, `/imobiliarias` e `/outros` continuam existindo. `/diagnostico.html` e `/en/...` abrem a página nova com redirecionamento temporário, para dar para voltar atrás. Guardar antes a versão que está no ar (branch `growlift-no-ar`).
 
-**Falta antes de publicar:** o ok do Lucas e do Antônio para publicar; a marcação de teste com convite de verdade; trocar os textos do chat no painel (`textos-do-chat.md`); um teste em um iPhone de verdade; e a revisão legal e de segurança das cinco ferramentas.
+**Falta antes de publicar:** o ok do Lucas e do Antônio para publicar; a marcação de teste com convite de verdade; trocar os textos do chat no painel (`textos-do-chat.md`); e um teste em um iPhone de verdade.

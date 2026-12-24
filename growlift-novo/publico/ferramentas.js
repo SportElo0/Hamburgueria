@@ -63,7 +63,7 @@
         var p = valor(v('perdidos')), k = valor(v('fecham')), r = valor(v('valor')), ok = ![p, k, r].some(isNaN) && k <= 10;
         $('#copiar').disabled = !ok; if (!ok) { $('#numero').textContent = '?'; $('#texto').textContent = k > 10 ? 'Na segunda pergunta, use um número de 0 a 10.' : 'Preencha os três números para ver a conta.'; return; }
         var mes = p * k / 10 * 4.3, num = function (n) { return n.toLocaleString('pt-BR', { maximumFractionDigits: 1 }); };
-        $('#numero').textContent = reais(Math.round(mes * r)).replace(/,00$/, ''); $('#texto').textContent = num(p) + (p === 1 ? ' pedido' : ' pedidos') + ' por semana sem resposta, com ' + num(k) + ' de cada 10 fechando, a ' + reais(r) + ' cada: cerca de ' + num(mes) + (mes < 2 ? ' serviço' : ' serviços') + ' por mês, ou ' + reais(Math.round(mes * r)).replace(/,00$/, '') + '. É uma estimativa, não uma promessa.';
+        $('#numero').textContent = reais(Math.round(mes * r)).replace(/,00$/, ''); $('#texto').textContent = num(p) + (p === 1 ? ' pedido' : ' pedidos') + ' por semana sem resposta, com ' + num(k) + ' de cada 10 fechando, a ' + reais(r) + ' cada: cerca de ' + num(mes) + (mes < 2 ? ' serviço' : ' serviços') + ' por mês, ou ' + reais(Math.round(mes * r)).replace(/,00$/, '') + '. Vale se eles fechassem como os que você responde. É uma estimativa, não uma promessa.';
       };
     },
     perfil: function () {

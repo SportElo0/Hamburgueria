@@ -9,7 +9,8 @@ Só começa depois do ok do Lucas e do Antônio.
 - [ ] Textos do chat trocados no painel (`textos-do-chat.md`).
 - [ ] Site testado em um iPhone de verdade.
 - [ ] `NO_AR` em `monta.py` com a data do dia, e `python3 monta.py https://growlift-sistema.vercel.app` e `python3 confere.py` rodados de novo.
-- [ ] Revisão de segurança rodada. A legal das páginas e do blog já foi feita, em 24/12; falta rodar nas cinco ferramentas.
+- [x] Revisões de segurança e legal rodadas em 24/12. O que elas pediram para corrigir antes de publicar foi corrigido.
+- [ ] Depois: baixar o limite de reuniões marcadas por pessoa no sistema (`comercial/src/server/reunioes.ts`), para um robô não lotar a agenda.
 - [ ] Cópia do site atual guardada (branch `growlift-no-ar`).
 
 ## Publicar
