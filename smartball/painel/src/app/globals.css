@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* SmartBall AI: grass green, lime ball. Component classes copied from the Growlift panel. */
+@theme {
+  --color-ink: #14211a;
+  --color-ink-soft: #3f4f45;
+  --color-ink-mute: #5f6d64;
+  --color-paper: #f4f2ea;
+  --color-card: #ffffff;
+  --color-line: #dcdccf;
+  --color-accent: #285d37;
+  --color-accent-soft: #eef5d2;
+  --color-accent-deep: #1c4427;
+  --color-lima: #d4ef3f;
+  --color-ok: #15803d;
+  --color-warn: #b45309;
+  --color-bad: #c81e1e;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  a, button, summary, label, [role="button"] { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+}
+
+@utility field { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-[15px] outline-none focus:border-accent; }
+@utility label { @apply mb-1 block text-[13px] font-semibold text-ink-soft; }
+@utility btn { @apply inline-flex min-h-10 cursor-pointer items-center justify-center gap-2 rounded-lg px-4 text-sm font-semibold transition-[color,background-color,border-color,transform] duration-150 select-none active:scale-[.97] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100; }
+@utility btn-primary { @apply btn bg-accent text-white hover:bg-accent-deep; }
+@utility btn-ghost { @apply btn border border-line bg-white text-ink hover:border-accent hover:text-accent; }
+@utility card { @apply rounded-xl border border-line bg-card; }

@@ -1,0 +1,1437 @@
+[
+ {
+  "id": "T01",
+  "dia": "Seg 14/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Roger Federer",
+  "problema": "Rival pancador que joga melhor quanto mais forte você bate",
+  "ref": "Federer #4 · p. 9–10",
+  "objetivo": "Ensinar a decisão: tirar o ritmo com slice baixo",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Seu rival joga melhor quanto mais forte você bate?",
+    "Federer tinha uma saída: bola baixa e mais lenta. O pancador precisa levantar a bola ou andar para a frente."
+   ],
+   [
+    "Contra pancador, Federer não trocava pancada.",
+    "Ele cortava a bola: slice baixo, com margem, para o rival ter que levantar a bola ou andar para a frente."
+   ],
+   [
+    "O slice que tirou o Isner do conforto.",
+    "Final de Miami 2019: Federer usou slice para quebrar o ritmo do Isner e puxá-lo para a frente. [reabrir fonte ATP]"
+   ],
+   [
+    "Pare de alimentar o ritmo dele.",
+    "Bola baixa com margem, sem tentar drop shot. O objetivo é fazer ele caminhar para dentro e bater de baixo para cima."
+   ],
+   [
+    "1 golpe contra o pancador da academia.",
+    "Slice baixo no meio da quadra. Ele não consegue usar a sua força e precisa gerar a própria."
+   ]
+  ],
+  "escolha": 2,
+  "porque": "Junta o nome que atrai (Federer) com o problema de clube (pancador). O slide 2 já entrega a jogada inteira.",
+  "desenho": "Quadra de grama vista de cima: bola lima em slice baixo e curto, trajetória tracejada rente à rede; rival recuado.",
+  "cta": "Comente TATICA (ativar só depois do ManyChat aprovado) · alternativa: salvar",
+  "oferta": "Trilha Tática do playbook (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 9–10 (Fonte 4 do capítulo: ATP, Federer x Isner, Miami 2019)",
+  "piloto": "Tática"
+ },
+ {
+  "id": "H1",
+  "dia": "Seg 14/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Reportagem",
+  "jogador": "Federer x Djokovic",
+  "problema": "Match point no próprio saque e devolução cruzada vencedora",
+  "ref": "US Open 2011, semifinal",
+  "objetivo": "Contar a história e mostrar a devolução cedo; levar a quem joga junto",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "5–3, 40–15. Dois match points no saque.",
+    "Federer sacou aberto no forehand do Djokovic. A devolução cruzada voltou vencedora. Federer não ganhou mais nenhum game."
+   ],
+   [
+    "A devolução que virou o US Open 2011.",
+    "Djokovic contou depois que esperava o saque aberto. Devolveu cruzado, vencedor. Foi o primeiro de dois match points salvos."
+   ],
+   [
+    "Federer estava a 1 ponto da final.",
+    "Quinto set, 5–3 e 40–15 no saque dele. Djokovic devolveu cruzado, vencedor, e ganhou os 4 games seguintes."
+   ],
+   [
+    "Ele sabia onde viria o saque.",
+    "Djokovic disse que esperava o saque aberto no 40–15. Devolveu cruzado. Federer perdeu os 4 games seguintes."
+   ],
+   [
+    "Dois match points. Nenhum convertido.",
+    "US Open 2011: no 40–15, devolução cruzada vencedora do Djokovic. No 40–30, um forehand do Federer bateu na fita e o ponto foi do Djokovic."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Placar na capa (regra de virada) e a devolução cruzada aparece logo no slide 2, como o briefing pede.",
+  "desenho": "Placar grande 5–3 · 40–15 sobre quadra rápida; seta tracejada da devolução cruzada. Rótulo: reconstituição.",
+  "cta": "Envie para quem joga com você",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "tennis365.com/tennis-news/novak-djokovic-reveals-key-iconic-2011-us-open-return-roger-federer · si.com/tennis/2011/09/11/bold-play-pays-off-for-djokovic-in-comeback · AP (washingtontimes.com, 10/9/2011)",
+  "piloto": ""
+ },
+ {
+  "id": "E1",
+  "dia": "Seg 14/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Daniil Medvedev",
+  "problema": "Saque forte: você bloqueia curto e começa o ponto correndo",
+  "ref": "Medvedev #1 · p. 224–225",
+  "objetivo": "Exercício completo para salvar; mede antes e depois",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "Saque forte demais? Teste 2 passos para trás.",
+    "10 saques. Devolva de 1–2 passos atrás, com movimento de rally. Alvo: fundo, no meio. Meta: 6 de 10."
+   ],
+   [
+    "Medvedev devolvia longe da linha. Teste em 10 saques.",
+    "A distância dá tempo para a bola perder velocidade. Recue 1–2 passos e conte quantas passam da linha de saque."
+   ],
+   [
+    "O exercício para quem bloqueia curto.",
+    "Se toda devolução cai curta, falta tempo. Recue até respirar e mire profundidade antes de direção."
+   ],
+   [
+    "6 de 10: a meta da devolução.",
+    "Contra saque forte, conte só o que importa: devolução que passa da linha de saque. Comece buscando 6 de 10."
+   ],
+   [
+    "Treino de 10 minutos para a devolução.",
+    "Bloco 1: 10 saques na sua posição normal. Bloco 2: 10 saques 2 passos atrás. Compare quantas foram fundas."
+   ]
+  ],
+  "escolha": 5,
+  "porque": "O slide 2 já é o exercício e compara antes e depois: ensina a medir a evolução, que é a promessa da marca.",
+  "desenho": "Régua horizontal atrás da linha de base (posição normal × 2 passos); retângulo-alvo fundo no meio; contador 0/10.",
+  "cta": "Salve para o próximo treino",
+  "oferta": "Trilha Devolução (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 224–225. Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": "Exercício"
+ },
+ {
+  "id": "T02",
+  "dia": "Seg 14/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Rafael Nadal",
+  "problema": "Achou o backhand fraco, mas muda de direção cedo demais",
+  "ref": "Nadal #1 · p. 20–21",
+  "objetivo": "Ensinar a repetir a bola que incomoda antes de mudar",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "O backhand dele sofre com bola alta. E agora?",
+    "Não mude de direção na primeira bola boa. Repita a bola alta até a resposta vir curta. Aí ataque o outro lado."
+   ],
+   [
+    "Nadal não mudava de direção na primeira bola boa.",
+    "Ele repetia forehand alto e pesado no backhand do rival até a resposta vir curta. Só então atacava o espaço."
+   ],
+   [
+    "Achou o ponto fraco? Não fuja dele cedo.",
+    "O erro comum: uma bola boa no backhand e já muda a direção. O ponto volta para o neutro."
+   ],
+   [
+    "Perto de 3.200 rpm: o forehand que castigava backhands.",
+    "É a média que a ATP cita para Nadal. A lição para você não é o giro: é repetir a altura que incomoda. [reabrir fonte ATP]"
+   ],
+   [
+    "Quantas vezes você repete a jogada que funciona?",
+    "Regra do Nadal adaptada: se a bola ainda incomoda, repita antes de mudar. Mude só quando vier a resposta curta."
+   ]
+  ],
+  "escolha": 2,
+  "porque": "Decisão específica de um jogador conhecido; o slide 2 entrega a sequência em duas etapas.",
+  "desenho": "Saibro: três trajetórias tracejadas altas e cruzadas no backhand do rival; seta final para o lado aberto.",
+  "cta": "Salve · alternativa: comente TATICA",
+  "oferta": "Trilha Tática (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 20–21 (ATP: Nadal Retirement Longform; ATP: Nadal x Thiem, Madri 2017)",
+  "piloto": ""
+ },
+ {
+  "id": "D1",
+  "dia": "Seg 14/12",
+  "ordem": 5,
+  "cat": "Dificuldade do amador",
+  "origem": "Playbook (mapa de capítulo)",
+  "jogador": "Geral",
+  "problema": "Objeção: “isso é coisa de profissional, não serve para mim”",
+  "ref": "Bloco “NÃO COPIE A TÉCNICA” · ex.: p. 240",
+  "objetivo": "Responder a objeção com honestidade e mostrar o método",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "“Isso é coisa de profissional.” Em parte, é.",
+    "A técnica do Federer você não copia. A decisão, sim: direção, posição, margem e hora de acelerar."
+   ],
+   [
+    "Não copie o golpe. Copie a decisão.",
+    "O slice do Federer não precisa ser bonito. Precisa ser baixo e no momento certo: quando o rival gosta de ritmo."
+   ],
+   [
+    "Você não tem o saque do Sampras. E daí?",
+    "Você não precisa da velocidade dele. Precisa do alvo: saque no corpo tira o ângulo de quem devolve."
+   ],
+   [
+    "O que dá para copiar dos profissionais?",
+    "Quatro coisas: direção, posição, margem e momento de acelerar. Nada disso exige técnica de circuito."
+   ],
+   [
+    "Tênis de clube não é tênis de TV.",
+    "Por isso cada jogada vem adaptada: um passo à frente em vez do SABR, slice com margem em vez de drop."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Concorda em parte com a objeção antes de responder: gera confiança. O slide 2 dá a regra que vale para todo o conteúdo.",
+  "desenho": "Duas colunas: “técnica” (riscada) × “decisão” (4 ícones: seta, pés, margem, relógio). Sem foto de atleta.",
+  "cta": "Comente qual jogada de profissional você quer adaptada",
+  "oferta": "Playbook (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf: bloco “IDEIA-MÃE / NÃO COPIE A TÉCNICA” nos mapas de capítulo (ex.: p. 240); adaptações em p. 3 e p. 56",
+  "piloto": "Objeção do amador"
+ },
+ {
+  "id": "T03",
+  "dia": "Ter 15/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Novak Djokovic",
+  "problema": "Contra saque forte, erra a devolução “bonita”",
+  "ref": "Djokovic #2 · p. 39–40",
+  "objetivo": "Ensinar a reduzir a missão da devolução",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "Saque pesado? Esqueça a devolução bonita.",
+    "Missão da primeira bola: voltar funda, numa zona grande. Se ela entra, o ponto recomeça."
+   ],
+   [
+    "50,3%: o número do Djokovic na devolução.",
+    "Dados ATP de 2022: único top 10 a ganhar mais da metade dos pontos contra 1º saque quando a devolução entrava. [reabrir fonte ATP]"
+   ],
+   [
+    "O cara da academia saca pesado? Faça isto.",
+    "Encurte o movimento, mire fundo no meio e volte para o centro. Não tente winner na devolução."
+   ],
+   [
+    "Pare de tentar ganhar o ponto na devolução.",
+    "Contra 1º saque forte, a devolução só precisa entrar funda. Aí quem perde a vantagem é o sacador."
+   ],
+   [
+    "Você perde o ponto antes do rally começar?",
+    "Contra saque forte, devolva com gesto curto, zona grande e profundidade. Primeiro o ponto começa; depois você joga."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Situação que todo jogador de clube reconhece; o slide 2 troca a meta (entrar funda) sem prometer resultado.",
+  "desenho": "Quadra rápida: zona-alvo grande e funda no meio; devolução com trajetória tracejada; ícone de gesto curto.",
+  "cta": "Comente DEVOLUCAO",
+  "oferta": "Trilha Devolução (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 39–40",
+  "piloto": ""
+ },
+ {
+  "id": "H2",
+  "dia": "Ter 15/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Reportagem",
+  "jogador": "Gustavo Kuerten x Michael Russell",
+  "problema": "Match point contra antes do coração no saibro",
+  "ref": "Roland-Garros 2001, oitavas (4ª rodada)",
+  "objetivo": "Emocionar e ser enviado; lembrar que o ponto grande se joga",
+  "palavra": "",
+  "hooks": [
+   [
+    "A 1 ponto de cair em Roland-Garros.",
+    "2001, oitavas: Guga perdia por 2 sets a 0 para o 122º do mundo. Russell sacava para a partida. Match point."
+   ],
+   [
+    "O match point antes do coração.",
+    "Antes de desenhar o coração no saibro, Guga salvou um match point com um forehand na linha, no fim de uma troca de 26 golpes."
+   ],
+   [
+    "26 golpes para não perder.",
+    "Russell sacava para a partida. Guga aguentou a troca e salvou o match point com um forehand que pegou a linha."
+   ],
+   [
+    "O coração do Guga quase não existiu.",
+    "Ele perdia por 2 sets a 0 e enfrentou match point contra o 122º do ranking. Virou: 3-6, 4-6, 7-6, 6-3, 6-1."
+   ],
+   [
+    "Por que Guga desenhou um coração no saibro.",
+    "Para agradecer ao público depois de virar um jogo de 2 sets a 0 — com match point salvo no caminho."
+   ]
+  ],
+  "escolha": 2,
+  "porque": "Usa a imagem que todo brasileiro lembra (o coração) e revela no slide 2 o que pouca gente sabe (o match point).",
+  "desenho": "Saibro com coração desenhado (ilustração própria, sem foto) e placar 2 sets a 0. Ponto em reconstituição rotulada.",
+  "cta": "Envie para quem lembra desse jogo",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "tennismajors.com/toto-news/june-3-2001-the-day-gustavo-kuerten-saved-match-point-and-gave-his-heart-to-roland-garros-261746.html · ESPN 3/6/2001",
+  "piloto": "História"
+ },
+ {
+  "id": "E2",
+  "dia": "Ter 15/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Alexander Zverev",
+  "problema": "Depois de errar o 1º saque, a rotina muda e vem dupla falta",
+  "ref": "Zverev #3 · p. 245–246",
+  "objetivo": "Exercício de 2º saque com rotina fixa e placar",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "Errou o 1º saque. E a rotina?",
+    "Comece uma rotina nova, igual à do treino. Exercício: 20 segundos saques, mesma rotina, alvo na metade de trás da caixa."
+   ],
+   [
+    "20 segundos saques, 1 rotina.",
+    "Mesmo número de quiques, mesma respiração, mesmo lançamento. Conte quantos entraram e quantos caíram no fundo da caixa."
+   ],
+   [
+    "Zverev consertou o 2º saque pela rotina.",
+    "Ele disse à ATP que mudar o lançamento e ganhar consistência foi o fator nº 1. Você não muda técnica: repete a referência. [reabrir fonte ATP]"
+   ],
+   [
+    "Dupla falta no ponto importante?",
+    "Treine o 2º saque já no placar: 20 saques começando em 30–40. Meta inicial: 16 dentro."
+   ],
+   [
+    "2º saque não é empurrar a bola.",
+    "Alvo: corpo ou metade de trás da caixa. 20 bolas, conte os acertos. O objetivo é repetir, não acelerar."
+   ]
+  ],
+  "escolha": 4,
+  "porque": "Dor muito comum, com placar e meta medível no slide 2.",
+  "desenho": "Caixa de saque com metade de trás destacada; placar 30–40; contador 0/20.",
+  "cta": "Salve · alternativa: comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 245–246. Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T04",
+  "dia": "Ter 15/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Pete Sampras",
+  "problema": "O devolvedor está lendo seu saque aberto e no T",
+  "ref": "Sampras #2 · p. 56–57",
+  "objetivo": "Ensinar o saque no corpo como alvo real",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "Ele está lendo seu saque aberto e no T?",
+    "Saque no corpo. Sem espaço para abrir o braço, ele perde o ângulo. Espere a devolução central e ataque o espaço."
+   ],
+   [
+    "Sampras sacava no corpo do Agassi. Por quê?",
+    "Agassi era um dos maiores devolvedores. Sampras contou à ATP que mirou o corpo em Wimbledon 1999 para tirar o ângulo dele. [reabrir fonte ATP]"
+   ],
+   [
+    "O melhor alvo do saque pode ser o corpo.",
+    "Quando o rival gosta de espaço, tire o espaço. Corpo = menos ângulo para ele e bola mais central para você."
+   ],
+   [
+    "3 alvos de saque. Qual você esquece?",
+    "Aberto, T e corpo. Quem só usa os dois primeiros deixa o devolvedor adivinhar entre dois."
+   ],
+   [
+    "Devolvedor bom? Não mire a linha.",
+    "Mire nele. O saque no corpo apaga o ângulo da devolução. Depois, ataque o lado que sobrou."
+   ]
+  ],
+  "escolha": 4,
+  "porque": "Mapa de alvos é visualmente específico na miniatura; o slide 2 responde a pergunta sem depender de fonte a reabrir.",
+  "desenho": "Caixa de saque com 3 alvos numerados (aberto, corpo, T); o do corpo em lima.",
+  "cta": "Comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 56–57",
+  "piloto": ""
+ },
+ {
+  "id": "R1",
+  "dia": "Ter 15/12",
+  "ordem": 5,
+  "cat": "Desafio / robô",
+  "origem": "Treino",
+  "jogador": "SmartBall AI",
+  "problema": "Treinar com alvo e contagem, inclusive sem parceiro",
+  "ref": "Desafio 50 bolas",
+  "objetivo": "Dar um desafio útil e, só no fim, medir interesse pelo piloto do robô",
+  "palavra": "ROBO",
+  "hooks": [
+   [
+    "Desafio: 50 backhands cruzados. Quantos fundos?",
+    "Conte só os que passam da linha de saque. Anote o número. Daqui a 4 semanas, repita e compare."
+   ],
+   [
+    "Quantas de 50 bolas você coloca no alvo?",
+    "Alvo: faixa entre a linha de saque e a de fundo, no lado cruzado. Sem parceiro? Paredão também vale."
+   ],
+   [
+    "Seu backhand em um número.",
+    "50 bolas, 1 alvo, 1 contagem. É assim que se mede evolução de verdade."
+   ],
+   [
+    "Treinar sozinho, com alvo e contagem.",
+    "É o que queremos testar com um robô lançador em SP. Antes disso: faça o desafio com parceiro e anote."
+   ],
+   [
+    "50 bolas sem parceiro? Estamos testando isso.",
+    "Um robô lançador por hora, em quadra parceira. Ainda não está em quadra: estamos montando o piloto."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Entrega valor primeiro (o desafio) e deixa o robô só para o último slide, sem dizer que ele já existe.",
+  "desenho": "Quadra com faixa-alvo lima no lado cruzado; contador grande 0/50.",
+  "cta": "Último slide: “Quer treinar assim com robô quando o piloto abrir? Comente ROBO.”",
+  "oferta": "Lista de interesse do piloto do robô (link com origem)",
+  "fonte": "Exercício próprio SmartBall (sem fonte externa). Piloto do robô: hipótese, sem local definido",
+  "piloto": "Robô"
+ },
+ {
+  "id": "T05",
+  "dia": "Qua 16/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Björn Borg",
+  "problema": "Rally longo contra quem corre em tudo; você arrisca primeiro",
+  "ref": "Borg #3 · p. 92–93",
+  "objetivo": "Ensinar paciência ativa: altura e profundidade",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Passou de 8 bolas e ninguém mata o ponto?",
+    "Não seja você a arriscar primeiro. Suba a margem, fique numa diagonal e faça ele bater mais uma."
+   ],
+   [
+    "Borg e Vilas: um rally de 88 golpes.",
+    "Roland-Garros registra essa troca de 1978. A lição do Borg: rally longo pode ser pressão, não passividade. [reabrir fonte RG]"
+   ],
+   [
+    "Contra o cara que corre em tudo.",
+    "Altura e profundidade na mesma diagonal. Você só muda quando vier uma bola curta clara."
+   ],
+   [
+    "Longo não é passivo.",
+    "É mais uma bola boa. Repetir altura e profundidade obriga o rival a bater de novo uma bola difícil."
+   ],
+   [
+    "A regra das 8 bolas.",
+    "Depois de 8 bolas sem ninguém fora de posição: diagonal segura, altura e profundidade. Ataque só com gatilho."
+   ]
+  ],
+  "escolha": 3,
+  "porque": "Todo clube tem “o cara que corre em tudo”; o slide 2 dá a regra simples de quando mudar.",
+  "desenho": "Saibro: uma diagonal com várias trajetórias altas sobrepostas; contador “8+”.",
+  "cta": "Salve · alternativa: comente TATICA",
+  "oferta": "Trilha Consistência (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 92–93",
+  "piloto": ""
+ },
+ {
+  "id": "H3",
+  "dia": "Qua 16/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Reportagem",
+  "jogador": "Thomaz Bellucci x Roger Federer",
+  "problema": "A estreia de Federer no Brasil (exibição)",
+  "ref": "Exibição, Ginásio do Ibirapuera, 6/12/2012",
+  "objetivo": "Curiosidade brasileira; ser enviado",
+  "palavra": "",
+  "hooks": [
+   [
+    "A estreia do Federer no Brasil terminou assim.",
+    "Bellucci 7–5, 3–6, 6–4. Exibição no Ibirapuera, 6/12/2012. Federer era o nº 2 do mundo; Bellucci, o 33º."
+   ],
+   [
+    "Um canhoto brasileiro venceu o Federer em SP.",
+    "Exibição de 2012 no Ibirapuera. Federer quebrou cedo no 3º set; Bellucci devolveu a quebra e fechou no 10º game."
+   ],
+   [
+    "Federer x Bellucci, 2012: você lembra?",
+    "Primeira vez do Federer no Brasil. Ginásio cheio, e o brasileiro venceu por 2 sets a 1. Era exibição."
+   ],
+   [
+    "O dia em que o Ibirapuera viu Federer perder.",
+    "Exibição de 2012: Bellucci 7–5, 3–6, 6–4. Foi o primeiro jogo do Federer no Brasil."
+   ],
+   [
+    "Nº 33 vence o nº 2. Em São Paulo.",
+    "Exibição, dezembro de 2012. Bellucci devolveu a quebra no 3º set e fechou 6–4 no 10º game."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Curiosidade forte e o slide 2 já deixa claro que foi exibição (sem enganar).",
+  "desenho": "Placar 7–5 · 3–6 · 6–4 em quadra rápida coberta; selo “EXIBIÇÃO”.",
+  "cta": "Envie para quem estava lá",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "business-standard.com (IANS, 7/12/2012) · si.com/tennis/2012/12/07/daily-bagel-roger-federer · jornaldebrasilia.com.br (10/12/2012). Pendente: o “erro no site de Federer” citado no briefing não foi encontrado — pedir o link",
+  "piloto": ""
+ },
+ {
+  "id": "E3",
+  "dia": "Qua 16/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Juan Martín del Potro",
+  "problema": "Rival manda tudo no seu backhand menos confiável",
+  "ref": "Del Potro #3 · p. 160–161",
+  "objetivo": "Exercício de slice de reconstrução",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Backhand travado hoje? Use a bola-ponte.",
+    "Slice cruzado baixo para comprar tempo. Treino: 10 bolas no backhand, alvo depois da linha de saque. Meta: 7."
+   ],
+   [
+    "O slice que Del Potro usou para voltar a jogar.",
+    "Depois das cirurgias no punho, ele protegia o backhand com slice e esperava a bola do forehand. Sua versão: 10 slices fundos. [reabrir fonte ATP]"
+   ],
+   [
+    "Compre tempo, não risco.",
+    "Bola difícil no backhand? Slice baixo e fundo, volte ao centro. 10 repetições: conte quantas passaram da linha de saque."
+   ],
+   [
+    "Slice flutuando = convite para ataque.",
+    "Treino de 10 bolas: slice que passa baixo da rede e cai depois da linha de saque. Conte as que flutuam."
+   ],
+   [
+    "Rival manda tudo no seu backhand?",
+    "Não tente provar que acelera. Responda com slice baixo e fundo até vir a bola do forehand. 10 bolas, meta 7."
+   ]
+  ],
+  "escolha": 5,
+  "porque": "Situação identificável e o exercício completo já no slide 2.",
+  "desenho": "Quadra rápida: trajetória baixa rente à rede; faixa-alvo depois da linha de saque; contador 0/10.",
+  "cta": "Salve para o próximo treino",
+  "oferta": "Trilha Consistência (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 160–161 (capítulo sem acentos no PDF; revisar texto). Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T06",
+  "dia": "Qua 16/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "John McEnroe",
+  "problema": "Entra com plano pronto e joga contra um rival imaginário",
+  "ref": "McEnroe #4 · p. 111–112",
+  "objetivo": "Rotina de leitura do rival nos 3 primeiros games",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Os 3 primeiros games servem para isto.",
+    "Game 1: como ele devolve. Game 2: onde quebra no fundo. Game 3: o que faz sob pressão. Depois escolha sua jogada."
+   ],
+   [
+    "O técnico do McEnroe dava 3 games de prazo.",
+    "Antonio Palafox disse à ATP: depois de 3 games, McEnroe tinha que saber como o rival jogava. [reabrir fonte ATP]"
+   ],
+   [
+    "Você joga contra o rival ou contra o que imagina?",
+    "Plano pronto antes do jogo é palpite. Use 3 games para ver o que ele realmente faz."
+   ],
+   [
+    "3 perguntas antes do 3º game acabar.",
+    "Onde ele devolve? Onde ele quebra? O que faz sob pressão? A resposta escolhe sua jogada."
+   ],
+   [
+    "Pare de jogar contra a fama do rival.",
+    "Observe 3 games com jogadas seguras. Depois repita o que está funcionando contra ele hoje."
+   ]
+  ],
+  "escolha": 4,
+  "porque": "Checklist curto que a pessoa salva e usa no próximo jogo.",
+  "desenho": "Placar “3º game” e três cartões numerados com as perguntas.",
+  "cta": "Salve antes do próximo jogo",
+  "oferta": "Trilha Tática (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 111–112",
+  "piloto": ""
+ },
+ {
+  "id": "D2",
+  "dia": "Qua 16/12",
+  "ordem": 5,
+  "cat": "Dificuldade do amador",
+  "origem": "Playbook (páginas de pressão)",
+  "jogador": "Geral (exemplo: Federer)",
+  "problema": "Trava no ponto importante e muda o plano",
+  "ref": "Ponto grande · p. 13 (e Kyrgios #5 · p. 283–284)",
+  "objetivo": "Dar um roteiro curto para 30–40",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "30–40 e você muda tudo?",
+    "Erro comum: no ponto grande, trocar o plano que estava funcionando. Federer, sob pressão em 2019, manteve saque e rede. [reabrir fonte ATP]"
+   ],
+   [
+    "Ponto grande não troca o plano.",
+    "Se a jogada funcionou no jogo, execute de novo em alvo grande. Pressão não é hora de inventar linha."
+   ],
+   [
+    "Por que você trava no break point?",
+    "Muitas vezes porque decide durante o ponto. Escolha antes: alvo conhecido e próxima bola. O resto é execução."
+   ],
+   [
+    "Federer salvou 2 break points indo à rede.",
+    "Wimbledon 2019 x Nadal: com smash e voleio de backhand, mantendo o plano que já funcionava. [reabrir fonte ATP]"
+   ],
+   [
+    "O que fazer no 30–40, em 3 passos.",
+    "1) Veja se o rival continua no mesmo padrão. 2) Escolha a direção que já funcionou. 3) Primeira bola em alvo grande."
+   ]
+  ],
+  "escolha": 5,
+  "porque": "Placar na capa e três passos práticos tirados da página “Copie isto”; fácil de salvar.",
+  "desenho": "Placar 30–40 grande; três passos numerados com ícones.",
+  "cta": "Salve · pergunta: “em qual placar você trava?”",
+  "oferta": "Playbook (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 13 (ATP: Federer x Nadal, Wimbledon 2019) e p. 283–284",
+  "piloto": ""
+ },
+ {
+  "id": "T07",
+  "dia": "Qui 17/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Andy Murray",
+  "problema": "Rival subiu à rede: lob ou passada?",
+  "ref": "Murray #3 · p. 126–127",
+  "objetivo": "Ensinar a ordem: passada primeiro, lob depois",
+  "palavra": "VOLEIO",
+  "hooks": [
+   [
+    "Ele subiu à rede. Lob ou passada?",
+    "Os dois, nessa ordem. Uma ou duas passadas firmes fazem ele fechar a rede. Aí o lob passa por cima."
+   ],
+   [
+    "O lob do Murray funcionava por causa da passada.",
+    "O voleador precisava respeitar a bola baixa e fechava a rede. O espaço atrás ficava vazio."
+   ],
+   [
+    "Não anuncie o lob.",
+    "Se você levanta o corpo cedo, ele recua. Prepare como passada e decida no fim."
+   ],
+   [
+    "Voleador grudou na rede? Use isso contra ele.",
+    "Quem fecha muito a rede deixa a quadra vazia atrás. O lob com topspin cai perto da linha de base."
+   ],
+   [
+    "Seu lob sempre volta em smash?",
+    "Talvez ele já esperasse o lob. Mostre a passada primeiro: quem precisa cobrir a bola baixa fecha a rede."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Escolha clara na capa, resposta imediata no slide 2.",
+  "desenho": "Quadra rápida: voleador colado na rede; seta baixa (passada) e arco tracejado (lob).",
+  "cta": "Comente VOLEIO (no fim, depois do conteúdo completo)",
+  "oferta": "Trilha Voleio e rede (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 126–127",
+  "piloto": ""
+ },
+ {
+  "id": "H4",
+  "dia": "Qui 17/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Reportagem oficial",
+  "jogador": "Michael Chang x Ivan Lendl",
+  "problema": "Saque por baixo com cãibra no 5º set",
+  "ref": "Roland-Garros 1989, 4ª rodada",
+  "objetivo": "História curiosa + lição: mudar a aparência do saque",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "Com cãibra, ele sacou por baixo.",
+    "Roland-Garros 1989: Chang, 17 anos, contra Lendl. Quinto set, 4–3, 15–30. Saque por baixo — e o ponto foi dele."
+   ],
+   [
+    "4–3, 15–30: o saque que ninguém esperava.",
+    "Chang, com cãibra no 5º set contra Lendl, sacou por baixo. A devolução saiu sem profundidade e ele ganhou o ponto."
+   ],
+   [
+    "17 anos, cãibra e Lendl do outro lado.",
+    "Chang perdia por 2 sets a 0, virou e, no 5º set, sacou por baixo em 4–3, 15–30."
+   ],
+   [
+    "O saque por baixo de Roland-Garros 1989.",
+    "Chang, com cãibra, mudou a aparência do saque. Lendl devolveu sem profundidade e perdeu o ponto."
+   ],
+   [
+    "Mudar a aparência vale um ponto.",
+    "Chang em 1989: saque por baixo em 4–3, 15–30, no 5º set contra Lendl. Ponto dele e, depois, a partida."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "A capa mais clara em miniatura; o slide 2 traz placar, idade e resultado do ponto.",
+  "desenho": "Gesto do saque por baixo em ilustração própria sobre saibro; placar 4–3 · 15–30.",
+  "cta": "Envie para alguém · último slide liga ao Kyrgios #4 (p. 281–282)",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "rolandgarros.com/en-us/article/rg-archives-epic-match-chang-lendl-1989-fourth-round",
+  "piloto": ""
+ },
+ {
+  "id": "E4",
+  "dia": "Qui 17/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Andy Roddick",
+  "problema": "O saque entra, mas a bola seguinte vira improviso",
+  "ref": "Roddick #1 · p. 173–174",
+  "objetivo": "Exercício saque + 1",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "Seu saque entra. E a próxima bola?",
+    "A vantagem some se a bola +1 vira improviso. Treine os dois juntos: saque aberto + primeira bola na quadra vazia. 10 vezes."
+   ],
+   [
+    "Saque sozinho não é jogada.",
+    "Saque cria, +1 confirma. Exercício: 10 saques abertos, o parceiro devolve no meio, você ataca o lado aberto. Meta: 6."
+   ],
+   [
+    "O exercício saque + 1.",
+    "+1 é a bola depois do saque. Escolha o saque pela resposta que ele gera e já recupere para atacar."
+   ],
+   [
+    "Roddick não vencia só no saque.",
+    "Era saque + forehand na primeira bola. Treine sua dupla: um alvo de saque e uma bola +1 pronta."
+   ],
+   [
+    "Pare de admirar seu saque.",
+    "Recupere já. Treino: 10 saques + primeira bola em alvo grande no lado aberto. Conte os acertos."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Pergunta que o slide 2 responde com o exercício completo.",
+  "desenho": "Quadra rápida: saque aberto (1), devolução no meio (2), bola +1 para a quadra vazia (3); alvo lima.",
+  "cta": "Salve · alternativa: comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 173–174. Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T08",
+  "dia": "Qui 17/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Stan Wawrinka",
+  "problema": "Rival que só corta baixo no seu backhand",
+  "ref": "Wawrinka #4 · p. 145–146",
+  "objetivo": "Ensinar quando o slice curto vira convite",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "O cara só corta baixo no seu backhand?",
+    "Se o slice cair curto, não fique no fundo gerando força. Entre, bata com controle e mude a zona."
+   ],
+   [
+    "Slice curto é convite, não problema.",
+    "Ele quer você parado no fundo. Se a bola quica antes da metade do fundo da quadra, vá até ela."
+   ],
+   [
+    "Wawrinka, match point, um slice curto.",
+    "US Open 2016: Dan Evans cortava o backhand dele. Uma bola curta trouxe Wawrinka para a frente, e ele terminou na rede. [reabrir fonte]"
+   ],
+   [
+    "Contra o slicer: pare de brigar do fundo.",
+    "Bola baixa e sem peso pede contato à frente, não força máxima. Entre e faça ele defender correndo."
+   ],
+   [
+    "Onde quica o slice decide sua jogada.",
+    "Quicou fundo e rasteiro: neutralize. Quicou antes da metade do fundo da quadra: entre e ataque."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Perfil muito comum em clube (o cortador); resposta prática já no slide 2.",
+  "desenho": "Saibro: quique do slice marcado antes da metade; seta de entrada do jogador.",
+  "cta": "Comente TATICA",
+  "oferta": "Trilha Tática (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 145–146",
+  "piloto": ""
+ },
+ {
+  "id": "R2",
+  "dia": "Qui 17/12",
+  "ordem": 5,
+  "cat": "Desafio / robô",
+  "origem": "Hipótese de produto",
+  "jogador": "SmartBall AI",
+  "problema": "Quer treinar e não tem parceiro no horário",
+  "ref": "Piloto do robô (em planejamento)",
+  "objetivo": "Medir interesse real pelo piloto sem afirmar que o robô existe",
+  "palavra": "ROBO",
+  "hooks": [
+   [
+    "Quer treinar e ninguém topa às 7h?",
+    "Estamos montando um piloto de robô lançador em quadra parceira em SP. Ainda não está em quadra. Quer saber quando abrir?"
+   ],
+   [
+    "O parceiro que sempre topa jogar.",
+    "Um robô lançador por hora, em quadra parceira. Estamos montando o piloto; local e preço ainda em teste."
+   ],
+   [
+    "Sem parceiro: o que dá para treinar?",
+    "Paredão, cesto com professor ou máquina lançadora. Estamos preparando um piloto com robô: entre na lista."
+   ],
+   [
+    "Treinar no seu horário, com alvo.",
+    "É a ideia do nosso piloto de robô em SP. Ainda vamos testar local, horário e preço."
+   ],
+   [
+    "Por que treinar com robô?",
+    "Repetição com alvo, no seu horário. É a hipótese do nosso piloto em SP — que ainda vamos testar."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Dor concreta de agenda e honestidade no slide 2 (“ainda não está em quadra”).",
+  "desenho": "Relógio 7:00 + quadra vazia com bolinha lima e trajetória tracejada; sem foto de produto.",
+  "cta": "Comente ROBO ou link da bio (lista com origem)",
+  "oferta": "Lista de interesse do piloto do robô",
+  "fonte": "Hipótese do negócio (dossiê de 30/11/2026). Não afirmar local, preço final nem robô instalado",
+  "piloto": ""
+ },
+ {
+  "id": "T09",
+  "dia": "Sex 18/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Carlos Alcaraz",
+  "problema": "Bate forte na bola curta e volta para o fundo",
+  "ref": "Alcaraz #5 · p. 198–199",
+  "objetivo": "Ensinar: ataque e siga para a frente",
+  "palavra": "VOLEIO",
+  "hooks": [
+   [
+    "Bola curta: você bate forte… e volta para o fundo?",
+    "Esse passo para trás devolve a vantagem. Ataque uma zona grande e continue para a frente."
+   ],
+   [
+    "Alcaraz subiu 66 vezes numa final.",
+    "Pequim 2024, contra Sinner. Em 58% das subidas o ponto acabou sem ele bater um voleio. [reabrir fonte ATP]"
+   ],
+   [
+    "Seu approach precisa de voleio bonito?",
+    "Não. Um approach fundo já obriga o rival a defender. Muitas vezes o ponto acaba antes do voleio."
+   ],
+   [
+    "Bola curta? Ataque e siga.",
+    "Reconheça cedo, mire uma zona grande, continue andando. Se a bola voltar, voleio simples."
+   ],
+   [
+    "O erro depois da bola curta.",
+    "Não é a batida: é recuar para a linha de base. O rival respira e o ponto volta ao zero."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Hábito que o jogador reconhece em si; a correção vem no slide 2 sem depender de dado a reabrir.",
+  "desenho": "Quadra rápida: pegadas avançando depois do approach; seta para a rede.",
+  "cta": "Comente VOLEIO (no fim)",
+  "oferta": "Trilha Voleio e rede (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 198–199",
+  "piloto": ""
+ },
+ {
+  "id": "H5",
+  "dia": "Sex 18/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Reportagem",
+  "jogador": "Andre Agassi x Boris Becker",
+  "problema": "O tique que entregava a direção do saque",
+  "ref": "Relato de Agassi (entrevista)",
+  "objetivo": "Curiosidade + lição: o rival lê seu saque",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "Agassi lia o saque do Becker pela língua.",
+    "Antes de sacar, Becker deixava a ponta da língua aparecer: reta, no meio da boca, para saque no meio ou no corpo; no canto, para o aberto."
+   ],
+   [
+    "Perdeu 3 vezes. Depois achou o tique.",
+    "Agassi notou que a língua do Becker entregava a direção do saque. O confronto terminou 10 a 4 para Agassi."
+   ],
+   [
+    "O rival entrega o saque antes de sacar?",
+    "Agassi descobriu isso no Becker: a ponta da língua mostrava a direção. Olhe a rotina do seu rival."
+   ],
+   [
+    "Ele só contou ao Becker anos depois.",
+    "Numa Oktoberfest, depois da carreira. Becker quase caiu da cadeira: a língua dele entregava a direção do saque."
+   ],
+   [
+    "Você também tem um tique no saque?",
+    "Becker tinha: a língua mostrava se ia aberto ou no meio. Agassi percebeu depois de 3 derrotas."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Curiosa, específica e verdadeira; o mecanismo aparece no slide 2.",
+  "desenho": "Ilustração própria de boca em dois quadros (língua no meio × no canto) e setas de direção na caixa de saque. Sem rosto de atleta.",
+  "cta": "Envie para seu parceiro de dupla · último slide liga ao Medvedev #5 (p. 232–233)",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "tennisnet.com/en/news/agassi-becker-and-the-hint-with-the-tongue (e vídeo da entrevista, a localizar)",
+  "piloto": ""
+ },
+ {
+  "id": "E5",
+  "dia": "Sex 18/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Stefanos Tsitsipas",
+  "problema": "O primeiro voleio sai na rede ou volta fácil",
+  "ref": "Tsitsipas #4 · p. 264–265",
+  "objetivo": "Exercício completo de subida + 1º voleio",
+  "palavra": "VOLEIO",
+  "hooks": [
+   [
+    "Seu primeiro voleio sai na rede?",
+    "Mire grande: o fundo da quadra, longe do rival. Treino: 10 subidas, primeiro voleio na metade de trás. Meta: 7."
+   ],
+   [
+    "O primeiro voleio não é para matar.",
+    "É para colocar fundo, no espaço grande. Exercício: 10 aproximações + 1 voleio. Conte quantos passaram da linha de saque."
+   ],
+   [
+    "Devolvedor lá atrás? Suba e teste.",
+    "Se ele devolve de longe, você tem tempo para chegar. 10 saques + avanço + voleio simples."
+   ],
+   [
+    "10 voleios, 1 alvo.",
+    "Alvo: retângulo no fundo da quadra, lado aberto. Saque, avance, primeiro voleio. Anote quantos caem lá."
+   ],
+   [
+    "Tsitsipas venceu 76% dos pontos na rede em Halle.",
+    "Dado ATP de 2023. Sua versão: subir quando o devolvedor está lá atrás e voleio simples no espaço grande. [reabrir fonte ATP]"
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Dor comum de quem começa a subir; o exercício completo vem antes do CTA, como o briefing pede para voleio.",
+  "desenho": "Quadra de grama: caminho do saque até a rede; retângulo-alvo no fundo do lado aberto; contador 0/10.",
+  "cta": "Salve · só no fim: comente VOLEIO",
+  "oferta": "Trilha Voleio e rede (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 264–265. Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T10",
+  "dia": "Sex 18/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Jannik Sinner",
+  "problema": "Joga no “lado fraco” do rival mesmo quando o forte está errando",
+  "ref": "Sinner #5 · p. 215–216",
+  "objetivo": "Ensinar a jogar contra o que está quebrando hoje",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "“O backhand dele é fraco.” E se hoje não for?",
+    "Teste os dois lados cedo. Se é o forehand que está errando, jogue lá até ele resolver."
+   ],
+   [
+    "Zverev: 35 erros de forehand numa final.",
+    "Australian Open 2025. Sinner continuou levando a troca para o lado que estava quebrando naquele dia. [reabrir fonte ATP]"
+   ],
+   [
+    "Pare de jogar contra a fama do rival.",
+    "Jogue contra o que está acontecendo. 3 ou 4 erros do mesmo lado já indicam um padrão: repita ali."
+   ],
+   [
+    "Qual lado dele está quebrando hoje?",
+    "Conte erros e bolas curtas de cada lado. O lado “forte” pode ser o que está falhando."
+   ],
+   [
+    "O erro de jogar só no ponto fraco.",
+    "Fama não é placar. Se o lado “fraco” está segurando e o forte errando, mude o alvo."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Questiona uma crença comum sem acusar o leitor; a regra vem no slide 2.",
+  "desenho": "Placar de erros “FH 4 × BH 1” ao lado de uma quadra rápida com dois alvos.",
+  "cta": "Comente TATICA",
+  "oferta": "Trilha Tática (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 215–216",
+  "piloto": ""
+ },
+ {
+  "id": "D3",
+  "dia": "Sex 18/12",
+  "ordem": 5,
+  "cat": "Dificuldade do amador",
+  "origem": "Playbook",
+  "jogador": "Geral (exemplo: Sinner)",
+  "problema": "Segundo saque sem alvo, por medo da dupla falta",
+  "ref": "Sinner #3 · p. 211–212",
+  "objetivo": "Dar um alvo ao 2º saque",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "Seu 2º saque é um presente para quem devolve?",
+    "Pare de só “colocar a bola”. Escolha um alvo: o corpo. Ele perde espaço para abrir os braços."
+   ],
+   [
+    "Sinner mira o corpo no 2º saque.",
+    "Dados ATP de 2024: corpo em 44% dos 2ºs saques no lado deuce e 63% no lado da vantagem. [reabrir fonte ATP]"
+   ],
+   [
+    "2º saque: tire espaço, não coragem.",
+    "Alvo no corpo + rotação + margem. A devolução volta presa e você ataca o espaço na bola seguinte."
+   ],
+   [
+    "O alvo esquecido do 2º saque.",
+    "O corpo. Zona grande, fácil de repetir, e trava quem gosta de devolver com os braços esticados."
+   ],
+   [
+    "Medo de dupla falta deixa o saque fácil.",
+    "Quando só pensa em não errar, a bola cai na zona favorita dele. Dê um alvo ao medo: o corpo."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Dor muito comum; o slide 2 troca “não errar” por “alvo”.",
+  "desenho": "Caixa de saque com silhueta do devolvedor e alvo lima no corpo.",
+  "cta": "Comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 211–212",
+  "piloto": ""
+ },
+ {
+  "id": "T11",
+  "dia": "Sáb 19/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Andre Agassi",
+  "problema": "Devolve o 2º saque do mesmo lugar do 1º",
+  "ref": "Agassi #3 · p. 75–76",
+  "objetivo": "Ensinar a entrar e devolver fundo no 2º saque",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "Ele só “coloca” o 2º saque?",
+    "Dê um passo para dentro antes do saque. Pegue cedo e devolva fundo, não na linha. Agora quem joga a bola +1 é você."
+   ],
+   [
+    "Agassi tratava a devolução como 1º ataque.",
+    "Contra 2º saque previsível: entrar, pegar cedo, devolver profundo. Sem procurar winner."
+   ],
+   [
+    "Você devolve o 2º saque do mesmo lugar do 1º?",
+    "Aí a bola cai no meio e ele começa o ponto no forehand. Entre um passo e mire fundo."
+   ],
+   [
+    "2º saque fraco? Roube a bola +1.",
+    "+1 é a bola depois do saque. Devolução funda empurra o sacador para trás e ele perde essa vantagem."
+   ],
+   [
+    "O passo que muda a devolução.",
+    "Um passo à frente no 2º saque. Contato antes do topo, alvo fundo no meio, fique dentro da quadra."
+   ]
+  ],
+  "escolha": 3,
+  "porque": "Pergunta muito identificável; o slide 2 mostra a consequência e a correção.",
+  "desenho": "Régua de posição: 1º saque × 2º saque (um passo à frente); alvo fundo no meio.",
+  "cta": "Comente DEVOLUCAO",
+  "oferta": "Trilha Devolução (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 75–76",
+  "piloto": ""
+ },
+ {
+  "id": "H6",
+  "dia": "Sáb 19/12",
+  "ordem": 2,
+  "cat": "História verificada",
+  "origem": "Site oficial da ATP",
+  "jogador": "João Fonseca",
+  "problema": "Título do Next Gen ATP Finals 2024",
+  "ref": "Jidá, 22/12/2024",
+  "objetivo": "Orgulho brasileiro; ser enviado",
+  "palavra": "",
+  "hooks": [
+   [
+    "Fonseca, 145º, campeão invicto.",
+    "Next Gen ATP Finals 2024, em Jidá. 18 anos, 5 vitórias em 5 jogos e prêmio recorde de US$ 526.480."
+   ],
+   [
+    "Ele começou 2024 como 730º do mundo.",
+    "Terminou o ano como 145º e campeão do Next Gen ATP Finals, invicto, aos 18 anos."
+   ],
+   [
+    "Set point contra no tie-break. Depois: 4–0.",
+    "Final do Next Gen 2024: Tien teve set point no tie-break do 2º set. Fonseca fechou e venceu o 3º set por 4–0."
+   ],
+   [
+    "Perdeu o 1º set da final e foi campeão.",
+    "2–4, 4–3(8), 4–0, 4–2 contra Learner Tien. Sets curtos, de 4 games: é o formato do Next Gen."
+   ],
+   [
+    "De 730º a campeão em um ano.",
+    "João Fonseca começou 2024 em 730º e fechou o ano com o título do Next Gen ATP Finals, sem perder nenhum jogo."
+   ]
+  ],
+  "escolha": 2,
+  "porque": "Contraste de número que se entende na miniatura; o slide 2 completa a história.",
+  "desenho": "Régua de ranking 730 → 145 com bolinha lima subindo; quadra rápida.",
+  "cta": "Envie para quem acompanha o Fonseca",
+  "oferta": "Sem oferta (post de alcance)",
+  "fonte": "atptour.com/en/news/tien-fonseca-next-gen-2024-final",
+  "piloto": ""
+ },
+ {
+  "id": "E6",
+  "dia": "Sáb 19/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Roger Federer",
+  "problema": "Segundo saque lento e curto do rival",
+  "ref": "Federer #1 (SABR) · p. 3–4",
+  "objetivo": "Versão amadora do SABR: um passo à frente",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "A versão amadora do SABR do Federer.",
+    "Não precisa colar na linha de saque. Um passo à frente, bloqueio curto, devolução funda no meio. 10 segundos saques, meta 6."
+   ],
+   [
+    "Federer corria para dentro no 2º saque.",
+    "Foi o SABR, em 2015. Sua versão: um passo à frente no 2º saque lento e devolução funda. Teste em 10 bolas."
+   ],
+   [
+    "2º saque lento? Tire o tempo do sacador.",
+    "Entre um passo e pegue antes do topo. Ele recebe a bola antes de se organizar. 10 bolas, conte as fundas."
+   ],
+   [
+    "O passo que tira o tempo do sacador.",
+    "2º saque curto: um passo à frente antes do saque. Bloqueie cedo e mire fundo. 6 de 10 já é um bom começo."
+   ],
+   [
+    "Quando NÃO fazer o SABR.",
+    "Kick alto, saque rápido ou quando você está chegando atrasado. Teste só contra 2º saque lento e curto."
+   ]
+  ],
+  "escolha": 2,
+  "porque": "Usa o nome que atrai e já entrega a adaptação segura (dificuldade 5/5 no original).",
+  "desenho": "Régua: posição normal × um passo à frente; alvo fundo no meio; contador 0/10.",
+  "cta": "Salve para o próximo treino",
+  "oferta": "Trilha Devolução (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 3–4 (Fonte 1: US Open, 2019). Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T12",
+  "dia": "Sáb 19/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "João Fonseca",
+  "problema": "Canhoto prende você na diagonal de backhand",
+  "ref": "Fonseca #3 · p. 296–297",
+  "objetivo": "Ensinar a aguentar a diagonal antes de escapar",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "O canhoto cruza no seu backhand o jogo todo?",
+    "Não fuja pela paralela cedo. Aguente a diagonal, fundo ou no meio. Quando vier mais curta, entre com o forehand."
+   ],
+   [
+    "Como o Fonseca lida com canhoto.",
+    "Depois de vencer Humbert em Miami, ele explicou que canhoto gosta da diagonal no backhand do destro. O backhand dele segurou. [reabrir fonte]"
+   ],
+   [
+    "Contra canhoto: primeiro sobreviva à diagonal.",
+    "Se o padrão favorito dele não gera bola curta, ele precisa mudar. Essa mudança costuma abrir bola para o seu forehand."
+   ],
+   [
+    "Por que é chato jogar contra canhoto?",
+    "Porque o forehand cruzado dele cai no seu backhand. A saída não é escapar; é não deixar a bola curta."
+   ],
+   [
+    "A diagonal do canhoto tem saída.",
+    "Backhand cruzado fundo até ele bater mais uma. Bola central ou curta = pise para dentro."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Situação identificável em qualquer clube; o slide 2 dá a sequência completa.",
+  "desenho": "Quadra rápida: diagonal do forehand canhoto até o backhand destro, em tracejado repetido; seta de entrada.",
+  "cta": "Comente TATICA",
+  "oferta": "Trilha Tática (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 296–297",
+  "piloto": ""
+ },
+ {
+  "id": "R3",
+  "dia": "Sáb 19/12",
+  "ordem": 5,
+  "cat": "Desafio / robô",
+  "origem": "Hipótese de produto",
+  "jogador": "SmartBall AI",
+  "problema": "Como seria 1 hora de treino com robô",
+  "ref": "Plano de sessão do piloto (proposta)",
+  "objetivo": "Pesquisa de interesse: qual bloco as pessoas querem",
+  "palavra": "ROBO",
+  "hooks": [
+   [
+    "Como seria 1 hora de treino com robô.",
+    "4 blocos de 15 min: aquecimento, forehand com alvo, backhand com alvo, devolução. Plano de teste, ainda sem robô em quadra."
+   ],
+   [
+    "1 hora, 4 blocos, 1 contagem por bloco.",
+    "Cada bloco tem alvo e número. É assim que queremos medir a evolução no piloto."
+   ],
+   [
+    "Treino com robô não é só bater bola.",
+    "Sem alvo e contagem, vira só exercício físico. O plano: cada bloco com zona e meta."
+   ],
+   [
+    "Monte com a gente o treino do piloto.",
+    "Qual bloco você mais precisa: devolução, backhand, voleio ou saque +1? Comente: isso define o piloto."
+   ],
+   [
+    "O que você treinaria 1 hora sem parceiro?",
+    "Estamos desenhando o piloto do robô em SP. Vote: devolução, backhand cruzado, voleio ou bola curta."
+   ]
+  ],
+  "escolha": 4,
+  "porque": "Transforma interesse em dado (votação nos comentários) e é honesto sobre o estágio do piloto.",
+  "desenho": "Relógio dividido em 4 blocos coloridos por piso; bolinha lima no centro.",
+  "cta": "Comente o bloco + ROBO para entrar na lista",
+  "oferta": "Lista de interesse do piloto do robô",
+  "fonte": "Proposta SmartBall (hipótese). Revisar blocos com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T13",
+  "dia": "Dom 20/12",
+  "ordem": 1,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Gustavo Kuerten",
+  "problema": "No saibro, só “coloca” o saque e aceita rally de 10 bolas",
+  "ref": "Kuerten #4 · p. 315–316",
+  "objetivo": "Ensinar o saque como preparação da bola +1",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "No saibro você só “coloca” o saque?",
+    "Se a devolução volta alta ou de longe, seu saque já ganhou algo. Esteja pronto e mande a próxima funda."
+   ],
+   [
+    "Guga usava o saque no saibro para ganhar a 2ª bola.",
+    "Contemporâneos destacavam o saque dele. Em vez de começar o ponto neutro, ele assumia a bola seguinte. [reabrir fonte]"
+   ],
+   [
+    "Saibro não zera o saque.",
+    "O objetivo não é ace: é deslocar ou tirar tempo. A vantagem vem na bola +1, funda e em alvo grande."
+   ],
+   [
+    "Quadra lenta, saque com plano.",
+    "Saque que tira tempo + primeira bola funda. Se você espera o rally, deixa o devolvedor respirar."
+   ],
+   [
+    "O que fazer depois de um bom saque no saibro.",
+    "Não admirar. Recupere já, espere a devolução alta ou curta e mande fundo antes de ele se organizar."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Saibro é o piso de muitos clubes brasileiros; o slide 2 muda a forma de pensar o saque.",
+  "desenho": "Saibro: saque (1) e bola +1 funda (2) com alvo lima grande.",
+  "cta": "Comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 315–316",
+  "piloto": ""
+ },
+ {
+  "id": "H7",
+  "dia": "Dom 20/12",
+  "ordem": 2,
+  "cat": "História verificada (dado)",
+  "origem": "Análise publicada",
+  "jogador": "Daniil Medvedev",
+  "problema": "Devolução muito recuada contra o 1º saque do Zverev",
+  "ref": "ATP Finals 2020 (recorte de 88 jogos)",
+  "objetivo": "Mostrar um dado real com o recorte certo; ligar à jogada do playbook",
+  "palavra": "DEVOLUCAO",
+  "hooks": [
+   [
+    "Medvedev devolveu 5,5 m atrás da linha.",
+    "ATP Finals 2020, contra o 1º saque do Zverev: média de 5,51 m. Recorte de 88 jogos analisados por Craig O'Shannessy."
+   ],
+   [
+    "5,51 m × 0,22 m: duas formas de devolver.",
+    "Medvedev contra Zverev (2020) recuava 5,51 m. Federer contra Nishikori (2018) pegava a 22 cm da linha."
+   ],
+   [
+    "Quanto mais longe, mais tempo.",
+    "Medvedev devolvia o saque do Zverev, em média, a 5,51 m da linha (ATP Finals 2020). A bola chega com menos velocidade."
+   ],
+   [
+    "A devolução mais recuada de um recorte de 88 jogos.",
+    "Os 5 primeiros lugares eram do Medvedev: de 4,51 a 5,51 m atrás da linha de base."
+   ],
+   [
+    "Você devolve de onde?",
+    "Medvedev escolhia 5,51 m atrás contra o saque do Zverev. Federer, 22 cm contra Nishikori. Não há posição certa: há a que te dá tempo."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Número com contexto na própria capa; o slide 2 traz partida, recorte e quem analisou.",
+  "desenho": "Régua grande atrás da linha de base marcando 5,51 m (e 0,22 m em cinza). Rótulo: esquema, não vídeo.",
+  "cta": "Envie · último slide liga ao Medvedev #1 (p. 224–225)",
+  "oferta": "Trilha Devolução (em construção) → lista de interesse",
+  "fonte": "tennisnet.com/en/news/daniil-medvedev-returns-from-a-different-postcode-area (12/12/2020)",
+  "piloto": ""
+ },
+ {
+  "id": "E7",
+  "dia": "Dom 20/12",
+  "ordem": 3,
+  "cat": "Exercício com alvo e contagem",
+  "origem": "Playbook + treino",
+  "jogador": "Novak Djokovic",
+  "problema": "Sai da diagonal de backhand cedo demais",
+  "ref": "Djokovic #1 · p. 37–38",
+  "objetivo": "Exercício de diagonal com regra de mudança",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Você sai da diagonal cedo demais?",
+    "Prenda primeiro, mude depois. Treino: 15 backhands cruzados fundos. Só vá na paralela quando vier bola curta."
+   ],
+   [
+    "Djokovic: 73% de backhands cruzados numa final.",
+    "Paris 2023 contra Dimitrov (dado ATP). Sua versão: 15 cruzados no backhand, paralela só com bola fácil. [reabrir fonte ATP]"
+   ],
+   [
+    "A jaula da diagonal.",
+    "Backhand cruzado fundo, de novo e de novo. Conte: quantas das 15 passaram da linha de saque?"
+   ],
+   [
+    "15 bolas, 1 diagonal, 1 regra.",
+    "Regra: só mude de direção quando a bola chegar mais lenta, central ou curta. Antes disso, repita."
+   ],
+   [
+    "Paralela de bola difícil vira erro.",
+    "Espere a bola que libera a mudança. Treino: 15 cruzados + 1 paralela quando o gatilho aparecer."
+   ]
+  ],
+  "escolha": 4,
+  "porque": "Regra clara e contagem: é o post que a pessoa salva.",
+  "desenho": "Quadra rápida: corredor diagonal de backhand em lima; contador 0/15; seta tracejada da paralela.",
+  "cta": "Salve para o próximo treino",
+  "oferta": "Trilha Consistência (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 37–38. Contagem e meta = proposta SmartBall, revisar com o professor",
+  "piloto": ""
+ },
+ {
+  "id": "T14",
+  "dia": "Dom 20/12",
+  "ordem": 4,
+  "cat": "Tática do playbook",
+  "origem": "Playbook",
+  "jogador": "Nick Kyrgios",
+  "problema": "No 40–30 tenta um saque que nunca treina",
+  "ref": "Kyrgios #5 · p. 283–284",
+  "objetivo": "Ensinar a pré-decisão em ponto grande",
+  "palavra": "SAQUE",
+  "hooks": [
+   [
+    "40–30 sacando. Você decide antes ou durante?",
+    "Antes. Escolha o alvo principal e já saiba onde vem a bola +1. Tenha uma variação treinada."
+   ],
+   [
+    "Kyrgios perguntava à torcida onde sacar.",
+    "Washington 2019: em match point, perguntou se ia aberto ou no T e executou. A lição não é o show: é decidir antes. [reabrir fonte]"
+   ],
+   [
+    "No 40–30 você tenta o saque que nunca treina?",
+    "Ponto grande pede sua jogada mais treinada: alvo A + bola +1. A variação B só entra se A não estiver funcionando."
+   ],
+   [
+    "A jogada pronta do 40–30.",
+    "Carta A: alvo principal → resposta → +1. Carta B: variação → resposta → +1. Treine começando em 40–30."
+   ],
+   [
+    "Ponto grande: decida antes, não durante.",
+    "Antes de quicar a bola, já saiba o alvo e a próxima bola."
+   ]
+  ],
+  "escolha": 1,
+  "porque": "Placar na capa e pergunta que o slide 2 responde de forma direta.",
+  "desenho": "Placar 40–30 grande; caixa de saque com alvos A e B.",
+  "cta": "Comente SAQUE",
+  "oferta": "Trilha Saque (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 283–284",
+  "piloto": ""
+ },
+ {
+  "id": "D4",
+  "dia": "Dom 20/12",
+  "ordem": 5,
+  "cat": "Dificuldade do amador",
+  "origem": "Playbook (“Como usar”)",
+  "jogador": "Geral",
+  "problema": "Joga bem no treino e trava no jogo",
+  "ref": "Bloco “COMO USAR” · p. 19 e p. 206",
+  "objetivo": "Ensinar a treinar com placar",
+  "palavra": "TATICA",
+  "hooks": [
+   [
+    "Bate bem no treino e trava no jogo?",
+    "No treino ninguém joga com placar. Comece seus games de treino em 30–40 ou 40–30 e repita sua jogada ali."
+   ],
+   [
+    "Treine com placar, não só com bola.",
+    "Escolha uma jogada e um placar (ex.: 30–30). Jogue 10 pontos começando nesse placar."
+   ],
+   [
+    "Seu treino não tem 30–40.",
+    "Por isso o 30–40 do jogo parece outro esporte. Treine pontos já começando no placar que te trava."
+   ],
+   [
+    "O treino que imita a pressão.",
+    "Games começando em 40–30 ou 30–40. Você repete a mesma jogada até ela não depender de improviso."
+   ],
+   [
+    "Por que o bate-bola não vira ponto.",
+    "Porque não tem decisão. Junte uma jogada + um placar + uma contagem: isso é treino de jogo."
+   ]
+  ],
+  "escolha": 3,
+  "porque": "Frase curta e surpreendente na capa; o slide 2 dá a ação.",
+  "desenho": "Dois placares lado a lado: “treino 0–0” × “jogo 30–40”.",
+  "cta": "Salve · pergunta: “em qual placar você trava?”",
+  "oferta": "Playbook (em construção) → lista de interesse",
+  "fonte": "Playbook_Completo_19_Jogadores.pdf p. 19 e p. 206 (“Como usar”: treinar a carta já no placar)",
+  "piloto": ""
+ }
+]

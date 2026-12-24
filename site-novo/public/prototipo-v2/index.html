@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GrowLift — prévia do redesign</title>
+<meta name="claude:search" content="Prévia de design do novo site de uma agência de IA e automação para negócios locais. Página de rolagem narrativa com hero tipográfico, cenas do problema, um sistema de cinco pilares conectados por uma linha azul, uma simulação de conversa no WhatsApp e um diagnóstico interativo. Visual editorial claro com cenas noturnas, no estilo de sites premiados de motion design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F3F2EE; --papel-2:#FBFAF7; --tinta:#0A0C10; --grafite:#5D6169; --nevoa:#A9ABAF; --linha:#DAD8D1;
+  --azul:#0865FE; --azul-suave:#E3ECFF; --noite:#08090C; --noite-2:#121419; --noite-linha:#262932;
+  --wa:#25D366; --wa-bolha:#DCF8C6; --wa-fundo:#EFEAE2;
+  --serif:"Instrument Serif", Georgia, serif;
+  --sans:"Hanken Grotesk", system-ui, -apple-system, sans-serif;
+  --borda:28px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.mini{font-size:12.5px;letter-spacing:.02em;color:var(--grafite)}
+.sim{font-size:12.5px;color:var(--grafite)}
+.noite .sim,.noite .mini{color:#8b8f98}
+
+/* ---------- cabeçalho ---------- */
+.topo{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px clamp(20px,3.4vw,48px);transition:color .4s}
+.topo.escuro{color:var(--papel)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.marca svg{width:28px;height:22px}
+.nav{display:flex;gap:34px;font-size:15px}
+.nav a{text-decoration:none;opacity:.72}
+.nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 24px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid currentColor;background:transparent;transition:background .25s,color .25s}
+.btn.cheio{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.btn.cheio:hover{background:var(--azul);border-color:var(--azul)}
+.noite .btn.cheio,.btn.claro{background:var(--papel);color:var(--tinta);border-color:var(--papel)}
+.btn .seta{transition:transform .25s}
+.btn:hover .seta{transform:translateX(4px)}
+.topo .btn{padding:11px 20px;font-size:14.5px}
+
+/* ---------- HERO A ---------- */
+section{position:relative}
+.hero{min-height:100vh;padding:120px clamp(20px,3.4vw,48px) 44px;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+.segmentos{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--grafite)}
+.segmentos span{margin-right:8px}
+.segmentos button{border:1px solid var(--linha);background:transparent;border-radius:999px;padding:7px 14px;color:var(--grafite)}
+.segmentos button[aria-pressed=true]{border-color:var(--tinta);color:var(--tinta);background:var(--papel-2)}
+.segmentos button[aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--azul);margin-right:8px;vertical-align:2px}
+.titulo-hero{align-self:center;margin:3vh 0 0;font-weight:600;font-size:clamp(44px,7.2vw,116px);line-height:.9;letter-spacing:-.055em;max-width:12.5ch}
+.titulo-hero .serif{display:block;white-space:nowrap;font-size:1.13em;letter-spacing:-.03em;line-height:.95;margin-top:.04em}
+.troca{display:inline-block}
+.base-hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
+.base-hero p{margin:0 0 22px;max-width:36ch;font-size:19px;line-height:1.45;color:#2b2e35}
+.acoes{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.link-seta{font-weight:600;font-size:15.5px;text-decoration:none;border-bottom:1.5px solid var(--linha);padding-bottom:3px}
+.fio{position:absolute;inset:0;pointer-events:none;z-index:0}
+.fio path{fill:none;stroke:var(--azul);stroke-width:1.6;stroke-linecap:round}
+.hero>.segmentos,.hero>.titulo-hero,.hero>.base-hero{position:relative;z-index:1}
+.aviso-wa{position:absolute;z-index:2;right:clamp(20px,6vw,96px);top:31%;width:330px;background:#fff;border-radius:20px;padding:16px 18px 14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 24px 60px -24px rgba(10,12,16,.28)}
+.aviso-wa .cab{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--grafite)}
+.aviso-wa .cab b{color:var(--tinta);font-weight:600}
+.ico-wa{width:22px;height:22px;border-radius:7px;background:var(--wa);display:grid;place-items:center;flex:none}
+.ico-wa svg{width:14px;height:14px;fill:#fff}
+.aviso-wa .msg{margin:10px 0 12px;font-size:16px;line-height:1.35}
+.respondida{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--azul)}
+.respondida i{width:18px;height:18px;border-radius:50%;background:var(--azul);display:grid;place-items:center;font-style:normal;color:#fff;font-size:11px}
+.no{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--azul);box-shadow:0 0 0 6px rgba(8,101,254,.14)}
+
+/* ---------- HERO B (cinematográfico) ---------- */
+.hero-b{display:none;min-height:100vh;padding:12px}
+.cena-foto{position:relative;min-height:calc(100vh - 24px);border-radius:var(--borda);overflow:hidden;color:#fff;padding:120px clamp(24px,4vw,56px) 44px;display:grid;grid-template-rows:auto 1fr auto;
+  background:
+   radial-gradient(60% 55% at 18% 30%,rgba(255,196,128,.40),transparent 70%),
+   radial-gradient(40% 30% at 74% 78%,rgba(70,140,255,.55),transparent 70%),
+   radial-gradient(18% 10% at 74% 80%,rgba(160,200,255,.65),transparent 70%),
+   linear-gradient(180deg,#2a2420 0%,#14110f 45%,#0b0a09 100%)}
+.cena-foto::before{content:"";position:absolute;inset:0;background:
+   linear-gradient(90deg,transparent 0 58%,rgba(255,255,255,.04) 58% 59%,transparent 59%),
+   linear-gradient(0deg,rgba(0,0,0,.35),transparent 40%),
+   repeating-linear-gradient(90deg,rgba(255,255,255,.015) 0 2px,transparent 2px 6px)}
+.cena-foto::after{content:"";position:absolute;left:52%;right:8%;bottom:16%;height:9%;background:linear-gradient(180deg,#3a2f27,#1a1512);border-radius:6px;opacity:.9}
+.cena-foto>*{position:relative;z-index:1}
+.cena-foto .tempo{font-size:14px;opacity:.75;display:flex;gap:18px}
+.cena-foto h1{align-self:end;margin:0;font-weight:600;font-size:clamp(40px,6.6vw,106px);line-height:.92;letter-spacing:-.05em;max-width:12ch}
+.cena-foto h1 .serif{display:block;white-space:nowrap;font-size:1.12em}
+.cena-foto .base{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:34px}
+.cena-foto .base p{margin:0;max-width:40ch;font-size:18px;opacity:.85}
+.vidro{position:absolute;z-index:2;right:11%;bottom:31%;width:300px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.18);font-size:14.5px}
+.vidro .respondida{color:#9cc0ff}
+.vidro .respondida i{background:#5a95ff}
+.nota-foto{position:absolute;z-index:2;right:clamp(24px,4vw,56px);top:96px;font-size:12px;letter-spacing:.02em;padding:6px 10px;border:1px dashed rgba(255,255,255,.35);border-radius:8px;opacity:.8}
+
+/* ---------- TRANSIÇÃO ---------- */
+.transicao{display:none;height:100vh;overflow:hidden}
+
+/* ---------- PROBLEMA ---------- */
+.noite{background:var(--noite);color:var(--papel)}
+.problema{padding:16vh clamp(20px,3.4vw,48px) 14vh}
+.problema h2,.sistema h2,.pilares h2,.wa h2,.diag h2{font-weight:600;letter-spacing:-.045em;line-height:.98;margin:0}
+.problema h2{font-size:clamp(40px,5.6vw,88px);max-width:14ch}
+.problema h2 .serif{color:#c9ccd3}
+.cronologia{margin:9vh 0 0;padding:0;list-style:none;border-top:1px solid var(--noite-linha)}
+.cronologia li{display:grid;grid-template-columns:160px minmax(0,1.25fr) 170px minmax(0,1fr);align-items:center;gap:28px;padding:26px 0;border-bottom:1px solid var(--noite-linha)}
+.cronologia .hora{font-size:14px;color:#8b8f98;font-variant-numeric:tabular-nums}
+.cronologia .faz{font-size:clamp(22px,2.3vw,34px);letter-spacing:-.03em;line-height:1.1}
+.cronologia .perde{font-size:clamp(17px,1.5vw,21px);color:#8b8f98}
+.quebra{position:relative;height:12px}
+.quebra::before,.quebra::after{content:"";position:absolute;top:5px;height:1.6px;background:#5a5e68}
+.quebra::before{left:0;width:42%;transform:rotate(-7deg);transform-origin:right}
+.quebra::after{right:0;width:42%;transform:rotate(9deg);transform-origin:left}
+.fecho-prob{margin:10vh 0 0;font-size:clamp(34px,4.6vw,72px);letter-spacing:-.04em;line-height:1;font-weight:600}
+.fecho-prob .serif{color:var(--azul);font-size:1.1em}
+
+/* ---------- SISTEMA ---------- */
+.sistema{padding:16vh clamp(20px,3.4vw,48px) 12vh;overflow:hidden}
+.sistema h2{font-size:clamp(34px,4.3vw,68px);max-width:24ch}
+.sistema h2 .serif{display:block;color:var(--azul);font-size:1.08em;max-width:26ch}
+.anel-wrap{position:relative;margin:9vh auto 0;max-width:1060px;aspect-ratio:1240/440}
+.anel-wrap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.anel{fill:none;stroke:var(--azul);stroke-width:2}
+.anel-fantasma{fill:none;stroke:var(--azul);stroke-width:1;opacity:.18;stroke-dasharray:2 7}
+.frag{fill:none;stroke:var(--nevoa);stroke-width:2;stroke-linecap:round}
+.pilar-no{position:absolute;transform:translate(-50%,-50%);text-align:center;width:200px}
+.pilar-no .ponto{width:16px;height:16px;border-radius:50%;background:var(--papel);border:2px solid var(--azul);margin:0 auto 12px;box-shadow:0 0 0 7px var(--papel)}
+.pilar-no b{display:block;font-size:24px;letter-spacing:-.03em;font-weight:600}
+.pilar-no span{font-size:14px;color:var(--grafite)}
+.pilar-no.baixo{transform:translate(-50%,-14px)}
+.pilar-no.cima{transform:translate(-50%,calc(-100% + 14px))}
+.pilar-no.cima .ponto{margin:12px auto 0;order:2}
+.pilar-no.cima{display:flex;flex-direction:column}
+.centro-anel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}
+.centro-anel .serif{font-size:clamp(26px,2.6vw,40px);display:block;line-height:1.05}
+.centro-anel .mini{display:block;margin-top:8px}
+.sobe{position:absolute;right:3%;top:-4%;font-size:14px;color:var(--azul);display:flex;align-items:center;gap:8px}
+.lista-vertical{display:none}
+
+/* ---------- PILARES ---------- */
+.pilares{padding:14vh clamp(20px,3.4vw,48px)}
+.pilares-grade{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(30px,5vw,90px);align-items:center;min-height:76vh}
+.pilares .rotulo{font-size:14px;color:var(--grafite);margin-bottom:26px}
+.indice{list-style:none;margin:0;padding:0}
+.indice li{display:flex;align-items:baseline;gap:18px;padding:6px 0;color:#c4c5c3;transition:color .4s}
+.indice li b{font-size:clamp(34px,4vw,62px);font-weight:600;letter-spacing:-.045em;line-height:1.02}
+.indice li small{font-size:13px;font-variant-numeric:tabular-nums}
+.indice li.ativo{color:var(--tinta)}
+.indice li.ativo small{color:var(--azul)}
+.desc-pilar{margin-top:28px;max-width:38ch;min-height:120px}
+.desc-pilar .servico{font-size:13.5px;font-weight:600;color:var(--azul);display:flex;align-items:center;gap:8px}
+.desc-pilar .servico::before{content:"";width:22px;height:1.6px;background:var(--azul)}
+.desc-pilar p{margin:8px 0 0;font-size:19px;line-height:1.45;color:#2b2e35}
+.palco{position:relative;aspect-ratio:1/0.86;border-radius:var(--borda);background:var(--papel-2);border:1px solid var(--linha);overflow:hidden}
+.demo{position:absolute;inset:0;padding:clamp(22px,3vw,44px);display:none;flex-direction:column;justify-content:center}
+.demo.on{display:flex}
+/* demo 1 busca */
+.busca{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:14px 20px;display:flex;gap:12px;align-items:center;font-size:16px;box-shadow:0 12px 30px -20px rgba(0,0,0,.25)}
+.busca svg{width:18px;height:18px;stroke:var(--grafite);fill:none;stroke-width:2}
+.resposta-ia{margin-top:20px;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px 22px}
+.resposta-ia .mini{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.resposta-ia .mini::before{content:"✦";color:var(--azul)}
+.resposta-ia p{margin:0;font-size:17px;line-height:1.5}
+.cita{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;padding:6px 11px;border-radius:999px;background:var(--azul-suave);color:var(--azul);font-weight:600}
+.resultados{margin-top:14px;display:grid;gap:8px}
+.res{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:12px 16px;font-size:15px}
+.res.top{border-color:var(--azul);box-shadow:0 0 0 3px var(--azul-suave)}
+.res .est{color:#e6a817;letter-spacing:1px;font-size:13px}
+.res small{color:var(--grafite)}
+/* demo 2 site */
+.navegador{background:#fff;border:1px solid var(--linha);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.barra-nav{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--linha);font-size:12px;color:var(--grafite)}
+.barra-nav i{width:9px;height:9px;border-radius:50%;background:#e2e0da}
+.barra-nav span{margin-left:12px;background:var(--papel);border-radius:6px;padding:3px 12px}
+.site-mini{display:grid;grid-template-columns:1.1fr .9fr;min-height:300px}
+.site-mini .txt{padding:28px 26px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.site-mini .txt small{font-size:12px;color:var(--grafite)}
+.site-mini .txt b{font-size:28px;letter-spacing:-.04em;line-height:1.02;font-weight:600}
+.site-mini .txt b em{font-family:var(--serif);font-weight:400}
+.site-mini .agendar{align-self:start;background:var(--tinta);color:#fff;border-radius:999px;font-size:13px;padding:10px 16px;font-weight:600}
+.site-mini .foto{background:linear-gradient(160deg,#e9e4da,#cfc6b8 60%,#b9ae9d);position:relative}
+.site-mini .foto::after{content:"foto da clínica";position:absolute;left:12px;bottom:10px;font-size:11px;color:#6d6457}
+.selos{display:flex;gap:8px;padding:14px 26px;border-top:1px solid var(--linha);font-size:12.5px;color:var(--grafite)}
+.selos span{border:1px solid var(--linha);border-radius:999px;padding:5px 10px}
+/* demos de conversa */
+.chat{display:flex;flex-direction:column;gap:10px;max-width:440px;margin:0 auto;width:100%}
+.b{max-width:82%;padding:10px 14px 18px;border-radius:14px;font-size:15.5px;line-height:1.38;position:relative;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.b::after{content:attr(data-h);position:absolute;right:10px;bottom:4px;font-size:10.5px;color:#7d8086}
+.b.eu{align-self:flex-end;background:var(--wa-bolha)}
+.b.ela{align-self:flex-start;background:#fff}
+.b.ela .quem{display:block;font-size:12px;font-weight:700;color:#0f8a5f;margin-bottom:2px}
+.cartao-g{align-self:flex-start;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:14px 16px;width:80%;font-size:14px}
+.cartao-g .est{font-size:24px;letter-spacing:3px;color:#e6a817}
+.cartao-g small{color:var(--grafite);display:block}
+.semana{align-self:flex-start;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:86%;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:12px}
+.semana div{font-size:11.5px;text-align:center;color:var(--grafite)}
+.semana div b{display:block;font-size:16px;color:var(--tinta);margin-top:2px}
+.semana .hor{grid-column:1/-1;display:flex;gap:6px;justify-content:center;margin-top:6px}
+.semana .hor span{border:1px solid var(--linha);border-radius:8px;padding:5px 9px;font-size:12.5px}
+.semana .hor span.sel{background:var(--azul);border-color:var(--azul);color:#fff}
+
+/* ---------- WHATSAPP ---------- */
+.wa{padding:14vh clamp(20px,3.4vw,48px)}
+.wa-grade{display:grid;grid-template-columns:minmax(0,1fr) 400px minmax(0,.7fr);gap:clamp(30px,4vw,70px);align-items:center;min-height:80vh}
+.wa h2{font-size:clamp(36px,4.4vw,70px);max-width:11ch}
+.wa h2 .serif{display:block;color:var(--azul)}
+.wa .intro{margin:22px 0 0;max-width:34ch;color:#2b2e35;font-size:18px}
+.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;padding:14px 0 14px 46px;position:relative;color:#b9bab7;font-size:18px;line-height:1.3;border-bottom:1px solid var(--linha);transition:color .35s}
+.passos li::before{content:counter(p);position:absolute;left:0;top:13px;width:28px;height:28px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:13px;font-weight:600}
+.passos li.ativo{color:var(--tinta)}
+.passos li.ativo::before{background:var(--azul);border-color:var(--azul);color:#fff}
+.passos li.feito{color:#6f727a}
+.celular{position:relative;width:400px;height:800px;max-height:84vh;border-radius:54px;background:#0d0f13;padding:12px;box-shadow:0 50px 90px -50px rgba(10,12,16,.55),inset 0 0 0 1.5px #2a2d35}
+.tela{position:relative;height:100%;border-radius:43px;overflow:hidden;background:var(--wa-fundo)}
+.ilha{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#0d0f13;z-index:5}
+.camada{position:absolute;inset:0;display:flex;flex-direction:column}
+.status{height:52px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:8px 30px 0;font-size:14px;font-weight:600}
+.wa-cab{display:flex;align-items:center;gap:10px;padding:8px 14px 10px;background:#f6f5f2;border-bottom:1px solid #e3dfd6;flex:none}
+.wa-cab .av{width:36px;height:36px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.wa-cab b{display:block;font-size:15.5px}
+.wa-cab small{font-size:12px;color:#6f727a}
+.conversa{flex:1;min-height:0;overflow:hidden;padding:10px 12px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end;background:var(--wa-fundo)}
+.conversa .b{font-size:13.5px;max-width:86%;padding:8px 12px 17px}
+.conversa .dia{align-self:center;font-size:11.5px;background:#fff;border-radius:8px;padding:4px 10px;color:#6f727a}
+.digitando{align-self:flex-start;background:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:4px}
+.digitando i{width:7px;height:7px;border-radius:50%;background:#a3a6ac;animation:pula 1s infinite}
+.digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes pula{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-3px);opacity:1}}
+.confirmado{align-self:center;display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--azul);border-radius:14px;padding:10px 14px;font-size:13.5px;box-shadow:0 0 0 4px var(--azul-suave)}
+.confirmado b{color:var(--azul)}
+.wa-barra{flex:none;display:flex;gap:8px;align-items:center;padding:8px 10px 26px;background:#f6f5f2}
+.wa-barra span{flex:1;background:#fff;border-radius:999px;padding:9px 14px;font-size:14px;color:#9a9da3}
+.wa-barra i{width:38px;height:38px;border-radius:50%;background:#0f8a5f;flex:none}
+/* telas anteriores do celular */
+.t-busca{background:#fff;padding:60px 18px 18px;gap:12px}
+.t-busca .busca{font-size:14px;padding:11px 16px}
+.t-busca .resposta-ia{margin-top:4px;padding:14px 16px}
+.t-busca .resposta-ia p{font-size:14px}
+.t-site{background:#fff}
+.t-site .foto-site{height:44%;background:linear-gradient(160deg,#e9e4da,#cfc6b8 60%,#b9ae9d);margin-top:52px}
+.t-site .corpo{padding:22px 20px;display:flex;flex-direction:column;gap:10px}
+.t-site b{font-size:30px;letter-spacing:-.04em;line-height:1}
+.t-site b em{font-family:var(--serif);font-weight:400}
+.t-site p{margin:0;font-size:14px;color:var(--grafite)}
+.t-site .bwa{margin-top:8px;display:flex;align-items:center;justify-content:center;gap:8px;background:#0f8a5f;color:#fff;border-radius:999px;padding:13px;font-weight:600;font-size:15px}
+.dedo{position:absolute;width:46px;height:46px;border-radius:50%;background:rgba(8,101,254,.25);border:2px solid var(--azul);left:50%;bottom:21%;transform:translate(-50%,0);opacity:0}
+.legenda-wa{margin-top:16px;text-align:center}
+
+/* ---------- DIAGNÓSTICO ---------- */
+.diag{padding:16vh clamp(20px,3.4vw,48px) 14vh}
+.diag-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);align-items:start}
+.diag h2{font-size:clamp(38px,5vw,80px);max-width:12ch}
+.diag h2 .serif{display:block}
+.diag .intro{margin:24px 0 0;max-width:36ch;font-size:19px;color:#2b2e35}
+.painel{background:var(--papel-2);border:1px solid var(--linha);border-radius:var(--borda);padding:clamp(22px,3vw,40px)}
+.painel h3{margin:0 0 18px;font-size:22px;letter-spacing:-.02em;font-weight:600}
+.dores{display:grid;gap:10px}
+.dores button{display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;border:1px solid var(--linha);background:#fff;border-radius:16px;padding:15px 18px;font-size:16.5px;min-height:56px;transition:border-color .2s,box-shadow .2s}
+.dores button small{font-size:12.5px;color:var(--grafite);white-space:nowrap}
+.dores button[aria-pressed=true]{border-color:var(--azul);box-shadow:0 0 0 3px var(--azul-suave)}
+.dores button[aria-pressed=true] small{color:var(--azul);font-weight:600}
+.mini-anel{display:flex;align-items:center;gap:0;margin:26px 0 8px}
+.mini-anel span{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;color:var(--grafite);position:relative}
+.mini-anel span::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid var(--linha);background:#fff;position:relative;z-index:1}
+.mini-anel span::after{content:"";position:absolute;top:7px;left:50%;width:100%;height:2px;background:var(--linha)}
+.mini-anel span:last-child::after{display:none}
+.mini-anel span.on{color:var(--tinta);font-weight:600}
+.mini-anel span.on::before{border-color:var(--azul);background:var(--azul)}
+.resultado{margin:18px 0 22px;font-size:18px;line-height:1.4;min-height:52px}
+.resultado b{color:var(--azul)}
+.painel .btn{width:100%;justify-content:center;padding:18px 24px;font-size:16.5px}
+.painel .mini{margin-top:12px;text-align:center}
+
+/* ---------- FINAL ---------- */
+.final{padding:12px}
+.final-caixa{position:relative;border-radius:var(--borda);background:var(--noite);color:var(--papel);min-height:calc(100vh - 24px);padding:clamp(30px,5vw,72px);display:grid;grid-template-rows:1fr auto;overflow:hidden}
+.final h2{align-self:center;margin:0;font-weight:600;font-size:clamp(48px,9vw,150px);line-height:.88;letter-spacing:-.055em}
+.final h2 .serif{display:block;color:var(--azul);font-size:1.1em;letter-spacing:-.03em}
+.final .rodape{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-top:1px solid var(--noite-linha);padding-top:28px}
+.final .rodape p{margin:0;color:#8b8f98;font-size:14.5px}
+.final .fio-final{position:absolute;inset:0;pointer-events:none}
+.final .fio-final path{fill:none;stroke:var(--azul);stroke-width:1.6}
+.final .marca-grande{position:absolute;right:clamp(30px,5vw,72px);top:150px;width:64px}
+
+/* ---------- MODO QUADRO (para as capturas) ---------- */
+html.quadro section,html.quadro .hero-b,html.quadro .transicao{display:none}
+html.quadro section.on{display:block}
+html.quadro .hero.on{display:grid}
+html.quadro .hero-b.on,html.quadro .transicao.on{display:block}
+html.quadro section.on{min-height:100vh}
+html.quadro #frags{display:none}
+html.quadro{scrollbar-width:none}html.quadro::-webkit-scrollbar{display:none}
+html.quadro .problema.on,html.quadro .sistema.on,html.quadro .diag.on{padding-top:12vh;padding-bottom:8vh}
+html.quadro .pilares.on,html.quadro .wa.on{padding-top:9vh;padding-bottom:5vh}
+html.quadro.v-b .hero{display:none}
+html.v-b:not(.quadro) .hero{display:none}
+html.v-b:not(.quadro) .hero-b{display:block}
+
+/* ---------- celular ---------- */
+@media (max-width:760px){
+  body{font-size:16px}
+  .nav{display:none}
+  .topo{padding:16px 18px}
+  .topo .btn{padding:9px 14px;font-size:13.5px}
+  .hero{padding:92px 18px 28px}
+  .segmentos{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:0 18px;scrollbar-width:none}
+  .segmentos span{display:none}
+  .segmentos button{white-space:nowrap;flex:none}
+  .no{display:none}
+  .titulo-hero{font-size:12.4vw;margin-top:5vh}
+  .titulo-hero .serif,.cena-foto h1 .serif{white-space:normal}
+  .aviso-wa{position:relative;right:auto;top:auto;width:100%;margin:26px 0 0;}
+  .base-hero{grid-template-columns:1fr;gap:0;margin-top:26px}
+  .base-hero p{font-size:17px}
+  .acoes{flex-direction:column;align-items:stretch}
+  .acoes .btn{justify-content:center}
+  .acoes .link-seta{align-self:center}
+  .fio{display:none}
+  .problema,.sistema,.pilares,.wa,.diag{padding-left:18px;padding-right:18px}
+  .cronologia li{grid-template-columns:1fr;gap:6px;padding:22px 0}
+  .quebra{width:120px;margin:6px 0}
+  .anel-wrap{display:none}
+  .lista-vertical{display:block;margin:7vh 0 0;list-style:none;padding:0 0 0 30px;position:relative}
+  .lista-vertical::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--azul)}
+  .lista-vertical li{position:relative;padding:0 0 30px}
+  .lista-vertical li::before{content:"";position:absolute;left:-30px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--papel);border:2px solid var(--azul)}
+  .lista-vertical b{display:block;font-size:30px;letter-spacing:-.04em;font-weight:600;line-height:1.05}
+  .lista-vertical span{font-size:14.5px;color:var(--grafite)}
+  .lista-vertical .volta{color:var(--azul);font-size:14px;padding:0}
+  .lista-vertical .volta::before{display:none}
+  .pilares-grade{grid-template-columns:1fr;min-height:0}
+  .indice{display:flex;gap:16px;overflow-x:auto;margin:0 -18px;padding:0 18px;scrollbar-width:none}
+  .indice li b{font-size:30px;white-space:nowrap}
+  .indice li small{display:none}
+  .desc-pilar{min-height:0;margin-top:16px}
+  .palco{aspect-ratio:auto;min-height:440px}
+  .site-mini{grid-template-columns:1fr}
+  .site-mini .foto{min-height:110px;order:-1}
+  .wa-grade{grid-template-columns:1fr;min-height:0}
+  .wa .lado-passos{display:none}
+  .wa h2{font-size:34px}
+  .wa .intro{display:none}
+  .wa .passo-atual{margin:12px 0 18px}
+  .celular{width:100%;height:auto;aspect-ratio:400/800;max-height:none;border-radius:46px}
+  .passo-atual{display:block!important}
+  .diag-grade{grid-template-columns:1fr}
+  .dores button small{display:none}
+  .final{padding:8px}
+  .final-caixa{padding:28px 22px;min-height:calc(100vh - 16px)}
+  .final h2{font-size:15vw}
+  .final .rodape .btn{width:100%;justify-content:center}
+  .vidro{right:6%;bottom:36%;width:auto;left:6%}
+  .cena-foto{padding:96px 22px 28px}
+  .cena-foto .base{flex-direction:column;align-items:stretch}
+}
+.passo-atual{display:none;margin:18px 0 14px;font-size:15px;color:var(--grafite)}
+.passo-atual b{color:var(--tinta)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#hero" aria-label="GrowLift, início">
+    <svg viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"/><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"/></svg>
+    GrowLift
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#sistema">O sistema</a><a href="#pilares">Como funciona</a><a href="#wa">Na prática</a><a href="#diag">Diagnóstico</a>
+  </nav>
+  <a class="btn" href="#diag">Diagnóstico grátis <span class="seta">→</span></a>
+</header>
+
+<main>
+<!-- CENA 01 · HERO A (tipográfico) -->
+<section class="hero" id="hero" data-q="hero-a transicao-base">
+  <svg class="fio" id="fioHero" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path id="fioHeroPath" d="M-10 640 C 300 640, 520 640, 760 600 S 1000 390, 1068 372"/></svg>
+  <div class="segmentos" role="group" aria-label="Escolha o seu tipo de negócio">
+    <span>Para</span>
+    <button aria-pressed="true" data-seg="clinica">Clínicas</button>
+    <button aria-pressed="false" data-seg="assist">Assistência técnica</button>
+    <button aria-pressed="false" data-seg="solar">Energia solar</button>
+    <button aria-pressed="false" data-seg="outro">Outros negócios</button>
+  </div>
+  <h1 class="titulo-hero" id="tituloHero"><span class="troca" data-k="sujeito">Sua clínica</span> merece mais <span class="troca" data-k="objeto">pacientes</span>, <span class="serif">não mais trabalho.</span></h1>
+  <div class="aviso-wa" id="avisoWa">
+    <div class="cab"><span class="ico-wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><b>WhatsApp</b> · agora</div>
+    <div class="msg" data-k="msg">“Oi! Vocês atendem sábado de manhã? Queria marcar uma avaliação.”</div>
+    <div class="respondida"><i>✓</i> Respondida e agendada pela IA</div>
+  </div>
+  <span class="no" id="noHero" style="right:calc(clamp(20px,6vw,96px) + 330px - 5px);top:calc(31% + 52px)" aria-hidden="true"></span>
+  <div class="base-hero">
+    <div>
+      <p>Conectamos presença digital, inteligência artificial e automação para transformar oportunidades em crescimento.</p>
+      <div class="acoes">
+        <a class="btn cheio" href="#diag">Fazer diagnóstico grátis <span class="seta">→</span></a>
+        <a class="link-seta" href="#sistema">Ver o sistema funcionando ↓</a>
+      </div>
+    </div>
+    <p class="sim" style="margin:0">Conversa ilustrativa.</p>
+  </div>
+</section>
+
+<!-- CENA 01 · HERO B (cinematográfico) -->
+<div class="hero-b" id="heroB" data-q="hero-b">
+  <div class="cena-foto">
+    <div class="tempo"><span>22:47</span><span>Recepção fechada</span></div>
+    <span class="nota-foto">Foto a produzir: recepção de clínica à noite, celular aceso no balcão</span>
+    <div class="vidro">
+      <div class="cab" style="display:flex;gap:10px;align-items:center;font-size:12.5px;opacity:.8"><span class="ico-wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span>WhatsApp · agora</div>
+      <div style="margin:8px 0 10px">“Oi! Vocês atendem sábado de manhã?”</div>
+      <div class="respondida"><i>✓</i> Respondida e agendada pela IA</div>
+    </div>
+    <h1>Sua clínica merece mais pacientes, <span class="serif">não mais trabalho.</span></h1>
+    <div class="base">
+      <p>Conectamos presença digital, inteligência artificial e automação para transformar oportunidades em crescimento.</p>
+      <a class="btn claro" href="#diag">Fazer diagnóstico grátis <span class="seta">→</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- TRANSIÇÃO hero → problema (quadro estático do meio do movimento) -->
+<div class="transicao" id="transicao" data-q="transicao"></div>
+
+<!-- CENA 02 · O PROBLEMA -->
+<section class="problema noite" id="problema" data-q="problema" data-tema="escuro">
+  <p class="mini" style="margin:0 0 22px">O dia de uma paciente que quase chegou até você</p>
+  <h2>Ela queria marcar. <span class="serif">Só não conseguiu.</span></h2>
+  <ol class="cronologia" id="cronologia">
+    <li><span class="hora">09:12</span><span class="faz">Pesquisou “dentista perto de mim”.</span><span class="quebra" aria-hidden="true"></span><span class="perde">A clínica não apareceu.</span></li>
+    <li><span class="hora">09:15</span><span class="faz">Achou o Instagram e abriu o site.</span><span class="quebra" aria-hidden="true"></span><span class="perde">Não achou como marcar.</span></li>
+    <li><span class="hora">22:47</span><span class="faz">Mandou mensagem no WhatsApp.</span><span class="quebra" aria-hidden="true"></span><span class="perde">Ninguém respondeu até o dia seguinte.</span></li>
+    <li><span class="hora">Sexta</span><span class="faz">Saiu feliz da consulta.</span><span class="quebra" aria-hidden="true"></span><span class="perde">Ninguém pediu uma avaliação.</span></li>
+    <li><span class="hora">6 meses depois</span><span class="faz">Era hora de voltar.</span><span class="quebra" aria-hidden="true"></span><span class="perde">Ninguém lembrou dela.</span></li>
+  </ol>
+  <p class="fecho-prob">Não falta cliente. <span class="serif">Falta conexão.</span></p>
+</section>
+
+<!-- CENA 03 · O SISTEMA -->
+<section class="sistema" id="sistema" data-q="sistema">
+  <h2>Seu negócio não precisa de mais ferramentas. <span class="serif">Precisa de um sistema que faça tudo funcionar junto.</span></h2>
+  <div class="anel-wrap" id="anelWrap">
+    <svg viewBox="0 0 1240 440" aria-hidden="true">
+      <path class="anel-fantasma" d="M220 70 H1020 A150 150 0 0 1 1020 370 H220 A150 150 0 0 1 220 70 Z" transform="translate(0,-34)"/>
+      <path class="anel" id="anel" d="M220 70 H1020 A150 150 0 0 1 1020 370 H220 A150 150 0 0 1 220 70 Z"/>
+      <g id="frags"><path class="frag" d="M140 120 l60 -20"/><path class="frag" d="M560 40 l70 18"/><path class="frag" d="M1110 140 l40 50"/><path class="frag" d="M880 400 l-60 10"/><path class="frag" d="M300 390 l-70 -14"/></g>
+    </svg>
+    <div class="pilar-no cima" style="left:17.7%;top:15.9%"><b>Encontrar</b><span>SEO e GEO</span><div class="ponto"></div></div>
+    <div class="pilar-no cima" style="left:50%;top:15.9%"><b>Confiar</b><span>Criação de sites</span><div class="ponto"></div></div>
+    <div class="pilar-no cima" style="left:82.3%;top:15.9%"><b>Conversar</b><span>IA no WhatsApp</span><div class="ponto"></div></div>
+    <div class="pilar-no baixo" style="left:66%;top:84.1%"><div class="ponto"></div><b>Recomendar</b><span>Pós-avaliação automática</span></div>
+    <div class="pilar-no baixo" style="left:34%;top:84.1%"><div class="ponto"></div><b>Voltar</b><span>Reativação de clientes</span></div>
+    <div class="centro-anel"><span class="serif">Um sistema,<br>cinco movimentos.</span><span class="mini">E cada volta começa mais alta.</span></div>
+  </div>
+  <ol class="lista-vertical">
+    <li><b>Encontrar</b><span>SEO e GEO: aparecer no Google e nas respostas de IA.</span></li>
+    <li><b>Confiar</b><span>Criação de sites: o visitante entende e chama.</span></li>
+    <li><b>Conversar</b><span>IA no WhatsApp: ninguém fica sem resposta.</span></li>
+    <li><b>Recomendar</b><span>Pós-avaliação automática: quem gostou conta no Google.</span></li>
+    <li><b>Voltar</b><span>Reativação de clientes: quem sumiu é lembrado.</span></li>
+    <li class="volta">↺ E o ciclo recomeça, mais alto.</li>
+  </ol>
+</section>
+
+<!-- CENA 04 · COMO FUNCIONA (5 pilares) -->
+<section class="pilares" id="pilares" data-q="pilar-1 pilar-2 pilar-3 pilar-4 pilar-5">
+  <div class="pilares-grade">
+    <div>
+      <div class="rotulo">Como funciona, movimento por movimento</div>
+      <ol class="indice" id="indice">
+        <li class="ativo"><small>01</small><b>Encontrar</b></li>
+        <li><small>02</small><b>Confiar</b></li>
+        <li><small>03</small><b>Conversar</b></li>
+        <li><small>04</small><b>Recomendar</b></li>
+        <li><small>05</small><b>Voltar</b></li>
+      </ol>
+      <div class="desc-pilar" id="descPilar"></div>
+    </div>
+    <div class="palco" id="palco">
+      <div class="demo on" data-d="1">
+        <div class="busca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>dentista em Moema que atende sábado</span></div>
+        <div class="resposta-ia"><div class="mini">Resposta de IA</div><p>A <b>Clínica Aurora</b>, em Moema, atende aos sábados de manhã e agenda avaliações pelo WhatsApp.</p><span class="cita">clinicaaurora.com.br ↗</span></div>
+        <div class="resultados">
+          <div class="res top"><span><b>Clínica Aurora</b><br><small>Odontologia · Moema · aberto sábado</small></span><span class="est">★★★★★</span></div>
+          <div class="res"><span>Outra clínica<br><small>Odontologia · Vila Olímpia</small></span><span class="est" style="color:#c9c9c9">★★★★☆</span></div>
+        </div>
+        <p class="sim" style="margin:14px 0 0">Simulação. Clínica fictícia.</p>
+      </div>
+      <div class="demo" data-d="2">
+        <div class="navegador">
+          <div class="barra-nav"><i></i><i></i><i></i><span>clinicaaurora.com.br</span></div>
+          <div class="site-mini">
+            <div class="txt"><small>Clínica Aurora · Moema</small><b>Odontologia <em>sem pressa</em>, perto de você.</b><span class="agendar">Agendar pelo WhatsApp</span></div>
+            <div class="foto"></div>
+          </div>
+          <div class="selos"><span>Especialidades</span><span>Equipe</span><span>Como chegar</span><span>Dúvidas</span></div>
+        </div>
+        <p class="sim" style="margin:14px 0 0">Exemplo de página. Clínica fictícia.</p>
+      </div>
+      <div class="demo" data-d="3">
+        <div class="chat">
+          <div class="b eu" data-h="22:47">Oi! Vocês fazem clareamento?</div>
+          <div class="b ela" data-h="22:47"><span class="quem">Lia · Clínica Aurora</span>Fazemos sim! O primeiro passo é uma avaliação com a Dra. Helena. Prefere manhã ou fim de tarde?</div>
+          <div class="b eu" data-h="22:48">Fim de tarde</div>
+        </div>
+        <p class="sim" style="margin:18px auto 0;text-align:center">A conversa inteira está logo abaixo ↓</p>
+      </div>
+      <div class="demo" data-d="4">
+        <div class="chat">
+          <div class="b ela" data-h="18:40"><span class="quem">Lia · Clínica Aurora</span>Oi, Ana! Como foi sua avaliação hoje?</div>
+          <div class="b eu" data-h="18:52">Amei, todo mundo super atencioso!</div>
+          <div class="b ela" data-h="18:52"><span class="quem">Lia · Clínica Aurora</span>Que bom! Se puder contar isso no Google, ajuda muito quem está procurando. É só tocar aqui.</div>
+          <div class="cartao-g"><small>Avaliar no Google · Clínica Aurora</small><div class="est">★★★★★</div><small>“Atendimento atencioso do começo ao fim.”</small></div>
+        </div>
+      </div>
+      <div class="demo" data-d="5">
+        <div class="chat">
+          <div class="b ela" data-h="10:05"><span class="quem">Lia · Clínica Aurora</span>Oi, Ana! Já faz 6 meses da sua limpeza. Quer que eu veja um horário pra você?</div>
+          <div class="b eu" data-h="10:21">Quero sim! Pode ser semana que vem</div>
+          <div class="semana"><div>seg<b>12</b></div><div>ter<b>13</b></div><div>qua<b>14</b></div><div>qui<b>15</b></div><div>sex<b>16</b></div><div class="hor"><span>qua 9h</span><span class="sel">qui 17h30</span><span>sex 11h</span></div></div>
+        </div>
+        <p class="sim" style="margin:14px auto 0;text-align:center">Só para quem autorizou receber mensagens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENA 05 · WHATSAPP -->
+<section class="wa" id="wa" data-q="whatsapp whatsapp-inicio">
+  <div class="wa-grade">
+    <div>
+      <h2>Ana encontrou a clínica às 22h47. <span class="serif">E marcou.</span></h2>
+      <p class="intro">Do Google até a agenda, sem ninguém da equipe precisar pegar o celular.</p>
+      <p class="passo-atual" id="passoAtual"><b>6.</b> Recebe a confirmação e o lembrete.</p>
+    </div>
+    <div>
+      <div class="celular"><div class="ilha"></div><div class="tela" id="tela">
+        <div class="camada t-busca" id="tBusca">
+          <div class="busca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>clareamento dental Moema</span></div>
+          <div class="resposta-ia"><div class="mini">Resposta de IA</div><p>A <b>Clínica Aurora</b> faz clareamento em Moema e agenda avaliação pelo WhatsApp.</p><span class="cita">clinicaaurora.com.br ↗</span></div>
+          <div class="res top" style="font-size:13.5px"><span><b>Clínica Aurora</b><br><small>Odontologia · Moema</small></span><span class="est">★★★★★</span></div>
+        </div>
+        <div class="camada t-site" id="tSite">
+          <div class="foto-site"></div>
+          <div class="corpo"><small class="mini">Clínica Aurora · Moema</small><b>Odontologia <em>sem pressa</em>.</b><p>Clareamento, implantes e ortodontia. Seg a sáb.</p><span class="bwa">Agendar pelo WhatsApp</span></div>
+          <span class="dedo" id="dedo"></span>
+        </div>
+        <div class="camada" id="tChat">
+          <div class="status"><span>22:47</span><span>●●● ▮</span></div>
+          <div class="wa-cab"><span class="av">A</span><span><b>Clínica Aurora</b><small>online</small></span></div>
+          <div class="conversa" id="conversa">
+            <span class="dia">Hoje</span>
+            <div class="b eu m" data-h="22:47">Oi! Vi o site de vocês. Queria marcar uma avaliação pra clareamento</div>
+            <div class="b ela m" data-h="22:47"><span class="quem">Lia · Clínica Aurora</span>Oi, Ana! Que bom que chamou 😊 A avaliação é com a Dra. Helena. Prefere manhã ou fim de tarde?</div>
+            <div class="b eu m" data-h="22:48">Fim de tarde, se der quinta</div>
+            <div class="b ela m" data-h="22:48"><span class="quem">Lia · Clínica Aurora</span>Quinta tenho 17h30 ou 18h15. Qual fica melhor?</div>
+            <div class="b eu m" data-h="22:48">17h30!</div>
+            <div class="b ela m" data-h="22:49"><span class="quem">Lia · Clínica Aurora</span>Pronto, Ana: quinta, 17h30, com a Dra. Helena. Te mando um lembrete na quarta.</div>
+            <div class="confirmado m"><span>📅</span><span><b>Agendado</b> · Qui, 17h30 · Avaliação</span></div>
+          </div>
+          <div class="wa-barra"><span>Mensagem</span><i></i></div>
+        </div>
+      </div></div>
+      <p class="sim legenda-wa">Simulação ilustrativa. Clínica e pessoas fictícias.</p>
+    </div>
+    <div class="lado-passos">
+      <ol class="passos" id="passos">
+        <li>Encontra a clínica no Google.</li>
+        <li>Entra no site.</li>
+        <li>Toca em “Agendar pelo WhatsApp”.</li>
+        <li>Manda a mensagem, às 22h47.</li>
+        <li>A IA responde na hora, com os horários reais.</li>
+        <li>Recebe a confirmação e o lembrete.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- CENA 06 · DIAGNÓSTICO -->
+<section class="diag" id="diag" data-q="diagnostico">
+  <div class="diag-grade">
+    <div>
+      <h2>Cada negócio trava num lugar <span class="serif">diferente.</span></h2>
+      <p class="intro">A gente olha o seu caso e monta a combinação certa, começando pelo que mais dói. Sem pacote pronto.</p>
+    </div>
+    <div class="painel">
+      <h3>Onde está travando hoje?</h3>
+      <div class="dores" id="dores">
+        <button aria-pressed="false" data-p="1">Pouca gente me acha no Google <small>Encontrar</small></button>
+        <button aria-pressed="false" data-p="2">Visitam o site, mas não chamam <small>Confiar</small></button>
+        <button aria-pressed="true" data-p="3">Mensagem fica sem resposta <small>Conversar</small></button>
+        <button aria-pressed="false" data-p="4">Quase ninguém avalia a gente <small>Recomendar</small></button>
+        <button aria-pressed="true" data-p="5">Cliente antigo não volta <small>Voltar</small></button>
+      </div>
+      <div class="mini-anel" id="miniAnel"><span>Encontrar</span><span>Confiar</span><span>Conversar</span><span>Recomendar</span><span>Voltar</span></div>
+      <p class="resultado" id="resultado"></p>
+      <a class="btn cheio" href="#final">Descubra o que seu negócio está deixando de aproveitar <span class="seta">→</span></a>
+      <p class="mini">Diagnóstico gratuito pelo WhatsApp. Quem lê é gente: Lucas e Antônio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CENA 07 · ENCERRAMENTO -->
+<section class="final" id="final" data-q="final" data-tema="escuro">
+  <div class="final-caixa noite">
+    <svg class="fio-final" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path id="fioFinal" d="M-10 150 C 400 150, 700 330, 1000 250 S 1290 176, 1346 176"/></svg>
+    <svg class="marca-grande" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"/><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"/></svg>
+    <h2><span data-k="final">Seu próximo paciente</span> <span class="serif">já está procurando.</span></h2>
+    <div class="rodape">
+      <p>GrowLift · São Paulo · atendemos todo o Brasil<br>Sites, SEO e GEO, IA no WhatsApp, avaliações e reativação. Tudo junto.</p>
+      <a class="btn claro" href="#diag">Fazer diagnóstico grátis <span class="seta">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const html=document.documentElement;
+
+/* ----- segmentos do hero ----- */
+const SEG={
+  clinica:{sujeito:"Sua clínica",objeto:"pacientes",msg:"“Oi! Vocês atendem sábado de manhã? Queria marcar uma avaliação.”",final:"Seu próximo paciente"},
+  assist:{sujeito:"Sua assistência",objeto:"chamados",msg:"“Meu ar-condicionado parou. Vocês conseguem vir amanhã?”",final:"Seu próximo cliente"},
+  solar:{sujeito:"Sua empresa solar",objeto:"projetos",msg:"“Quanto eu economizaria com placa solar? Minha conta vem alta.”",final:"Seu próximo cliente"},
+  outro:{sujeito:"Seu negócio",objeto:"clientes",msg:"“Oi! Vocês têm horário essa semana?”",final:"Seu próximo cliente"}
+};
+function aplicaSeg(k,anima){
+  const d=SEG[k]; if(!d) return;
+  $$('.segmentos button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.seg===k));
+  $$('[data-k]').forEach(el=>{
+    const v=d[el.dataset.k]; if(v==null) return;
+    if(anima && window.gsap){gsap.to(el,{yPercent:-30,opacity:0,duration:.22,ease:"power2.in",onComplete:()=>{el.textContent=v;gsap.fromTo(el,{yPercent:30,opacity:0},{yPercent:0,opacity:1,duration:.5,ease:"expo.out"})}})}
+    else el.textContent=v;
+  });
+}
+$$('.segmentos button').forEach(b=>b.addEventListener('click',()=>aplicaSeg(b.dataset.seg,true)));
+
+/* ----- pilares ----- */
+const PIL=[
+  ["SEO e GEO","Aparecer quando alguém procura, no Google e nas respostas de inteligência artificial."],
+  ["Criação de sites","Um site que passa confiança em segundos e leva direto para a conversa."],
+  ["IA no WhatsApp","Resposta na hora, de dia e de noite, com as informações reais do seu negócio."],
+  ["Pós-avaliação automática","Depois do atendimento, quem gostou é convidado a contar no Google."],
+  ["Reativação de clientes","Quem não volta há meses recebe um lembrete no momento certo."]
+];
+function pilar(n){
+  $$('#indice li').forEach((li,i)=>li.classList.toggle('ativo',i===n-1));
+  $$('.demo').forEach(d=>d.classList.toggle('on',d.dataset.d==String(n)));
+  const [s,t]=PIL[n-1]; $('#descPilar').innerHTML='<div class="servico">'+s+'</div><p>'+t+'</p>';
+}
+pilar(1);
+$$('#indice li').forEach((li,i)=>li.addEventListener('click',()=>pilar(i+1)));
+
+/* ----- diagnóstico ----- */
+const NOMES=["Encontrar","Confiar","Conversar","Recomendar","Voltar"];
+function diag(){
+  const on=$$('#dores button').filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>+b.dataset.p);
+  $$('#miniAnel span').forEach((s,i)=>s.classList.toggle('on',on.includes(i+1)));
+  $('#resultado').innerHTML=on.length?'Pelo que você marcou, o começo seria <b>'+on.map(i=>NOMES[i-1]).join(' + ')+'</b>. No diagnóstico a gente confirma.':'Marque o que mais atrapalha hoje.';
+}
+$$('#dores button').forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');diag()}));
+diag();
+
+/* ----- modo quadro (#q-...) para as capturas ----- */
+const h=location.hash.slice(1);
+const quadro=h.startsWith('q-')?h.slice(2):null;
+if(h==='b'||quadro==='hero-b') html.classList.add('v-b');
+const seg=(h.match(/seg-(\w+)/)||[])[1];
+if(quadro){
+  html.classList.add('quadro');
+  const nome=quadro.replace(/-seg-\w+$/,'');
+  $$('[data-q]').forEach(s=>{if(s.dataset.q.split(' ').includes(nome)) s.classList.add('on')});
+  if(nome.startsWith('pilar-')) pilar(+nome.split('-')[1]);
+  if(nome==='whatsapp'){ $('#tBusca').style.display='none';$('#tSite').style.display='none';$$('#passos li').forEach((l,i)=>l.classList.add(i<5?'feito':'ativo')) }
+  if(nome==='whatsapp-inicio'){ $('#tSite').style.display='none';$('#tChat').style.display='none';$$('#passos li')[0].classList.add('ativo');$('#passoAtual').innerHTML='<b>1.</b> Encontra a clínica no Google.' }
+  const escuro=$('section.on[data-tema=escuro]')||nome==='hero-b'||nome==='transicao';
+  $('#topo').classList.toggle('escuro',!!escuro);
+  if(nome==='transicao') montaTransicao();
+}
+if(seg) aplicaSeg(seg,false);
+addEventListener('hashchange',()=>{const n=location.hash.slice(1);if(quadro||n.startsWith('q-')||n==='b')location.reload()});
+
+function montaTransicao(){
+  // quadro do meio: a noite "abre" a partir do aviso do WhatsApp
+  const t=$('#transicao');
+  const heroClone=$('#hero').cloneNode(true); heroClone.removeAttribute('id'); heroClone.style.position='absolute'; heroClone.style.inset='0'; heroClone.style.display='grid';
+  heroClone.querySelectorAll('.titulo-hero').forEach(e=>{e.style.transform='translateY(-6vh) scale(.94)';e.style.transformOrigin='left center';e.style.opacity='.55'});
+  const noiteDiv=document.createElement('div');
+  noiteDiv.className='noite';
+  noiteDiv.style.cssText='position:absolute;inset:0;clip-path:circle(46% at 74% 40%);display:grid;place-items:center;padding:0 6vw';
+  noiteDiv.innerHTML='<div style="text-align:left;max-width:900px;margin-left:30vw"><div class="mini" style="margin-bottom:18px">Enquanto isso, do outro lado</div><div style="font-weight:600;font-size:clamp(70px,11vw,170px);letter-spacing:-.06em;line-height:.85">22:47<span class="serif" style="display:block;font-size:.42em;color:#c9ccd3;letter-spacing:-.02em;margin-top:.25em">Alguém quer marcar.<br>Ninguém responde.</span></div></div>';
+  t.style.position='relative';t.append(heroClone,noiteDiv);
+  const anel=document.createElement('div');
+  anel.style.cssText='position:absolute;left:74%;top:40%;width:92vmax;height:92vmax;transform:translate(-50%,-50%);border-radius:50%;border:1.6px solid #0865FE;pointer-events:none;clip-path:inset(0)';
+  t.append(anel);
+  $('#topo').classList.remove('escuro');
+}
+
+/* ----- movimento (só no modo normal) ----- */
+const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!quadro && !reduz && window.gsap && window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger, window.SplitText||{});
+  const desk=matchMedia('(min-width:761px)').matches;
+
+  // CENA 01: título sobe linha a linha, fio se desenha até o aviso
+  if(window.SplitText){
+    const st=new SplitText('#tituloHero',{type:'lines',mask:'lines'});
+    gsap.from(st.lines,{yPercent:110,duration:1.2,ease:'expo.out',stagger:.09,delay:.15});
+  }
+  const fp=$('#fioHeroPath');
+  if(fp){const L=fp.getTotalLength();gsap.fromTo(fp,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:1.6,ease:'power3.inOut',delay:.7})}
+  gsap.from('#avisoWa',{y:24,opacity:0,duration:.9,ease:'expo.out',delay:1.5});
+  gsap.from('#avisoWa .respondida',{opacity:0,x:-8,duration:.6,delay:2.4});
+  gsap.from('.base-hero',{opacity:0,y:16,duration:.9,delay:1,ease:'power3.out'});
+
+  // tema do cabeçalho
+  $$('[data-tema=escuro]').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 60px',end:'bottom 60px',toggleClass:{targets:'#topo',className:'escuro'}}));
+
+  // CENA 02: a noite abre a partir do aviso; linhas entram e "quebram"
+  gsap.fromTo('#problema',{clipPath:'circle(0% at 75% 0%)'},{clipPath:'circle(150% at 75% 0%)',ease:'none',scrollTrigger:{trigger:'#problema',start:'top bottom',end:'top 15%',scrub:true}});
+  $$('#cronologia li').forEach(li=>{
+    const tl=gsap.timeline({scrollTrigger:{trigger:li,start:'top 82%'}});
+    tl.from(li.children,{opacity:0,y:20,stagger:.08,duration:.7,ease:'power3.out'})
+      .from(li.querySelector('.quebra'),{scaleX:0,transformOrigin:'left',duration:.5},'-=.4');
+  });
+
+  // CENA 03: fragmentos viram o anel; nós acendem um a um
+  if(desk){
+    const anel=$('#anel'), L=anel.getTotalLength();
+    gsap.set(anel,{strokeDasharray:L,strokeDashoffset:L});
+    const tl=gsap.timeline({scrollTrigger:{trigger:'#sistema',start:'top top',end:'+=160%',scrub:1,pin:true}});
+    tl.to('#frags path',{opacity:0,scale:.4,transformOrigin:'center',stagger:.05,duration:.3})
+      .to(anel,{strokeDashoffset:0,duration:1.2,ease:'none'},'<.1')
+      .from('.pilar-no',{opacity:0,y:14,stagger:.18,duration:.3},'<.1')
+      .from('.centro-anel',{opacity:0,scale:.96,duration:.3})
+      .from('.anel-fantasma',{opacity:0,y:30,duration:.4});
+  }
+
+  // CENA 04: pilares com pin, troca a cada 20% da rolagem
+  if(desk){
+    ScrollTrigger.create({trigger:'#pilares',start:'top top',end:'+=300%',pin:true,onUpdate:s=>{const n=Math.min(5,Math.floor(s.progress*5)+1);if(n!==pilar.n){pilar.n=n;pilar(n);gsap.from('.demo.on>*',{opacity:0,y:18,stagger:.08,duration:.5,ease:'power3.out'})}}});
+  }
+
+  // CENA 05: celular conta a história com a rolagem
+  {
+    const msgs=$$('#conversa .m'); gsap.set(msgs,{opacity:0,y:14});
+    gsap.set('#tSite',{yPercent:100}); gsap.set('#tChat',{yPercent:100});
+    const passos=$$('#passos li');
+    const marca=i=>{passos.forEach((p,j)=>{p.classList.toggle('ativo',j===i);p.classList.toggle('feito',j<i)});$('#passoAtual').innerHTML='<b>'+(i+1)+'.</b> '+passos[i].textContent};
+    const tl=gsap.timeline({scrollTrigger:{trigger:'#wa',start:'top top',end:'+=420%',scrub:.6,pin:true,
+      onUpdate:s=>marca(Math.min(5,Math.floor(s.progress*6)))}});
+    tl.to('#tSite',{yPercent:0,duration:1,ease:'power2.inOut'},1)
+      .to('#dedo',{opacity:1,scale:.8,duration:.3},2)
+      .to('#tChat',{yPercent:0,duration:1,ease:'power2.inOut'},2.5);
+    msgs.forEach((m,i)=>tl.to(m,{opacity:1,y:0,duration:.35,ease:'power2.out'},3.6+i*.55));
+  }
+
+  // CENA 06 e 07: entradas simples
+  gsap.from('.painel',{y:40,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:'#diag',start:'top 70%'}});
+  const ff=$('#fioFinal'); if(ff){const L=ff.getTotalLength();gsap.fromTo(ff,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#final',start:'top 80%',end:'top 10%',scrub:true}})}
+  if(window.SplitText){const s2=new SplitText('.final h2',{type:'lines',mask:'lines'});gsap.from(s2.lines,{yPercent:110,stagger:.1,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'#final',start:'top 55%'}})}
+}
+}
+</script>
+</body>
+</html>

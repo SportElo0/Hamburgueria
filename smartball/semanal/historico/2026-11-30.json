@@ -1,0 +1,29 @@
+{
+  "semana": "2026-11-30",
+  "artifact_url": "https://claude.ai/artifact/AZjXnC6tDvaJ2xBdB3y6Vw",
+  "artifact_slug": "4d744250-6e2b-48eb-9202-2b6da3e1aa62",
+  "piloto": true,
+  "posts": [
+    {
+      "dia": "Quarta",
+      "ordem": 1,
+      "formato": "historia",
+      "capa": "Federer sacava em 5–3, 40–15.",
+      "fato": "Na semifinal do US Open de 2011, Federer venceu os dois primeiros sets, quebrou Djokovic em 4–3 no quinto e sacou em 5–3 com 40–15. Djokovic salvou o primeiro match point com um forehand de devolução cruzado vencedor; no segundo, o forehand de Federer bateu na fita e saiu. Federer perdeu o game com dupla falta no break point e Djokovic venceu os quatro últimos games: 6-7(7), 4-6, 6-3, 6-2, 7-5.",
+      "jogadores": [
+        "Roger Federer",
+        "Novak Djokovic"
+      ],
+      "torneio": "US Open 2011, semifinal",
+      "angulo": "consequência inesperada no placar + leitura de placar + treino de fechamento",
+      "status": "concluido",
+      "fontes": [
+        "https://www.si.com/tennis/2011/09/11/bold-play-pays-off-for-djokovic-in-comeback",
+        "https://tennis.com/news/articles/federer-djokovic-winner-on-match-point-lucky",
+        "https://tennisabstract.com/charting/20110909-M-US_Open-SF-Roger_Federer-Novak_Djokovic.html",
+        "https://en.tennistemple.com/match/djokovic-federer-us-open-2011/36864/stats",
+        "https://content.time.com/time/specials/packages/article/0,28804,2101344_2100583_2100592,00.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/diagnostico.html",
+      "destination": "/diagnostico",
+      "permanent": true
+    },
+    {
+      "source": "/clinicas.html",
+      "destination": "/clinicas",
+      "permanent": true
+    },
+    {
+      "source": "/restaurantes",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/restaurantes.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/imobiliarias",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/imobiliarias.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outros",
+      "destination": "/site-inteligente",
+      "permanent": true
+    },
+    {
+      "source": "/outros.html",
+      "destination": "/site-inteligente",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp.html",
+      "destination": "/site-inteligente",
+      "permanent": true
+    },
+    {
+      "source": "/termos.html",
+      "destination": "/termos",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade.html",
+      "destination": "/privacidade",
+      "permanent": true
+    }
+  ]
+}

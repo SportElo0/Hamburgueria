@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Growlift, primeira tela</title>
+<!--HELMET-->
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap">
+<style>
+@property --cauda { syntax: "<angle>"; inherits: true; initial-value: 30deg; }
+body { margin: 0; background: #f1f2f5; }
+a { color: #0b1020; } a:hover { color: #0865fe; }
+.pagina { container-type: inline-size; width: 100%; }
+.folha { --h: max(640px, min(100vh, 900px)); }
+@container (max-width: 980px) { .folha { --h: max(712px, min(100vh, 900px)); } }
+.folha { --chao: #f1f2f5; --tinta: #0b1020; --cinza: #586074; --azul: #0865fe; --lado: 72px; --passo: 4.4s;
+  --anel: clamp(660px, min(72cqw, calc(var(--h) * 1.16)), 1360px); --cx: 80%; --topo: calc(var(--h) * .135); --foco: -60deg; --espera: .1s;
+  position: relative; box-sizing: border-box; overflow-x: clip; background: var(--chao); color: var(--tinta);
+  font-family: "Onest", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+.folha *, .folha *::before { box-sizing: border-box; }
+.tela { position: relative; height: var(--h); }
+.barra { position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 28px var(--lado) 0; }
+.marca { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; text-decoration: none; }
+.menu { display: flex; gap: 36px; }
+.menu a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; text-decoration: none; }
+.texto { position: absolute; left: var(--lado); top: 0; bottom: calc(var(--h) * .04); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; width: min(560px, 44cqw); }
+.titulo { margin: 0; font-size: clamp(44px, 5.4cqw, 92px); line-height: 1.04; font-weight: 600; letter-spacing: -.045em; white-space: nowrap; }
+.titulo span { display: block; position: relative; }
+.fechado { color: #7d869a; font-weight: 500; }
+.botao, .frase { position: relative; z-index: 2; }
+.frase { margin: 28px 0 0; max-width: 25em; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: balance; }
+.botao { margin-top: 36px; display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: 28px; background: var(--tinta); color: #fff; font-size: 16px; font-weight: 500; text-decoration: none; transition: background-color .25s, transform .25s; }
+.botao:hover { background: var(--azul); color: #fff; } .botao:active { transform: scale(.98); }
+.folha a:focus-visible, .folha button:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-radius: 28px; }
+
+/* anel: o desenho inteiro mede 1,1816 vez o diâmetro de fora do trilho */
+.anel { position: absolute; z-index: 1; left: var(--cx); top: var(--topo); width: var(--anel); height: var(--anel); margin-left: calc(var(--anel) / -2); }
+.trilho { position: absolute; inset: -9.08%; width: 118.16%; height: 118.16%; max-width: none; }
+.volta, .lugar { position: absolute; inset: 0; }
+.volta { rotate: var(--foco); }
+.lugar { --a: 0deg; rotate: var(--a); } .lugar:nth-child(2) { --a: -60deg; } .lugar:nth-child(3) { --a: -120deg; } .lugar:nth-child(4) { --a: -180deg; } .lugar:nth-child(5) { --a: -240deg; } .lugar:nth-child(6) { --a: -300deg; }
+.luz { position: absolute; inset: 0; border-radius: 50%; mix-blend-mode: multiply;
+  background: conic-gradient(from calc(var(--cauda) * -1), rgba(8,101,254,0) 0deg, rgba(8,101,254,.10) calc(var(--cauda) * .35), rgba(8,101,254,.62) calc(var(--cauda) * .86), rgba(8,101,254,.8) var(--cauda), rgba(8,101,254,0) var(--cauda));
+  -webkit-mask: radial-gradient(closest-side, transparent 79.4%, #000 81.6%, #000 93.4%, transparent 95.6%); mask: radial-gradient(closest-side, transparent 79.4%, #000 81.6%, #000 93.4%, transparent 95.6%); }
+.peca { position: absolute; left: 50%; top: 6.24%; width: 8.9%; height: 8.9%; margin: -4.45% 0 0 -4.45%; rotate: calc(var(--a) * -1 - var(--foco)); }
+.peca::before { content: ""; position: absolute; inset: 6% -2% -12% 2%; border-radius: 50%; background: rgba(6,40,120,.34); filter: blur(9px); }
+.peca img, .peca svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.peca svg { inset: 29%; width: 42%; height: 42%; }
+.dentro { position: absolute; inset: 15% 29% 27%; display: grid; place-items: center; }
+.cena { grid-area: 1 / 1; display: flex; flex-direction: column; width: 100%; gap: 10px; opacity: 0; }
+.cena:first-child { opacity: 1; --n: 0; } .cena:nth-child(2) { --n: 1; } .cena:nth-child(3) { --n: 2; } .cliente { --d: .1s; } .resposta { --d: .55s; }
+.hora { margin: 0 0 14px; align-self: center; font-size: calc(var(--anel) * .112); line-height: 1; font-weight: 500; letter-spacing: -.05em; }
+.fala { margin: 0; max-width: 86%; padding: 14px 20px; border-radius: 22px; font-size: clamp(15px, calc(var(--anel) * .0172), 20px); line-height: 1.4; text-wrap: pretty; }
+.cliente { align-self: flex-start; background: #fff; box-shadow: 0 8px 24px rgba(24,36,72,.06); border-bottom-left-radius: 6px; }
+.resposta { align-self: flex-end; background: var(--azul); color: #fff; border-bottom-right-radius: 6px; }
+.tel { width: 1.05em; height: 1.05em; margin-right: 8px; vertical-align: -.16em; }
+.nota { position: absolute; z-index: 4; right: var(--lado); bottom: 26px; margin: 0; font-size: 13px; color: var(--cinza); }
+
+
+@media (prefers-reduced-motion: no-preference) {
+  .volta { animation: gira calc(var(--passo) * 3) cubic-bezier(.62,.02,.16,1) calc(var(--espera) + .2s) infinite both; }
+  .peca { animation: desgira calc(var(--passo) * 3) cubic-bezier(.62,.02,.16,1) calc(var(--espera) + .2s) infinite both; }
+  .luz { animation: estica var(--passo) cubic-bezier(.45,0,.25,1) calc(var(--espera) + .2s) infinite both; }
+  .cena { animation: aparece calc(var(--passo) * 3) linear calc(var(--espera) + .2s + var(--passo) * var(--n)) infinite both; }
+  .cena .fala { animation: entra calc(var(--passo) * 3) cubic-bezier(.2,.8,.2,1) calc(var(--espera) + .2s + var(--passo) * var(--n) + var(--d)) infinite both; }
+  .entra { animation: chega .9s cubic-bezier(.2,.8,.2,1) calc(var(--espera) + .1s) both; }
+}
+@keyframes chega { from { opacity: 0; translate: 0 18px; } }
+@keyframes gira { 0% { transform: rotate(-60deg); } 12%, 33.33% { transform: rotate(0deg); } 45.33%, 66.66% { transform: rotate(60deg); } 78.66%, 100% { transform: rotate(120deg); } }
+@keyframes desgira { 0% { transform: rotate(60deg); } 12%, 33.33% { transform: rotate(0deg); } 45.33%, 66.66% { transform: rotate(-60deg); } 78.66%, 100% { transform: rotate(-120deg); } }
+@keyframes estica { 0% { --cauda: 26deg; } 17% { --cauda: 54deg; } 44%, 100% { --cauda: 26deg; } }
+@keyframes aparece { 0%, 4% { opacity: 0; } 8%, 33% { opacity: 1; } 36%, 100% { opacity: 0; } }
+@keyframes entra { 0%, 5% { opacity: 0; transform: translateY(14px); } 10%, 40% { opacity: 1; transform: none; } 41%, 100% { opacity: 0; transform: translateY(14px); } }
+
+@container (max-width: 980px) {
+  .folha { --lado: 24px; --anel: max(540px, 142cqw); --cx: 50%; --topo: max(384px, calc(var(--h) * .49)); --foco: 0deg; }
+  .barra { padding-top: 14px; } .menu { gap: 20px; } .menu .so-grande { display: none; }
+  .texto { top: 84px; bottom: auto; width: auto; right: var(--lado); }
+  .titulo { font-size: clamp(36px, 12.2cqw, 72px); }
+  .frase { margin-top: 16px; font-size: 17px; line-height: 1.45; }
+  .botao { margin-top: 22px; min-height: 52px; }
+  .dentro { inset: 13.6% 21.5% auto; margin-top: max(0px, calc(var(--h) * .1 - 66px)); }
+  .hora { margin-bottom: 8px; font-size: clamp(50px, calc(var(--h) * .084), 76px); }
+  .cena { gap: 8px; } .fala { max-width: 88%; padding: 11px 16px; border-radius: 18px; font-size: 15px; line-height: 1.35; }
+  .nota { right: 0; left: 0; bottom: 18px; text-align: center; }
+}
+/* segunda tela: a rodinha desce e mostra cada função */
+.volta-tela { --u: clamp(300px, 27.8cqw, 440px); --g: round(calc(var(--u) * .235), 2px); --c: round(calc(var(--u) * .52), 1px); --s: round(calc(var(--u) * .3175), 1px); --t: calc(var(--c) + var(--s)); --bd: round(var(--lado), 1px); --be: round(var(--lado), 1px); --resp: 64px;
+  --xd: calc(100% - var(--bd) - var(--g) / 2); --xe: calc(var(--be) + var(--g) / 2);
+  position: relative; padding: 104px 0 64px; overflow: clip; }
+.cabeca { position: relative; z-index: 2; padding: 0 var(--lado); }
+.cabeca h2 { margin: 0; font-size: clamp(40px, 4.3cqw, 72px); line-height: 1.06; font-weight: 600; letter-spacing: -.042em; }
+.cabeca h2 span { display: block; } .cabeca h2 span:first-child { color: #7d869a; font-weight: 500; }
+.cabeca p { margin: 24px 0 0; max-width: 24em; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: balance; }
+.palco { position: relative; margin-top: 112px; padding-bottom: var(--g); }
+.palco ol { margin: 0; padding: 0; list-style: none; }
+.dobra { position: relative; display: flex; align-items: center; min-height: calc(var(--g) + 500px); padding: calc(var(--g) + var(--resp)) calc(var(--bd) + var(--g) + var(--resp)) var(--resp) var(--lado); }
+.dobra:nth-child(even) { padding: calc(var(--g) + var(--resp)) var(--lado) var(--resp) calc(var(--be) + var(--g) + var(--resp)); }
+.faixa { position: absolute; top: calc(var(--g) / 2 - var(--s)); height: calc(var(--s) * 2); left: calc(var(--xe) + var(--c)); right: calc(100% - var(--xd) + var(--c)); background: url(img/faixa.png) 0 0 / 100% 100% no-repeat; }
+.dobra:first-child .faixa { left: 0; } .faixa.saida { top: auto; bottom: calc(var(--g) / 2 - var(--s)); left: 0; }
+.lado { position: absolute; top: calc(var(--g) / 2 - var(--s)); height: calc(100% + var(--s) * 2); width: var(--t); left: calc(var(--xd) - var(--c)); border: 0 solid transparent; border-image: url(img/lado-dir.webp) 536 0 fill / var(--t) 0 stretch; }
+.dobra:nth-child(even) .lado { left: calc(var(--xe) - var(--s)); border-image-source: url(img/lado-esq.webp); }
+.palco .rastro { position: absolute; z-index: 1; left: 0; top: 0; width: calc(var(--g) * 11); height: calc(var(--g) * 11); mix-blend-mode: multiply; pointer-events: none; }
+.palco .peca { z-index: 3; left: calc(var(--lado) + var(--g) * .43); top: calc(var(--g) / 2); width: calc(var(--g) * .86); height: calc(var(--g) * .86); margin: calc(var(--g) * -.43) 0 0 calc(var(--g) * -.43); rotate: none; animation: none; pointer-events: none; }
+.palco .peca svg { opacity: 0; rotate: -70deg; transition: opacity .25s, rotate .5s cubic-bezier(.2,.8,.2,1); } .palco .peca svg.sim { opacity: 1; rotate: 0deg; transition-delay: .12s; }
+.funcao { position: relative; z-index: 2; flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); align-items: center; gap: 64px; }
+.funcao h3 { margin: 0; font-size: clamp(32px, 3.2cqw, 54px); line-height: 1.1; font-weight: 600; letter-spacing: -.04em; text-wrap: balance; }
+.funcao h3 span { display: block; }
+.funcao .dizer p { margin: 18px 0 0; max-width: 26em; font-size: clamp(17px, 1.4cqw, 21px); line-height: 1.5; color: var(--cinza); text-wrap: pretty; }
+.dizer, .ver > * { transition: opacity .6s, transform .9s cubic-bezier(.2,.8,.2,1); } .ver > :nth-child(2) { transition-delay: .22s; } .ver > :nth-child(3) { transition-delay: .44s; }
+.espera .dizer { opacity: 0; transform: translateY(26px); } .espera .ver > * { opacity: 0; transform: translateY(26px) scale(.97); }
+.ver { display: flex; flex-direction: column; gap: 12px; font-size: 17px; line-height: 1.4; }
+.cartao { background: #fff; border-radius: 24px; box-shadow: 0 14px 40px rgba(24,36,72,.07); }
+.campo { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 22px; border-radius: 30px; } .campo svg, .achado svg { flex: none; width: 22px; height: 22px; }
+.achado { display: flex; align-items: center; gap: 16px; padding: 22px; } .achado i { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--azul); }
+.achado b, .achado span { display: block; } .achado b { font-size: 20px; font-weight: 600; letter-spacing: -.02em; } .achado span { color: var(--cinza); font-size: 16px; }
+.mini { position: relative; overflow: hidden; aspect-ratio: 4 / 3.3; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; background: var(--azul); color: #fff; }
+.mini::after { content: ""; position: absolute; width: 96%; aspect-ratio: 1; right: -46%; bottom: -44%; background: url(img/anel.webp) center / 100% 100%; mix-blend-mode: soft-light; }
+.mini b { position: relative; z-index: 1; max-width: 9em; font-size: 34px; line-height: 1.08; font-weight: 600; letter-spacing: -.035em; } .mini span { position: relative; z-index: 1; }
+.pilula { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border-radius: 23px; background: var(--tinta); color: #fff; font-size: 15px; font-weight: 500; } .pilula.clara { background: #fff; color: var(--tinta); } .pilula.vazia { background: #eef0f5; color: var(--tinta); }
+.ver .fala { font-size: 17px; max-width: 88%; } .ver .relogio { font-size: 64px; line-height: 1; font-weight: 500; letter-spacing: -.05em; margin-bottom: 6px; }
+.pergunta { padding: 28px; text-align: center; } .pergunta b { font-size: 20px; font-weight: 600; letter-spacing: -.02em; } .pergunta { display: grid; } .pergunta > div { grid-area: 1 / 1; align-self: center; transition: opacity .35s, transform .6s cubic-bezier(.2,.8,.2,1), visibility 0s; } .pergunta p { margin: 0; font-size: 15px; line-height: 1.45; color: var(--cinza); text-wrap: balance; }
+.estrelas { display: flex; justify-content: center; margin: 12px 0 10px; } .estrelas button { flex: 0 1 50px; display: grid; place-items: center; height: 52px; min-width: 0; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; } .estrelas svg { width: 36px; height: 36px; fill: transparent; stroke: #8b93a5; transition: fill .2s, stroke .2s, transform .5s cubic-bezier(.3,1.7,.5,1); }
+.estrelas .cheia svg { fill: var(--azul); stroke: var(--azul); transform: scale(1.1); } .estrelas button:nth-child(2) svg { transition-delay: .05s; } .estrelas button:nth-child(3) svg { transition-delay: .1s; } .estrelas button:nth-child(4) svg { transition-delay: .15s; } .estrelas button:nth-child(5) svg { transition-delay: .2s; }
+@media (hover: hover) { .estrelas:hover button:has(~ button:hover) svg, .estrelas button:hover svg { fill: #b9d3ff; stroke: var(--azul); transition-delay: 0s; } .estrelas:hover .cheia.cheia svg { fill: var(--azul); } }
+@keyframes convida { 0%, 40%, 100% { transform: none; } 20% { transform: translateY(-5px); stroke: var(--azul); } } .chama .estrelas svg { animation: convida 1.5s .5s 2; } .chama .estrelas button:nth-child(2) svg { animation-delay: .58s; } .chama .estrelas button:nth-child(3) svg { animation-delay: .66s; } .chama .estrelas button:nth-child(4) svg { animation-delay: .74s; } .chama .estrelas button:nth-child(5) svg { animation-delay: .82s; }
+.nossa { opacity: 0; visibility: hidden; transform: translateY(16px); } .nossa:focus { outline: none; } .nossa p { margin: 8px 0 20px; } button.pilula { border: 0; font-family: inherit; cursor: pointer; } a.pilula { text-decoration: none; } button.pilula, a.pilula { transition: background-color .2s, color .2s; } button.pilula:hover, a.pilula:hover { background: var(--azul); color: #fff; }
+.virou .exemplo { opacity: 0; visibility: hidden; transform: translateY(-16px); transition: opacity .25s, transform .4s, visibility 0s .3s; } .virou .nossa { opacity: 1; visibility: visible; transform: none; transition-delay: .2s, .2s, 0s; } .opcoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.volta-tela .aviso { position: relative; margin: 48px var(--lado) 0; font-size: 13px; color: var(--cinza); }
+@container (max-width: 980px) { .volta-tela { padding: calc(var(--topo) + var(--anel) - var(--h) + 72px) 0 40px; --resp: 40px; } .funcao { grid-template-columns: minmax(0, 1fr); gap: 32px; } .ver { max-width: 400px; } }
+@container (max-width: 640px) {
+  .volta-tela { --u: 57.7cqw; --bd: round(3.6cqw, 1px); --be: round(3.6cqw, 1px); --resp: 40px; } .dobra { padding-right: calc(var(--bd) + var(--g) + 20px); } .dobra:nth-child(even) { padding-left: calc(var(--be) + var(--g) + 20px); padding-right: 20px; } .dobra, .dobra:nth-child(even) { min-height: calc(var(--u) * 2.1); }
+  .cabeca h2 { font-size: clamp(32px, 9.4cqw, 60px); } .cabeca p { margin-top: 16px; font-size: 17px; line-height: 1.45; } .palco { margin-top: 56px; }
+  .funcao { gap: 24px; } .funcao h3 { font-size: clamp(25px, 7.2cqw, 46px); line-height: 1.12; } .funcao h3 span { display: block; }
+.funcao .dizer p { margin-top: 12px; font-size: 16px; line-height: 1.45; }
+  .ver { font-size: 15px; } .campo { min-height: 50px; padding: 0 16px; gap: 10px; } .campo svg { width: 18px; height: 18px; } .achado { padding: 16px; gap: 12px; } .achado i { width: 44px; height: 44px; } .achado b { font-size: 17px; } .achado span { font-size: 14px; }
+  .mini { padding: 20px; } .mini b { font-size: 26px; } .ver .fala { font-size: 15px; max-width: 94%; } .ver .relogio { font-size: 48px; } .pergunta { padding: 20px 14px; } .pergunta b { font-size: 17px; } .estrelas { margin: 8px 0 6px; } .estrelas button { height: 48px; } .estrelas svg { width: 32px; height: 32px; } .pilula { padding: 0 18px; min-height: 44px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .dizer, .ver > *, .palco .peca svg { transition: none; } }
+
+/* terceira tela: a chave que a pessoa liga; ligada, abre o pedido de diagnóstico */
+@property --kn { syntax: "<length>"; inherits: true; initial-value: 200px; }
+.liga-tela { --k: min(calc((100cqw - var(--lado) * 2) / 4.2), calc(46vh - 74px), 320px); --kn: var(--k); position: relative; overflow: clip; transition: --kn .8s cubic-bezier(.5,0,.2,1); }
+.liga-tela.ligada { --kn: clamp(84px, calc(var(--k) * .42), 128px); transition-delay: .55s; }
+.liga-cena { display: flex; flex-direction: column; justify-content: center; min-height: min(100vh, 1000px); min-height: min(100svh, 1000px); padding: 64px var(--lado); }
+.liga-cena h2 { margin: 0; font-size: clamp(40px, min(4.3cqw, 9vh), 72px); line-height: 1.06; font-weight: 600; letter-spacing: -.042em; text-wrap: balance; }
+.liga-cena h2 span { display: block; } .liga-cena h2 span:first-child { color: #7d869a; font-weight: 500; }
+.liga-cabeca p { margin: clamp(12px, 2.4vh, 20px) 0 0; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: balance; }
+.chave { position: relative; display: block; width: 100%; height: var(--kn); margin: clamp(28px, 6.4vh, 64px) 0 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; touch-action: pan-y; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.folha .chave:focus-visible { border-radius: calc(var(--kn) / 2); outline-offset: 8px; }
+.fundo, .aceso { position: absolute; inset: calc(var(--kn) * -.15); border: 0 solid transparent; border-image: url(img/pilula.webp) 0 442 0 442 fill / 0 calc(var(--kn) * .7) stretch; }
+.aceso { border-image-source: url(img/pilula-acesa.webp); clip-path: circle(0% at calc(100% - var(--kn) * .65) 50%); transition: clip-path .5s cubic-bezier(.5,0,.3,1); }
+.clarao { position: absolute; inset: 4% 1.5%; border-radius: calc(var(--kn) / 2); box-shadow: 0 calc(var(--kn) * .1) calc(var(--kn) * .34) rgba(8,101,254,.30); opacity: 0; transition: opacity .5s; }
+.ligada .aceso { clip-path: circle(150% at calc(100% - var(--kn) * .65) 50%); transition: clip-path .8s cubic-bezier(.3,0,.2,1); } .ligada .clarao { opacity: 1; transition: opacity .9s .3s; }
+.rotulo { position: absolute; z-index: 1; top: 0; bottom: 0; display: grid; place-items: center; font-size: clamp(18px, calc(var(--k) * .13), 38px); font-weight: 500; letter-spacing: -.03em; transition: opacity .35s; }
+.rotulo.antes { left: calc(var(--kn) * .92); right: calc(var(--kn) * .3); color: var(--cinza); } .rotulo.depois { left: calc(var(--kn) * .3); right: calc(var(--kn) * .92); color: #fff; font-size: clamp(18px, calc(var(--k) * .1), 28px); opacity: 0; }
+.ligada .antes, .chegando .antes, .indo .antes { opacity: 0; } .ligada .depois { opacity: 1; transition-delay: .35s; }
+.rodona { position: absolute; z-index: 2; left: calc(var(--kn) * .08 + var(--l, 0) * (100% - var(--kn))); top: calc(var(--kn) * .08); width: calc(var(--kn) * .84); height: calc(var(--kn) * .84); color: var(--tinta); }
+.rodona::before { content: ""; position: absolute; inset: 7% -3% -11% 3%; border-radius: 50%; background: rgba(20,32,72,.30); filter: blur(calc(var(--k) * .05)); }
+.ligada .rodona::before { background: rgba(2,24,90,.5); }
+.rodona img { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-user-drag: none; transition: opacity .45s; } .rodona img:first-child { opacity: 0; transition-delay: .3s; } .chegando .rodona img:first-child { opacity: 1; transition-delay: 0s; } .chegando .rodona img + img { opacity: 0; }
+.rodona svg { position: absolute; inset: 33%; width: 34%; height: 34%; transition: opacity .25s, scale .45s cubic-bezier(.2,.8,.2,1), color .4s; } .rodona .certo, .ligada .rodona .energia { opacity: 0; scale: .7; } .ligada .rodona .certo { opacity: 1; scale: 1; }
+.chegando .rodona { color: #fff; } .ligada .rodona { color: var(--azul); }
+/* o pedido abre embaixo da chave */
+.abre { display: grid; grid-template-rows: 0fr; margin: 0 -8px; transition: grid-template-rows .6s cubic-bezier(.5,0,.2,1); } .ligada .abre { grid-template-rows: 1fr; transition: grid-template-rows .9s .55s cubic-bezier(.4,0,.1,1); }
+.abre > div { min-height: 0; overflow: hidden; visibility: hidden; opacity: 0; padding: 0 8px; transition: opacity .25s, visibility 0s .6s; } .ligada .abre > div { visibility: visible; opacity: 1; transition: opacity .7s .85s, visibility 0s .5s; }
+.pedido, .recado { padding: clamp(32px, 5vh, 48px) 0 10px; }
+.pedido h3, .recado h3 { margin: 0; text-wrap: balance; font-size: clamp(26px, 2.5cqw, 40px); line-height: 1.12; font-weight: 600; letter-spacing: -.035em; }
+.pedido fieldset { margin: 20px 0 0; padding: 0; border: 0; min-width: 0; } .pedido legend { padding: 0; font-size: 16px; color: var(--cinza); }
+.opcao { position: relative; display: inline-flex; cursor: pointer; } .opcao input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opcao span { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 24px; background: #fff; box-shadow: 0 6px 16px rgba(24,36,72,.07), 0 1px 2px rgba(24,36,72,.10); font-size: 16px; font-weight: 500; transition: background-color .2s, color .2s, transform .2s; }
+.opcao input:checked + span { background: var(--azul); color: #fff; } .opcao input:focus-visible + span { outline: 3px solid var(--azul); outline-offset: 3px; } .opcao:active span { transform: scale(.97); }
+.campos { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, .9fr) minmax(0, .95fr) minmax(0, 1.35fr); gap: 20px; margin-top: 28px; }
+.campo-pedido label { display: block; margin-bottom: 8px; font-size: 16px; font-weight: 500; } .campo-pedido label span { color: var(--cinza); font-weight: 400; }
+.campo-pedido input { display: block; width: 100%; height: 58px; padding: 0 20px; border: 0; border-radius: 20px; background: #e6e9ef; box-shadow: inset 0 3px 6px rgba(28,38,72,.17), inset 0 -2px 0 rgba(255,255,255,.95); font: inherit; font-size: 17px; color: var(--tinta); }
+.campo-pedido input::placeholder { color: #667085; opacity: 1; } .campo-pedido input:focus { outline: 3px solid var(--azul); outline-offset: 0; background: #fff; }
+.campo-pedido small { display: none; margin-top: 8px; font-size: 15px; color: #b3202f; } .falha small { display: block; } .falha input { outline: 2px solid #b3202f; }
+.sem-dias .campos > :nth-child(5), .sem-dias .mes, .sem-dias .da-hora, .sem-dias .miudo { display: none; } .sem-dias .agenda { grid-template-columns: minmax(0, 1fr); }
+.enviar { align-self: start; margin-top: 4px; width: 100%; height: 58px; padding: 0 24px; border: 0; border-radius: 29px; background: var(--tinta); color: #fff; font: inherit; font-size: 17px; font-weight: 500; cursor: pointer; transition: background-color .25s, transform .25s; } .enviar:hover { background: var(--azul); } .enviar:active { transform: scale(.98); }
+.aceite { margin-top: 0; } .aceite label { display: flex; align-items: flex-start; gap: 12px; max-width: 44em; padding: 8px 0; font-size: 15px; line-height: 1.5; color: var(--cinza); cursor: pointer; } .aceite input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--azul); } .aceite a { color: var(--tinta); } .aceite small { display: none; font-size: 15px; color: #b3202f; } .aceite.falha small { display: block; }
+.recado p { margin: 14px 0 0; max-width: 30em; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); } .recado .demo { font-size: 14px; } .recado:focus { outline: none; }
+.pedido.some, .some { display: none; }
+.pedido .conta { margin: 10px 0 0; max-width: 34em; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: pretty; } .pedido:focus { outline: none; }
+.agenda { display: grid; grid-template-columns: minmax(0, 432px) minmax(0, 1fr); gap: 0 clamp(40px, 6cqw, 104px); align-items: start; margin-top: 34px; } .agenda fieldset { margin: 0; } .agenda legend { font-size: 18px; font-weight: 600; letter-spacing: -.02em; color: var(--tinta); }
+.semana, .dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; } .semana { margin-top: 16px; font-size: 13px; text-align: center; color: var(--cinza); } .dias { margin-top: 8px; }
+.dias .opcao span, .dias .fora { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 52px; min-height: 0; padding: 0; border-radius: 26px; font-size: 17px; line-height: 1.1; } .dias .fora { color: #8f97a8; } .dias b { font-size: 11px; line-height: 1; font-weight: 500; color: var(--cinza); } .dias .fora b { color: inherit; } .dias input:checked + span b { color: #fff; }
+.horas { display: grid; grid-template-columns: repeat(3, minmax(0, 132px)); gap: 10px; margin-top: 16px; } .horas .opcao span { width: 100%; justify-content: center; padding: 0; white-space: nowrap; }
+.pedido small.falta { display: none; margin-top: 10px; font-size: 15px; color: #b3202f; } .pedido .falha small.falta { display: block; } .horas:empty { height: 48px; }
+.fecha { display: grid; gap: 16px; max-width: 416px; margin-top: 24px; } .fecha .enviar { margin: 0; }
+.aviso-envio { margin: 16px 0 0; max-width: 40em; font-size: 16px; line-height: 1.5; color: #b3202f; } .aviso-envio:empty { display: none; } .isca { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; } .de-verdade .exemplo, .recado .enviar[hidden] { display: none; }
+.miudo { margin: 16px 0 0; font-size: 14px; line-height: 1.5; color: var(--cinza); } .miudo a { color: var(--tinta); text-underline-offset: 3px; }
+.recado .quando { color: var(--tinta); font-weight: 500; } .recado .enviar { display: inline-flex; align-items: center; justify-content: center; width: auto; margin-top: 24px; text-decoration: none; }
+@container (max-width: 860px) { .agenda { grid-template-columns: minmax(0, 1fr); gap: 30px; margin-top: 26px; } .mes { max-width: 432px; } }
+@container (min-width: 1401px) { .sem-dias .campos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container (max-width: 1400px) { .sem-dias .campos > :nth-child(n) { grid-column: span 3; } }
+@container (max-width: 860px) { .sem-dias .campos > :nth-child(2), .sem-dias .campos > :nth-child(3) { grid-column: auto; } .sem-dias .campos > :nth-child(1), .sem-dias .campos > :nth-child(4) { grid-column: 1 / -1; } }
+@container (max-width: 1400px) { .campos { grid-template-columns: repeat(6, minmax(0, 1fr)); } .campos > :nth-child(n) { grid-column: span 2; } .campos > :nth-child(n+4) { grid-column: span 3; } }
+@container (max-width: 860px) { .campos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .campos > :nth-child(n) { grid-column: auto; } .campos > :first-child { grid-column: 1 / -1; } }
+@container (max-width: 640px) {
+  .liga-tela { --k: calc((100cqw - var(--lado) * 2) / 2.75); } .liga-tela.ligada { --kn: calc(var(--k) * .66); } .liga-cena { padding: 48px var(--lado); }
+  .liga-cena h2 { font-size: clamp(32px, 9.4cqw, 60px); } .liga-cabeca p { margin-top: 14px; font-size: 17px; line-height: 1.45; }
+  .campos { gap: 14px 12px; margin-top: 22px; } .campos > :nth-child(n+4) { grid-column: 1 / -1; } .campo-pedido input { height: 54px; padding: 0 16px; } .opcao span { min-height: 46px; padding: 0 16px; font-size: 15px; } .semana, .dias { gap: 4px; } .dias .opcao span, .dias .fora { height: 46px; border-radius: 23px; font-size: 16px; } .horas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .recado .enviar { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .pergunta, .pergunta * { animation: none !important; transition: none !important; } .liga-tela, .liga-tela *, .liga-tela *::before { transition: none !important; } }
+/* quem somos e dúvidas: textos do site atual */
+.parte { padding: 96px var(--lado); } .mais { padding-bottom: 40px; }
+.parte h2 { margin: 0; font-size: clamp(36px, 3.6cqw, 62px); line-height: 1.08; font-weight: 600; letter-spacing: -.04em; text-wrap: balance; } .parte h2 span { display: block; } .parte h2 .leve { color: #7d869a; font-weight: 500; }
+.parte p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--cinza); text-wrap: pretty; }
+.quem { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 72px; align-items: center; } .quem .fala-deles { display: grid; gap: 18px; max-width: 34em; margin-top: 32px; } .quem .fala-deles b { color: var(--tinta); font-weight: 600; }
+.dupla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } .dupla figure { margin: 0; } .dupla figcaption { margin-top: 18px; font-size: 16px; line-height: 1.45; color: var(--cinza); } .dupla figcaption b { display: block; font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: var(--tinta); }
+.poco { display: block; padding: 10px; background: #e6e9ef; box-shadow: inset 0 7px 12px rgba(28,38,72,.20), inset 0 -4px 2px rgba(255,255,255,.95); } .poco img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dupla .poco { aspect-ratio: 5 / 8; border-radius: 999px; } .dupla img { border-radius: 999px; object-position: 50% 30%; }
+
+
+.tira { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.6fr); gap: 64px; align-items: start; } .tira .lado-esq p { margin-top: 20px; max-width: 20em; } .tira .lado-esq a { color: var(--tinta); text-underline-offset: 3px; }
+.lista { display: grid; gap: 10px; interpolate-size: allow-keywords; }
+.lista details { border-radius: 30px; background: #fff; box-shadow: 0 6px 16px rgba(24,36,72,.06), 0 1px 2px rgba(24,36,72,.08); overflow: hidden; } .lista details::details-content { height: 0; overflow: clip; transition: height .35s cubic-bezier(.3,0,.2,1), content-visibility .35s allow-discrete; } .lista details[open]::details-content { height: auto; }
+.lista summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 60px; padding: 14px 26px; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -.01em; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; } .lista summary::-webkit-details-marker { display: none; }
+.lista summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: -5px 4px 0 0; border: solid var(--azul); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .3s; } .lista details[open] > summary::after { transform: translateY(4px) rotate(225deg); }
+.lista summary:focus-visible { outline: 3px solid var(--azul); outline-offset: -3px; border-radius: 30px; } .lista p { padding: 0 26px 24px; max-width: 42em; font-size: 17px; }
+.lista .resto { border-radius: 0; background: none; box-shadow: none; overflow: visible; } .lista .resto > summary { justify-content: flex-start; padding: 8px 26px; font-size: 17px; color: var(--azul); } .resto-dentro { display: grid; gap: 10px; padding: 10px 4px 20px; margin: 0 -4px; }
+/* aviso de cookies: só aparece depois que a pessoa começa a descer */
+.licenca { position: fixed; z-index: 21; left: 16px; bottom: max(16px, env(safe-area-inset-bottom)); box-sizing: border-box; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 32px); padding: 10px 10px 10px 20px; border-radius: 30px; background: #fff; box-shadow: 0 10px 28px rgba(24,36,72,.13), 0 1px 3px rgba(24,36,72,.08); font-family: "Onest", "Helvetica Neue", Arial, sans-serif; color: #0b1020; -webkit-font-smoothing: antialiased; transition: opacity .3s, transform .45s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+.licenca.fora { opacity: 0; visibility: hidden; transform: translateY(16px); transition: opacity .25s, transform .25s, visibility 0s .25s; }
+.licenca p { margin: 0; font-size: 14px; line-height: 1.4; color: #586074; } .licenca b { font-weight: 500; color: #0b1020; } .licenca a { color: inherit; text-underline-offset: 3px; white-space: nowrap; }
+.licenca div { display: flex; flex: none; gap: 6px; } .licenca button { min-width: 52px; min-height: 40px; padding: 0 15px; border: 0; border-radius: 20px; background: #e9ecf2; color: #0b1020; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color .2s; } .licenca button:hover { background: #0b1020; color: #fff; } .licenca button:focus-visible, .licenca a:focus-visible { outline: 3px solid #0865fe; outline-offset: 3px; }
+@media (max-width: 760px) { body:has(.licenca:not(.fora)) .duvidas { opacity: 0; visibility: hidden; } }
+@container (max-width: 980px) { .quem, .tira { grid-template-columns: minmax(0, 1fr); gap: 48px; } .dupla { max-width: 520px; } }
+@container (max-width: 640px) { .parte { padding: 56px var(--lado); } .mais { padding-bottom: 32px; } .parte h2 { font-size: clamp(30px, 8.6cqw, 44px); } .parte p { font-size: 17px; } .quem .fala-deles { margin-top: 22px; } .dupla { gap: 16px; } .dupla figcaption { font-size: 15px; } .poco { padding: 7px; } .tira { gap: 28px; } .tira .lado-esq p { margin-top: 12px; } .lista summary { padding: 12px 20px; font-size: 17px; } .lista p { padding: 0 20px 20px; font-size: 16px; } .lista .resto > summary { padding: 8px 20px; } }
+@media (prefers-reduced-motion: reduce) { .licenca, .licenca.fora, .lista summary::after, .lista details::details-content { transition: none; } }
+/* rodapé: tudo o que está no do site atual */
+.pe { padding: 52px var(--lado) 40px; border-top: 1px solid #dfe3ea; }
+.pe-cima { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, .8fr); gap: 32px 64px; } .pe .marca { gap: 9px; min-height: 32px; font-size: 17px; } .pe .marca svg { width: 26px; height: auto; }
+.pe-cima p { margin: 8px 0 0; max-width: 25em; font-size: 15px; line-height: 1.6; color: var(--cinza); text-wrap: pretty; }
+.pe h2 { margin: 0; font-size: 15px; line-height: 32px; font-weight: 600; letter-spacing: -.01em; }
+.pe ul { margin: 2px 0 0; padding: 0; list-style: none; }
+.pe li a { display: inline-flex; align-items: center; min-height: 32px; font-size: 15px; color: var(--cinza); text-decoration: none; transition: color .2s; } .pe li a:hover, .pe-base a:hover, .pe-base button:hover { color: var(--azul); }
+.pe-base { margin-top: 32px; padding-top: 20px; border-top: 1px solid #dfe3ea; font-size: 13px; line-height: 1.9; color: var(--cinza); } .pe-base p { margin: 0; max-width: 72em; }
+.junto { white-space: nowrap; } .pe-base a, .pe-base button { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; transition: color .2s; }
+/* o botão de dúvidas aparece a partir da chave; sai da frente enquanto o pedido está aberto */
+.duvidas { position: fixed; z-index: 20; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: flex-end; gap: 12px; font-family: "Onest", "Helvetica Neue", Arial, sans-serif; color: #0b1020; -webkit-font-smoothing: antialiased; transition: opacity .25s, visibility 0s; }
+.duvidas > button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 24px; background: #0865fe; color: #fff; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; box-shadow: 0 10px 24px rgba(8,60,160,.22); transition: background-color .25s, transform .25s; } .duvidas > button:hover { background: #0b1020; } .duvidas > button:active { transform: scale(.98); }
+.duvidas button:focus-visible, .duvidas a:focus-visible { outline: 3px solid #0865fe; outline-offset: 3px; }
+.conversa { box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 22px; border-radius: 26px; background: #fff; box-shadow: 0 18px 48px rgba(24,36,72,.18), 0 2px 6px rgba(24,36,72,.08); } .conversa[hidden] { display: none; }
+.conversa b { font-size: 18px; font-weight: 600; letter-spacing: -.02em; } .conversa p { margin: 8px 0 14px; font-size: 16px; line-height: 1.5; color: #586074; } .conversa a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 23px; background: #0b1020; color: #fff; font-size: 15px; font-weight: 500; text-decoration: none; } .conversa a:hover { background: #0865fe; color: #fff; }
+.duvidas.fora, body:has(#pedido input:not([type="checkbox"]):focus) .duvidas { opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s .25s; }
+@container (max-width: 980px) { .pe-cima { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pe-cima > :first-child { grid-column: 1 / -1; } }
+@container (max-width: 640px) { .pe { padding: 40px var(--lado) 84px; } .pe-cima { grid-template-columns: minmax(0, 1fr); gap: 22px; } .pe-base { margin-top: 24px; } }
+@media (prefers-reduced-motion: reduce) { .duvidas, .duvidas > button { transition: none; } }
+</style>
+<!--/HELMET-->
+</head>
+<body>
+<!--CORPO-->
+<div class="pagina">
+<div class="folha">
+<section class="tela" id="inicio">
+  <header class="barra">
+    <a class="marca" href="#inicio" aria-label="Growlift, início">
+      <svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"></path><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"></path></svg>
+      Growlift
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a class="so-grande" href="#solucoes">Soluções</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <div class="texto">
+    <h1 class="titulo"><span class="fechado">Fechado,</span><span>mas atendendo.</span></h1>
+    <p class="frase entra">A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde.</p>
+    <a class="botao entra" href="#contato">Diagnóstico gratuito</a>
+  </div>
+
+  <div class="anel" aria-hidden="true">
+    <img class="trilho" src="img/anel.webp" alt="">
+    <div class="volta">
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"></path></svg></div></div>
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg></div></div>
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.9l1.6 4.3-2.1 1.7a13 13 0 0 0 5.5 5.5l1.7-2.1 4.3 1.6v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"></path></svg></div></div>
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"></path></svg></div></div>
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg></div></div>
+      <div class="lugar"><div class="luz"></div><div class="peca"><img src="img/peca.webp" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.9l1.6 4.3-2.1 1.7a13 13 0 0 0 5.5 5.5l1.7-2.1 4.3 1.6v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"></path></svg></div></div>
+    </div>
+    <div class="dentro">
+      <div class="cena">
+        <p class="hora">22:41</p>
+        <p class="fala cliente">Boa noite! Vocês atendem sábado?</p>
+        <p class="fala resposta">Atendemos sim, das 8h às 12h. Quer marcar um horário?</p>
+      </div>
+      <div class="cena">
+        <p class="hora">02:14</p>
+        <p class="fala cliente">Achei vocês no Google. Fazem manutenção?</p>
+        <p class="fala resposta">Fazemos sim. Qual é o aparelho?</p>
+      </div>
+      <div class="cena">
+        <p class="hora">06:50</p>
+        <p class="fala cliente"><svg class="tel" viewBox="0 0 24 24" fill="none" stroke="#c2263a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.9l1.6 4.3-2.1 1.7a13 13 0 0 0 5.5 5.5l1.7-2.1 4.3 1.6v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"></path></svg>Ligação perdida</p>
+        <p class="fala resposta">Oi! Vi que você ligou. Posso ajudar por aqui?</p>
+      </div>
+    </div>
+  </div>
+  <p class="nota">Conversas de exemplo.</p>
+</section>
+
+  <section class="volta-tela" id="solucoes">
+    <div class="cabeca">
+      <h2><span>Do primeiro oi</span><span>até o cliente voltar.</span></h2>
+      <p>A Growlift cuida de cada momento em que o cliente procura a sua empresa. Você contrata só o que precisar.</p>
+    </div>
+    <div class="palco" ref="{{ palco }}">
+      <ol>
+        <li class="{{ f1 }}">
+          <span class="faixa" aria-hidden="true"></span><span class="lado" aria-hidden="true"></span>
+          <div class="funcao"><div class="dizer"><h3>Ele pesquisa e encontra você.</h3><p>A gente otimiza o seu site para as buscas do Google, para a sua empresa ser encontrada por quem já procura o que você faz.</p></div><div class="ver" aria-hidden="true"><div class="cartao campo"><svg viewBox="0 0 24 24" fill="none" stroke="#586074" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg><span>dentista perto de mim</span></div><div class="cartao achado"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"></path><circle cx="12" cy="9.700" r="2.400"></circle></svg></i><div><b>Sua empresa</b><span>Fechado. Abre às 8h.</span></div></div></div></div>
+        </li>
+        <li class="{{ f2 }}">
+          <span class="faixa" aria-hidden="true"></span><span class="lado" aria-hidden="true"></span>
+          <div class="funcao"><div class="dizer"><h3>Ele entra no site e entende na hora.</h3><p>Um site bonito, rápido e direto, feito por nós. Em poucos segundos ele sabe o que você faz e como falar com você.</p></div><div class="ver" aria-hidden="true"><div class="cartao mini"><b>O que você faz, em uma frase.</b><span class="pilula clara">Chamar no WhatsApp</span></div></div></div>
+        </li>
+        <li class="{{ f3 }}">
+          <span class="faixa" aria-hidden="true"></span><span class="lado" aria-hidden="true"></span>
+          <div class="funcao"><div class="dizer"><h3><span>Você fechou. </span><span>Ele é atendido mesmo assim.</span></h3><p>A atendente de IA responde no WhatsApp, tira dúvidas e marca horário. Até ligação perdida vira conversa.</p></div><div class="ver" aria-hidden="true"><div class="relogio">22:41</div><p class="fala cliente">Vocês ainda estão abertos?</p><p class="fala resposta">Já fechamos, mas eu te ajudo por aqui. O que você precisa?</p></div></div>
+        </li>
+        <li class="{{ f4 }}">
+          <span class="faixa" aria-hidden="true"></span><span class="lado" aria-hidden="true"></span>
+          <div class="funcao"><div class="dizer"><h3><span>Terminou o serviço? </span><span>A gente pergunta como foi.</span></h3><p>Todo cliente recebe o convite para avaliar você no Google. Se algo não saiu bem, você fica sabendo e resolve com ele.</p></div><div class="ver"><div class="{{ avaliacao }}" ref="{{ cartaoNota }}"><div class="exemplo"><b>Como foi o seu atendimento?</b><div class="estrelas" role="group" aria-label="Escolha de 1 a 5 estrelas"><button class="{{ s1 }}" type="button" aria-label="Dar 1 estrela" onClick="{{ d1 }}"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg></button><button class="{{ s2 }}" type="button" aria-label="Dar 2 estrelas" onClick="{{ d2 }}"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg></button><button class="{{ s3 }}" type="button" aria-label="Dar 3 estrelas" onClick="{{ d3 }}"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg></button><button class="{{ s4 }}" type="button" aria-label="Dar 4 estrelas" onClick="{{ d4 }}"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg></button><button class="{{ s5 }}" type="button" aria-label="Dar 5 estrelas" onClick="{{ d5 }}"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg></button></div><p>Toque nas estrelas.</p></div><div class="nossa" tabindex="-1"><b>Growlift no Google</b><p>Essa é a nossa página. Se você já é cliente, conte como foi.</p><div class="opcoes"><a class="pilula" href="https://share.google/vi7uxi9zd25mIAiIJ" target="_blank" rel="noopener">Abrir no Google</a><button class="pilula vazia" type="button" onClick="{{ voltaNota }}">Voltar</button></div></div></div></div></div>
+        </li>
+        <li class="{{ f5 }}">
+          <span class="faixa" aria-hidden="true"></span><span class="lado" aria-hidden="true"></span>
+          <div class="funcao"><div class="dizer"><h3><span>Ele sumiu? </span><span>A gente chama de volta.</span></h3><p>Reativamos os clientes antigos que aceitaram receber mensagens. É um jeito de aumentar o movimento e a renda do mês com quem já conhece você.</p></div><div class="ver" aria-hidden="true"><p class="fala resposta">Oi! Já faz seis meses da sua última consulta. Quer marcar a próxima?</p><p class="fala cliente">Quero! Tem horário na sexta?</p></div></div>
+        </li>
+      </ol>
+      <span class="faixa saida" aria-hidden="true"></span>
+      <canvas class="rastro" ref="{{ rastro }}" aria-hidden="true"></canvas>
+      <div class="peca" ref="{{ peca }}" aria-hidden="true"><img src="img/peca.webp" alt=""><svg class="{{ i1 }}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg><svg class="{{ i2 }}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"></rect><path d="M3 9h18"></path></svg><svg class="{{ i3 }}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"></path></svg><svg class="{{ i4 }}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"></path></svg><svg class="{{ i5 }}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 4.5 4 9l4.5 4.5"></path><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H8"></path></svg></div>
+    </div>
+    <p class="aviso">Telas e conversas de exemplo.</p>
+  </section>
+
+  <section class="{{ liga }}" id="contato" ref="{{ ligaTela }}">
+    <div class="liga-cena">
+      <div class="liga-cabeca">
+        <h2><span>Quer isso na sua empresa?</span><span>É só ligar a chave.</span></h2>
+        <p>Para atender melhor e aumentar as vendas, comece pelo diagnóstico gratuito.</p>
+      </div>
+      <button class="chave" type="button" role="switch" aria-checked="{{ marcada }}" aria-controls="pedido" aria-label="Ligar a chave e abrir o pedido de diagnóstico gratuito" ref="{{ chave }}">
+        <span class="clarao"></span><span class="fundo"></span><span class="aceso"></span><span class="rotulo antes">Toque para ligar</span><span class="rotulo depois">Ligada</span>
+        <span class="rodona" ref="{{ rodona }}"><img src="img/chave-azul.webp" alt=""><img src="img/chave-clara.webp" alt=""><svg class="energia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500v8"></path><path d="M7.200 6.300a7.500 7.500 0 1 0 9.600 0"></path></svg><svg class="certo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.500 12.800 5 5L19.500 7"></path></svg></span>
+      </button>
+      <div class="abre" id="pedido">
+        <div ref="{{ pedido }}">
+          <div class="{{ formulario }}" role="form" aria-label="Diagnóstico gratuito e dia da conversa">
+            <h3>Conte da empresa e escolha o dia.</h3>
+            <p class="conta">É pelo Google Meet, e o link chega no seu e-mail. Antes, a gente estuda a sua empresa e já leva algo pronto para mostrar.</p>
+            <div class="campos">
+              <div class="{{ empresa }}"><label for="p-empresa">Nome da empresa</label><input id="p-empresa" name="empresa" placeholder="Ex.: Clínica Exemplo" type="text" autocomplete="organization" maxlength="80" aria-describedby="e-empresa"><small id="e-empresa">Escreva o nome da empresa.</small></div>
+              <div class="{{ ramo }}"><label for="p-ramo">O que ela faz</label><input id="p-ramo" name="ramo" placeholder="Ex.: clínica" type="text" maxlength="60" aria-describedby="e-ramo"><small id="e-ramo">Conte o que ela faz.</small></div>
+              <div class="{{ cidade }}"><label for="p-cidade">Cidade</label><input id="p-cidade" name="cidade" placeholder="Ex.: Campinas" type="text" autocomplete="address-level2" maxlength="60" aria-describedby="e-cidade"><small id="e-cidade">Escreva a cidade.</small></div>
+              <div class="{{ zap }}"><label for="p-zap">Seu WhatsApp</label><input id="p-zap" name="zap" placeholder="(11) 90000-0000" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" aria-describedby="e-zap"><small id="e-zap">Confira o número, com o DDD.</small></div>
+              <div class="{{ email }}"><label for="p-email">Seu e-mail</label><input id="p-email" name="email" placeholder="voce@empresa.com.br" type="email" inputmode="email" autocomplete="email" maxlength="120" aria-describedby="e-email"><small id="e-email">Confira o e-mail.</small></div>
+            </div>
+            <div class="agenda">
+              <fieldset class="mes"><legend class="titulo-mes">Próximos 30 dias</legend><div class="semana" aria-hidden="true"><span>dom</span><span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span></div><div class="dias"></div></fieldset>
+              <div class="lado-agenda">
+                <fieldset class="{{ hora }}"><legend class="titulo-dia" aria-live="polite">Horário</legend><div class="horas"></div><small class="falta">Escolha um horário.</small></fieldset>
+                <div class="fecha">
+                  <div class="{{ aceite }}"><label><input type="checkbox" name="aceite"><span>Autorizo a Growlift a me chamar no WhatsApp para falar do diagnóstico. Veja a <a href="Privacidade.dc.html">política de privacidade</a>.</span></label><small>Marque a autorização para a gente poder chamar você.</small></div>
+                  <button class="enviar" type="button" onClick="{{ marca }}">Marcar conversa</button>
+                </div>
+                <p class="aviso-envio" role="alert"></p>
+                <p class="miudo"><span class="exemplo">Dias e horários de exemplo. </span>Horário de Brasília. Nenhum serve? <a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Pedi%20o%20diagn%C3%B3stico%20no%20site%20e%20quero%20combinar%20outro%20hor%C3%A1rio." target="_blank" rel="noopener">Combine pelo WhatsApp</a>.</p>
+              </div>
+            </div>
+            <input class="isca" type="text" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+          <div class="{{ recado }}" role="status" tabindex="-1">
+            <h3>Conversa marcada.</h3>
+            <p class="quando">Pelo Google Meet.</p>
+            <p class="depois">O convite com o link vai para o seu e-mail. Antes da conversa, a gente estuda a sua empresa. Nada começa sem o seu ok.</p>
+            <a class="enviar" href="https://meet.google.com/" target="_blank" rel="noopener">Entrar no Google Meet</a>
+            <p class="demo exemplo">Demonstração: nada foi marcado de verdade, e o botão abre só a página do Google Meet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mais" ref="{{ mais }}">
+    <section class="parte quem" id="quem-somos">
+      <div><h2><span class="leve">Gente de verdade</span><span>do outro lado do WhatsApp.</span></h2>
+        <div class="fala-deles"><p>A Growlift é o Lucas e o Antônio. Somos jovens, de São Paulo, e crescemos usando a internet do jeito que o seu cliente usa: pelo celular.</p><p>Nós dois montamos os sistemas, as automações e os sites, e atendemos você. Quem conversa com você é quem faz.</p><p><b>Quem lê é gente.</b> Lucas e Antônio leem cada diagnóstico.</p></div></div>
+      <div class="dupla"><figure><span class="poco"><img src="img/lucas.webp" alt="Lucas, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Lucas</b>Automação, sites e atendimento</figcaption></figure><figure><span class="poco"><img src="img/antonio.webp" alt="Antônio, da Growlift" width="640" height="800" loading="lazy"></span><figcaption><b>Antônio</b>Programação: IA, automações e&nbsp;3D</figcaption></figure></div>
+    </section>
+    <section class="parte tira" id="duvidas">
+      <div class="lado-esq"><h2>Dúvidas.</h2><p>Ficou outra? <a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chame a gente no WhatsApp</a>.</p></div>
+      <div class="lista"><details name="duvidas"><summary>O diagnóstico é pago?</summary><p>Não. O diagnóstico é grátis e sem compromisso. Você só paga se quiser começar.</p></details><details name="duvidas"><summary>Quanto custa?</summary><p>Depende do que a sua empresa precisa. Por isso não tem tabela fixa: você contrata só o que precisar, a gente fala o valor na conversa, e só começa se você aprovar.</p></details><details name="duvidas"><summary>Como a atendente de IA conversa?</summary><p>Ela fala do jeito do seu negócio, pode ter um nome e usa só as informações que você passou. Se o cliente perguntar sério se é uma pessoa, ela responde que é a assistente do negócio e oferece chamar alguém da equipe. Quando não sabe a resposta, ela chama você.</p></details><details name="duvidas"><summary>Funciona para o meu ramo?</summary><p>Se você atende clientes na sua cidade, recebe pedidos de orçamento ou de reserva e conversa pelo WhatsApp, quase sempre tem algo para melhorar: clínicas, serviços como ar-condicionado e limpeza, energia solar, pousadas, restaurantes e lojas.</p></details><details name="duvidas"><summary>Tem fidelidade? Posso desistir?</summary><p>As condições vêm escritas na proposta e no contrato, antes de começar. E você sempre tem 7 dias para desistir sem multa, a contar da assinatura do contrato.</p></details><details name="duvidas"><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. A gente atende negócios do Brasil inteiro. É tudo a distância, com a conversa pelo WhatsApp.</p></details><details class="resto"><summary>Ver mais dúvidas</summary><div class="resto-dentro"><details name="duvidas"><summary>Vocês garantem mais clientes ou o 1º lugar no Google?</summary><p>Não. Ninguém pode garantir posição no Google nem número de vendas. O que a gente garante é o combinado por escrito, e o sistema mostra o que aconteceu com cada pedido.</p></details><details name="duvidas"><summary>Vocês mexem no meu perfil do Google?</summary><p>Se fizer parte do combinado, sim: a gente arruma categoria, horário, fotos e link. O perfil continua no seu nome; a gente recebe acesso de gerente, e você pode tirar esse acesso quando quiser. Todo cliente recebe o mesmo convite para avaliar, sem desconto nem brinde em troca.</p></details><details name="duvidas"><summary>Quem paga o WhatsApp oficial?</summary><p>A conta do WhatsApp oficial é do seu negócio, com o seu número. A Meta cobra algumas mensagens direto de você, conforme a tabela dela na época. A gente mostra a estimativa antes de começar.</p></details><details name="duvidas"><summary>Vocês cobram comissão sobre as vendas?</summary><p>Não. A Growlift cobra o valor combinado, sem comissão sobre os seus pedidos ou serviços. A Meta cobra à parte, direto do seu negócio, as mensagens do WhatsApp oficial.</p></details><details name="duvidas"><summary>E se eu já tiver site ou sistema?</summary><p>Melhor ainda: a gente trabalha junto com o que você já usa. Conte no diagnóstico qual é, e a gente parte dele.</p></details></div></details></div>
+    </section>
+  </div>
+
+  <footer class="pe" ref="{{ pe }}">
+    <div class="pe-cima">
+      <div><a class="marca" href="#inicio" aria-label="Growlift, voltar ao início"><svg width="30" height="24" viewBox="50 40 530 415" aria-hidden="true"><path fill="#0865FE" d="M280 48H410L190 450H55Z"></path><path fill="#0865FE" fill-rule="evenodd" d="M470 130L570 450H258Z M418 220L480 380H309Z"></path></svg> Growlift</a><p>Pedidos acompanhados até a venda, para negócios locais. Você contrata só o que precisar, sem comissão sobre as suas vendas.</p></div>
+      <div><h2>Contato</h2><ul><li><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp (11) 94227-9336</a></li><li><a href="mailto:contato@growlift.com.br">contato@growlift.com.br</a></li><li><a href="https://instagram.com/growlift.ai" target="_blank" rel="noopener">@growlift.ai</a></li></ul></div>
+      <nav aria-label="Rodapé"><h2>Navegue</h2><ul><li><a href="#solucoes">O que a gente faz</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Diagnóstico grátis</a></li></ul></nav>
+    </div>
+    <div class="pe-base">
+      <p>© 2026 Growlift · 69.611.450 LUCAS CORREA ENNSER · CNPJ 69.611.450/0001-17 · Rua Barão de Monte Mor, 55, Real Parque, São&nbsp;Paulo/SP, <span class="junto">CEP 05687-010</span> · <a href="Privacidade.dc.html">Política de privacidade</a> · <a href="Termos.dc.html">Termos de uso</a> · <a href="Termos.dc.html#cancelamento">Cancelamento e reembolso</a> · <button type="button" class="abre-aviso">Cookies</button></p>
+    </div>
+  </footer>
+
+</div>
+</div>
+<div class="duvidas fora" ref="{{ duvidas }}">
+  <div class="conversa" id="conversa" hidden><b>Aqui abre o chat</b><p>É o mesmo chat do site de hoje. Nesta prévia ele ainda não responde, mas o WhatsApp já funciona.</p><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <button type="button" aria-expanded="false" aria-controls="conversa">Tirar dúvidas</button>
+</div>
+<div class="licenca fora" role="region" aria-label="Aviso de cookies" ref="{{ aviso }}">
+  <p><b>Podemos contar a sua visita?</b> Sem cookies. <a href="Privacidade.dc.html">Saiba mais</a></p>
+  <div><button type="button">Pode</button><button type="button">Não</button></div>
+</div>
+<!--/CORPO-->
+</body>
+</html>
