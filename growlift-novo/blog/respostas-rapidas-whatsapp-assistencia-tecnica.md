@@ -28,7 +28,7 @@ No WhatsApp Business dá para guardar até 50. Doze bem escolhidas já mudam o d
 
 **/visita**
 
-> Funciona assim: a gente vai até aí, acha o defeito e passa o orçamento antes de trocar qualquer peça. Você só aprova se quiser. Que dia fica melhor?
+> Funciona assim: a gente vai até aí, acha o defeito e passa o orçamento antes de trocar qualquer peça. Você só aprova se quiser. A visita custa [valor ou "nada"]. Que dia fica melhor?
 
 **/horarios**
 
@@ -46,11 +46,11 @@ No WhatsApp Business dá para guardar até 50. Doze bem escolhidas já mudam o d
 
 **/orcamento**
 
-> Orçamento do [aparelho]: [serviço], [peças] e mão de obra, total de [valor]. Prazo: [prazo]. Garantia: [garantia]. Vale até [data]. Posso seguir?
+> Orçamento do [aparelho]: [serviço]. Mão de obra: [valor]. Peças: [peça e valor]. Total: [valor]. Pagamento: [formas e condições]. Começa em [data] e termina em [data]. Garantia: [garantia]. Vale até [data]. Posso seguir?
 
 **/pagamento**
 
-> Você pode pagar em Pix, cartão ou dinheiro, só depois do serviço pronto e testado.
+> Você pode pagar em [formas de pagamento], [quando, por exemplo, depois do serviço pronto e testado].
 
 ## Depois do serviço
 

@@ -25,7 +25,7 @@ Nenhum desses é falta de técnica. É falta de alguém cuidando da conversa enq
 
 **[Site](/servicos/site-para-empresas).** Diz o que você conserta, onde atende e como funciona o orçamento.
 
-**[Pedido de avaliação](/servicos/avaliacoes-no-google).** Todo cliente recebe o mesmo convite depois do conserto.
+**[Pedido de avaliação](/servicos/avaliacoes-no-google).** O mesmo convite para todos, depois do conserto.
 
 **[Reativação](/servicos/reativacao-de-clientes).** Quem aceitou receber mensagens lembra de você quando outro aparelho der problema.
 
@@ -46,7 +46,7 @@ Não. Ela junta as informações para o técnico chegar preparado. Quem diz o qu
 
 ### E se o cliente contar algo perigoso, como cheiro de queimado?
 
-Ela pode ser orientada a pedir que a pessoa desligue o aparelho, se for seguro, e a chamar a sua equipe na hora. Você decide essa regra com a gente.
+Ela não tenta resolver pelo chat. Passa o aviso de segurança que você definir com a gente e chama a sua equipe na hora. Com cheiro de gás, por exemplo, o aviso é sair de casa sem mexer em nada elétrico e ligar para o 193.
 
 ### Já uso uma planilha ou um sistema. Perco o que tenho?
 

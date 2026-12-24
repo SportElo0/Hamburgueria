@@ -1,4 +1,4 @@
-titulo: Mensagem de ausência no WhatsApp: modelos que não fazem o cliente desistir
+titulo: Mensagem de ausência no WhatsApp: sete modelos para copiar
 google: Mensagem de ausência no WhatsApp Business: 7 modelos
 descricao: Sete modelos de mensagem de ausência para noite, fim de semana, feriado e dia de muito serviço, e como programar no WhatsApp Business.
 tema: whatsapp

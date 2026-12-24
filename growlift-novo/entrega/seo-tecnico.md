@@ -47,10 +47,11 @@ Um texto do blog e uma página de serviço tiraram 100 nas quatro notas, no celu
 ## O que foi testado
 
 - 49 páginas em 9 larguras (de 360 a 1920): nenhuma passa da tela.
-- Acessibilidade automática nas 49 páginas, em celular e computador: nenhuma falha. A página inicial também foi testada com o formulário e as dúvidas abertos.
+- Acessibilidade automática nas 49 páginas, em celular e computador: nenhuma falha. A página inicial também foi testada com o formulário e as dúvidas abertos. Ali o testador reclamou da palavra "Ligada" na chave azul; medi à mão e o contraste é 4,88, acima do mínimo de 4,5.
 - Teclado, zoom de 200% e 400%, sem JavaScript, movimento reduzido e internet lenta.
 - Formulário, calendário, chat e aviso de cookies com o sistema simulado. Nenhum pedido de verdade foi mandado.
 - A página inicial foi comparada foto a foto com a de antes: só mudaram o rodapé e o tom do link "Ver mais dúvidas". O anel tem diferenças de compressão que não se veem.
+- Revisão legal automática dos textos novos: todos os pontos foram corrigidos, incluindo a orientação para cheiro de gás. Ela não substitui um advogado.
 
 ## O que não foi testado
 

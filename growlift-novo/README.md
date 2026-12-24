@@ -11,7 +11,7 @@ O desenho aprovado tela por tela em 23/12/2026: “Fechado, mas atendendo.”, a
 - `capas/`: imagens de compartilhamento. Mudou um título? `NODE_PATH=$(npm root -g) node capas.cjs`.
 - `NO_AR`, no começo do `monta.py`, é a data do blog e do mapa do site: trocar pelo dia da publicação.
 - `python3 confere.py`: depois de montar, procura link quebrado, título repetido, página fora do mapa do site e palavra proibida.
-- `entrega/`: documentos para o Lucas e o Antônio. Comece por `ABRIR-PRIMEIRO.md`. `avisa-buscadores.py` só roda depois de publicar.
+- `entrega/`: documentos para o Lucas e o Antônio. Comece por `ABRIR-PRIMEIRO.md`. Mudou um texto? `python3 leitura.py entrega/para-ler-no-celular.html` refaz o arquivo de leitura. `avisa-buscadores.py` só roda depois de publicar.
 - `python3 monta.py`: gera `pronto/` em demonstração (nada sai da página).
 - `python3 monta.py https://growlift-sistema.vercel.app`: gera a versão de verdade (pedido, reunião e chat no sistema da Growlift; ver “Conversa pelo Google Meet” em `comercial/README.md`).
 

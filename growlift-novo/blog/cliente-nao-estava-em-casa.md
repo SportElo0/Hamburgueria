@@ -2,7 +2,7 @@ titulo: O cliente não estava em casa: como evitar a visita perdida
 google: Cliente não estava em casa: como evitar
 descricao: As três mensagens que diminuem a visita perdida, o que fazer quando ninguém atende o portão e como combinar uma taxa sem brigar com o cliente.
 tema: agenda
-resumo: Confirme na véspera pedindo uma resposta, avise quando estiver a caminho e combine antes o que acontece se não houver ninguém. A maioria das visitas perdidas é esquecimento, não má vontade.
+resumo: Confirme na véspera pedindo uma resposta, avise quando estiver a caminho e combine antes o que acontece se não houver ninguém. Muitas visitas perdidas são esquecimento, não má vontade.
 veja: agenda-de-visitas-tecnicas, o-que-perguntar-antes-da-visita-tecnica, respostas-rapidas-whatsapp-assistencia-tecnica
 ---
 Você atravessa a cidade, toca o interfone e nada. Liga, cai na caixa postal. Meia hora depois chega a mensagem: "nossa, esqueci". Ninguém paga essa hora.
@@ -37,9 +37,9 @@ A foto não é cobrança. É para não sobrar dúvida de que você foi.
 
 ## Cobrar ou não a visita perdida
 
-Pode ser justo, desde que **combinado antes e por escrito**. Cobrar sem ter avisado gera briga e avaliação ruim. Um jeito leve de avisar, na hora de marcar:
+Pode ser justo, desde que **informado antes de fechar, aceito pelo cliente e por escrito**, em um valor que combine com o deslocamento. Não cobre se foi você quem chegou fora do período. Cobrar sem ter avisado gera briga e avaliação ruim. Um jeito leve de avisar, na hora de marcar:
 
-> Só um combinado: se não tiver ninguém em casa e não avisar antes, a nova visita tem o custo de [valor].
+> Só um combinado: se não tiver ninguém em casa no período marcado e você não avisar antes, a nova visita custa [valor]. Pode ser assim?
 
 E use o bom senso. Quem sempre avisa e um dia teve um imprevisto merece um "tudo bem, acontece".
 

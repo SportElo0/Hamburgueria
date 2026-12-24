@@ -43,4 +43,4 @@ Dá para perguntar como foi o serviço e resolver o que saiu errado. O que não 
 
 Claro. O que não pode é ligar o agrado à avaliação. Um desconto para todo cliente antigo na limpeza de fim de ano, com ou sem avaliação, é só um bom atendimento. A diferença está em não haver troca.
 
-Já ofereceu desconto por avaliação antes? Pare agora e siga em frente. Não precisa apagar nada nem pedir para ninguém mudar o que escreveu.
+Já ofereceu desconto por avaliação antes? Pare de oferecer. Cumpra o que já prometeu e não peça para ninguém mudar o que escreveu. O Google pode remover essas avaliações.

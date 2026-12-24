@@ -9,6 +9,7 @@ Só começa depois do ok do Lucas e do Antônio.
 - [ ] Textos do chat trocados no painel (`textos-do-chat.md`).
 - [ ] Site testado em um iPhone de verdade.
 - [ ] `NO_AR` em `monta.py` com a data do dia, e `python3 monta.py https://growlift-sistema.vercel.app` e `python3 confere.py` rodados de novo.
+- [ ] Revisão de segurança rodada (a legal dos textos novos já foi feita, em 24/12, e os pontos foram corrigidos).
 - [ ] Cópia do site atual guardada (branch `growlift-no-ar`).
 
 ## Publicar

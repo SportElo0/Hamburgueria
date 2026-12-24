@@ -28,7 +28,7 @@ Se a pessoa precisa rolar a página para descobrir se você atende a cidade dela
 
 ## O que a lei pede
 
-Se o site oferece ou contrata serviço, ele precisa mostrar quem está por trás: nome da empresa ou do responsável, CNPJ ou CPF, endereço e contato, em lugar fácil de achar. O rodapé resolve. Se tem formulário, tenha também uma política de privacidade que diga o que você faz com os dados.
+Se o site oferece ou contrata serviço, ele precisa mostrar quem está por trás: nome da empresa ou do responsável, CNPJ ou CPF, endereço e contato, em lugar fácil de achar. O rodapé resolve essa parte. Se a pessoa também contrata ou paga pelo site, mostre ainda o preço total, a forma de pagamento, o prazo, as restrições e como desistir. Se tem formulário, tenha também uma política de privacidade que diga o que você faz com os dados.
 
 ## O que pode sair
 

@@ -55,4 +55,4 @@ Os pedidos se juntam no calor. O lembrete serve para puxar parte deles para as s
 
 Abra a agenda do ano passado e anote quem fez limpeza. Se essas pessoas ainda não deram autorização, não mande uma campanha. Fale com elas quando entrarem em contato ou no próximo serviço, e faça a pergunta. Daqui para frente, todo serviço termina com ela.
 
-Em um ano, uma parte da sua agenda já nasce preenchida. É menos dependência do calor e do telefone tocar.
+Com o tempo, os lembretes podem ajudar a preencher parte da agenda. É menos dependência do calor e do telefone tocar.

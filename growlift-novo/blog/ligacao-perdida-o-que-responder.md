@@ -23,7 +23,7 @@ Se você já sabe o que a maioria quer, facilite mais:
 - **"Oi"** e mais nada. A pessoa não tem o seu número salvo.
 - **Um cardápio de serviços** com dez linhas.
 - **Promoção.** Ela ligou para resolver um problema, não autorizou propaganda.
-- **Várias mensagens.** Uma resposta à ligação dela é atendimento. Cinco viram incômodo.
+- **Várias mensagens.** Mande uma só, sobre a ligação. Se a pessoa não responder, não insista nem coloque o número em lista de promoção.
 
 ## Ligar de volta ou mandar mensagem?
 

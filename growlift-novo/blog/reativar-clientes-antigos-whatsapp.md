@@ -31,7 +31,7 @@ Guarde o "pode" e a data. É esse "pode" que faz a mensagem do ano que vem ser b
 
 Três partes: quem você é, o motivo e uma pergunta.
 
-> Oi, [nome]! Aqui é o [seu nome], da [empresa]. A gente instalou o ar do seu quarto em [mês]. Está tudo certo com ele?
+> Oi, [nome]! Aqui é o [seu nome], da [empresa]. A gente instalou o ar do seu quarto em [mês]. Está tudo certo com ele? Se preferir não receber mais mensagens, responda SAIR.
 
 Parece simples demais? É esse o ponto. É uma conversa, não um panfleto. Se a pessoa responder que está tudo bem, você já foi lembrado.
 
@@ -51,7 +51,7 @@ Quem pede para sair, sai na hora e não volta para a lista. Bloqueio e denúncia
 
 ## Quantos por dia
 
-Mande só o que você consegue responder. Se vinte pessoas disserem "quero" e você demorar três dias, a reativação vira reclamação. Dez por dia, com calma, já enchem a agenda de uma equipe pequena.
+Mande só o que você consegue responder. Se vinte pessoas disserem "quero" e você demorar três dias, a reativação vira reclamação. Comece com poucos por dia e aumente só se der conta de responder.
 
 ## O que medir
 

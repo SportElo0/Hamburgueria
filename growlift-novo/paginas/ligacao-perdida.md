@@ -1,11 +1,11 @@
 endereco: servicos/ligacao-perdida
 tipo: servico
 nome: Retorno de ligação perdida
-frase: Até ligação perdida vira conversa.
+frase: A ligação perdida pode virar conversa.
 titulo: Ligação perdida que vira conversa no WhatsApp
 google: Retorno de ligação perdida no WhatsApp | Growlift
 descricao: Quando a sua empresa não consegue atender, quem ligou pode aceitar uma mensagem no WhatsApp e continuar por ali. Veja como funciona e quais são os limites.
-resumo: Quando ninguém consegue atender o telefone, quem ligou ouve uma mensagem curta e pode apertar uma tecla para receber o contato da sua empresa no WhatsApp. O pedido não morre na lista de chamadas.
+resumo: Quando ninguém consegue atender o telefone, quem ligou ouve uma mensagem curta e pode apertar uma tecla para receber o contato da sua empresa no WhatsApp. Assim o pedido tem uma segunda chance.
 blog: ligacao-perdida-o-que-responder, atender-telefone-durante-o-servico, quantos-pedidos-a-empresa-perde
 ---
 ## O que ele resolve

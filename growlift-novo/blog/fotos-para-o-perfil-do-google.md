@@ -10,7 +10,7 @@ A foto responde uma dúvida que o cliente não fala em voz alta: "quem é que va
 
 ## As fotos que respondem isso
 
-1. **Você ou a equipe, de frente, com uniforme.** Pode ser simples. Só não pode ser de costas nem escura.
+1. **Você ou a equipe, de frente, com uniforme.** Pode ser simples. Só não pode ser de costas nem escura. Peça autorização por escrito a quem aparece; menor de idade, só com autorização do responsável.
 2. **O carro ou a moto da empresa,** com o nome aparecendo.
 3. **O serviço pronto.** Aparelho no lugar, acabamento limpo, canaleta reta.
 4. **O antes e o depois.** Filtro sujo e filtro limpo, por exemplo.

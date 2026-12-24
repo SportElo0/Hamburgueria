@@ -17,7 +17,7 @@ Ir até o cliente e descobrir que faltou a peça, que o aparelho era outro ou qu
 
 ## Para conserto de eletrodoméstico
 
-- Tem barulho, cheiro ou vazamento? Um vídeo curto ajuda muito.
+- Tem barulho, cheiro ou vazamento? Um vídeo curto ajuda muito. Se for cheiro de gás ou de queimado, não peça vídeo: veja o final deste texto.
 - O aparelho está na garantia do fabricante? Se estiver, mexer nele pode ser um problema para o cliente. Avise.
 - Alguém já abriu para tentar consertar?
 - Dá para chegar na parte de trás ou está embutido?
@@ -51,4 +51,4 @@ A conversa anda, e o cliente sente que tem gente do outro lado.
 
 ## Avise sobre segurança
 
-Se a pessoa contar que tem cheiro de queimado, faísca ou água perto da tomada, a primeira resposta não é sobre agenda. É pedir para desligar o aparelho da energia, se der para fazer isso com segurança, e não mexer mais até alguém olhar.
+Se a pessoa contar que tem cheiro de queimado, faísca ou água perto da tomada, a primeira resposta não é sobre agenda. É pedir para não tocar no aparelho nem no plugue, desligar o disjuntor, se der para fazer isso com segurança, e esperar alguém olhar. Com cheiro de gás, a pessoa não mexe em nada elétrico, sai de casa e liga de fora para os Bombeiros (193).

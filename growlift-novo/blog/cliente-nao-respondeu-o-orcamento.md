@@ -23,7 +23,7 @@ Só fale de prazo que existe. "Última vaga" inventada funciona uma vez, e a pes
 
 > [Nome], vou fechar o seu orçamento por aqui para não ficar te incomodando. Se quiser retomar, é só chamar. Se resolveu com outra pessoa, me conta? Ajuda a gente a melhorar.
 
-É a que mais recebe resposta, porque tira o peso. E o motivo que aparece ali vale ouro: preço, prazo, falta de confiança, ou "já consertei sozinho".
+Costuma ser mais fácil de responder, porque tira o peso. E o motivo que aparece ali vale ouro: preço, prazo, falta de confiança, ou "já consertei sozinho".
 
 ## Depois da terceira, pare
 
@@ -45,4 +45,4 @@ Antes de culpar o preço, confira:
 
 Quatro colunas: nome, valor, data em que mandou, próxima data para chamar. Toda manhã, olhe só a última coluna. Quem usa sistema pode deixar isso no automático, mas a folha já muda o mês.
 
-Some os valores parados nessa folha. Esse total é dinheiro que já foi quase seu, e custa menos trazer de volta do que achar um cliente novo do zero.
+Some os valores parados nessa folha. Esse total é dinheiro que já foi quase seu, e vale tentar retomar antes de gastar para achar um cliente novo.

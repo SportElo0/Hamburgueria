@@ -4,8 +4,8 @@ nome: Pedido de avaliação no Google
 frase: Terminou o serviço, a gente pergunta como foi.
 titulo: Mais avaliações no Google, pedidas do jeito certo
 google: Pedido de avaliação no Google para empresas | Growlift
-descricao: Todo cliente recebe o convite para avaliar a sua empresa no Google depois do serviço, sem prêmio e sem filtro. Veja como a Growlift organiza isso.
-resumo: Depois de cada serviço, todo cliente recebe o convite para avaliar a sua empresa no Google. É o mesmo convite para todos, sem desconto nem brinde. Se algo não saiu bem, você fica sabendo e resolve.
+descricao: Todo cliente é convidado a avaliar a sua empresa no Google depois do serviço, sem prêmio e sem filtro. Veja como a Growlift organiza isso.
+resumo: Depois de cada serviço, todo cliente é convidado a avaliar a sua empresa no Google: por mensagem, se aceitou receber, ou pelo QR Code na hora. É o mesmo convite para todos, sem desconto nem brinde. Se algo não saiu bem, você fica sabendo e resolve.
 blog: como-pedir-avaliacao-no-google, desconto-em-troca-de-avaliacao, responder-avaliacao-negativa
 ---
 ## O que ele resolve
@@ -15,7 +15,7 @@ Você faz um bom trabalho, o cliente agradece no portão, e ninguém fica sabend
 ## Como funciona
 
 1. O serviço termina e é marcado como concluído.
-2. O cliente recebe uma mensagem perguntando como foi, com o link para avaliar no Google.
+2. Quem aceitou receber mensagens recebe uma perguntando como foi, com o link para avaliar no Google. Para os outros, a equipe mostra o QR Code.
 3. Se ele conta que algo não saiu bem, a equipe é avisada para resolver.
 4. O convite para o Google é igual para todos, com qualquer nota.
 

@@ -17,7 +17,7 @@ Quem vende IA costuma falar só do que ela faz. A lista do que ela **não** faz 
 
 **3. Não prender o cliente.** "Quero falar com alguém" encerra a conversa com a IA. Sem insistir, sem repetir o menu.
 
-**4. Não dar orientação de risco.** Cheiro de queimado, vazamento de gás ou faísca não é assunto para passo a passo no chat. É desligar, se der com segurança, e chamar quem sabe.
+**4. Não dar orientação de risco.** Cheiro de queimado, de gás ou faísca não é assunto para passo a passo no chat. Com cheiro de gás, a pessoa não acende nada nem mexe em interruptor ou tomada: abre as janelas, fecha o registro se for seguro, sai de casa e liga de fora para os Bombeiros (193). Com queimado ou faísca, desliga no disjuntor, só se der com segurança, e espera quem sabe.
 
 **5. Não chamar quem não autorizou.** Responder quem escreveu é atendimento. Escrever para quem nunca aceitou é propaganda sem permissão, e pode custar o número da empresa.
 

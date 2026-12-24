@@ -28,7 +28,7 @@ Oito colunas. Se você não vai usar uma informação, não peça. Documento e d
 
 1. **Abra uma planilha** compartilhada só com quem precisa dela.
 2. **Comece pelos últimos seis meses.** É o que você lembra e o que mais rende.
-3. **Olhe em três lugares:** conversas do WhatsApp, ordens de serviço e extrato de Pix.
+3. **Olhe em dois lugares:** conversas do WhatsApp e ordens de serviço.
 4. **Preencha primeiro nome, contato, serviço e data.** O resto vem com o tempo.
 5. **Marque com uma cor** quem tem serviço que se repete.
 6. **Pare depois de duas horas.** Lista de cinquenta clientes completos vale mais do que quinhentos nomes soltos.

@@ -52,7 +52,7 @@ Uma foto da peça ajuda mais do que qualquer explicação.
 
 ## Sobre garantia e desistência
 
-A lei já dá ao cliente um prazo para reclamar de defeito no serviço: em geral, 90 dias para serviço em bem durável, como geladeira e ar-condicionado. A garantia que você oferece vem além disso. E, quando a contratação é feita fora do seu estabelecimento, como pelo WhatsApp, existe o direito de desistir em sete dias. Em serviço já começado, isso gera dúvida. Se for o seu caso, vale conversar com um advogado ou com o Procon da cidade.
+A lei já dá ao cliente um prazo para reclamar de defeito no serviço: em geral, 90 dias para serviço em bem durável, como geladeira e ar-condicionado, contados do fim do serviço. Se o defeito for escondido, o prazo começa quando ele aparece. A garantia que você oferece soma a isso, não substitui. E, quando a contratação é feita fora do seu estabelecimento, como pelo WhatsApp, existe o direito de desistir em sete dias. Em serviço já começado, isso gera dúvida. Se for o seu caso, vale conversar com um advogado ou com o Procon da cidade.
 
 ## Mande no momento certo
 

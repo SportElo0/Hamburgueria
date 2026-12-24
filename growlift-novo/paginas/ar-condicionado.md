@@ -43,7 +43,7 @@ Só os preços que você autorizar. Se o valor depende de visita, ela explica is
 
 ### Funciona para quem trabalha sozinho?
 
-Funciona. Quem trabalha sozinho é quem mais perde ligação, porque não tem com quem dividir o telefone.
+Funciona. Quem trabalha sozinho não tem com quem dividir o telefone.
 
 ### Atendem empresas de qualquer cidade?
 
