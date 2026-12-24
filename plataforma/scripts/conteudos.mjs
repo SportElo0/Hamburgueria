@@ -22,17 +22,18 @@ try {
 const FOLDERS = {
   '01-identidade': { title: 'Identidade visual', blurb: 'Cores, fonte, margens e tom de voz das peças.' },
   '02-instagram-perfil': { title: 'Perfil do Instagram', blurb: 'Foto, nome, bio e botões de contato.' },
-  '03-destaques': { title: 'Stories e destaques', blurb: 'Capas e stories de cada destaque, na ordem de postar.' },
-  '04-posts-fixados': { title: 'Posts e carrosséis', blurb: 'Os carrosséis fixados, com legenda pronta.' },
+  '03-destaques': { title: 'Stories e destaques', blurb: 'Capas e stories dos quatro destaques, com os adesivos de link e a ordem de criar.', guardados: ['1-projetos', '2-servicos', '3-clientes', '6-contato', 'capas', 'destaques.md'] },
+  '04-posts-fixados': { guardado: true }, // antigos: os fixados de hoje estão em 09-carrosseis
   '05-reels': { title: 'Reels', blurb: 'Os Reels prontos em vídeo, com capa, legenda e roteiro (os 11 a 13 com narração e versão sem voz).', sectionStatus: true },
   '06-whatsapp-business': { title: 'WhatsApp Business', blurb: 'Perfil, mensagens automáticas, respostas rápidas e etiquetas.' },
   '07-planejamento': { title: 'Planejamento', blurb: 'Pilares, ritmo e calendário das primeiras semanas.' },
   '08-prompts': { title: 'Prompts', blurb: 'Os prompts das imagens e do vídeo do site, e um modelo para pedir conteúdo novo.' },
-  '09-carrosseis': { title: 'Carrosséis do dia', blurb: 'Um carrossel por dia, com legenda, texto alternativo e o dia na Agenda.' },
+  '09-carrosseis': { title: 'Carrosséis do dia', blurb: 'Os três para fixar (24, 26 e 27) e os carrosséis do dia, com legenda.' },
   '11-stories': { title: 'Stories do dia', blurb: 'Stories avulsos (enquete, novidade), com o texto dos adesivos pronto para copiar.' },
 };
 
 const WORDS = {
+  'como-comeca': 'Como começa', 'por-dentro': 'Por dentro', 'cinco-lugares': 'Cinco lugares (fixar)', 'historia-do-marcos': 'A história do Marcos (fixar)', 'cinco-duvidas': 'Cinco dúvidas (fixar)',
   servicos: 'Serviços', portfolio: 'Portfólio', 'quem-somos': 'Quem somos', projetos: 'Projetos', processo: 'Processo',
   contato: 'Contato', design: 'Design', clientes: 'Clientes', capas: 'Capas', 'direcao-a': 'direção A', 'direcao-b': 'direção B',
   'foto-perfil': 'Foto de perfil', 'sistema-visual': 'Sistema visual',
@@ -158,11 +159,14 @@ let fileCount = 0;
 
 for (const name of folderNames) {
   const meta = FOLDERS[name] ?? {};
+  // Out of use: kept in the repository, out of the panel, so nobody posts an old piece by mistake.
+  if (meta.guardado) continue;
   const groups = new Map();
   const docs = [];
   const walk = (dir) => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
       if (e.name.startsWith('.')) continue;
+      if (dir === path.join(SRC, name) && meta.guardados?.includes(e.name)) continue;
       // Files starting with _ are kept in the repository only (old versions, "do not publish"): they stay out of the
       // panel bundle, which has to fit the Vercel function size.
       if (e.name.startsWith('_') && !e.isDirectory()) continue;

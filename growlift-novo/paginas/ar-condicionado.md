@@ -26,7 +26,7 @@ São dois problemas diferentes: dar conta quando todo mundo chama e ter serviço
 
 **[Reativação](/servicos/reativacao-de-clientes).** Na época da próxima limpeza, quem aceitou receber mensagens é lembrado.
 
-Você contrata só o que precisar.
+A gente indica a solução para o seu problema.
 
 ## Uma conversa de exemplo
 

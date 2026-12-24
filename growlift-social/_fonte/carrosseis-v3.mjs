@@ -97,7 +97,7 @@ const CARROSSEIS = [
       () => `<div class="t" style="font-size:112px">Vai marcar? Tire <em>5 dúvidas</em> antes.</div><div class="p">O que todo dono de empresa deveria perguntar antes de falar com a gente.</div>`,
       () => duv(1, 'Com quem eu vou falar?', 'Com o Lucas ou o Antônio, pelo Google Meet. <b>Quem conversa é quem monta.</b>', socios),
       () => duv(2, 'Preciso entender de tecnologia?', '<b>Não.</b> A gente monta, deixa pronto e te mostra como usar.'),
-      () => duv(3, 'Tenho que pegar tudo?', '<b>Não.</b> Na reunião a gente vê onde você perde cliente e indica só o que resolve.', partes + etq),
+      () => duv(3, 'Tenho que pegar tudo?', '<b>Não.</b> Na reunião a gente vê onde você perde cliente e indica a solução para o seu problema.', partes + etq),
       () => duv(4, 'Quanto custa?', 'Depende do que o seu caso precisa. O valor a gente passa na conversa, <b>que é grátis</b>, e nada começa sem o seu ok.'),
       () => `<div class="n">Dúvida 5</div><div class="t" style="font-size:66px">E se o sistema não souber responder?</div><div class="p">Ele passa a conversa <b>pra alguém da sua equipe.</b></div>${zap('Frio Certo Climatização', [['out', 'Vocês consertam câmara fria?', '15:20'], ['in', 'Vou confirmar com a equipe e já te respondem por aqui, tá?', '15:20']])}${etq}`,
       () => `<div class="t" style="font-size:104px">Ficou <em>outra dúvida?</em></div><div class="p">Chama no direct. Ou marque a conversa e pergunte direto pra gente.</div><div class="btn">Link na bio: marcar conversa</div>`,

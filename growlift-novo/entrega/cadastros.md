@@ -37,7 +37,7 @@ O endereço completo só entra onde for obrigatório. Se vocês não recebem cli
 
 **Médio (até 300 letras)**
 
-> A Growlift é uma empresa de São Paulo que monta sites, atendentes de IA no WhatsApp e automações para empresas de serviço, como instalação de ar-condicionado e conserto de eletrodomésticos. Você contrata só o que precisar. Comece pelo diagnóstico gratuito.
+> A Growlift é uma empresa de São Paulo que monta sites, atendentes de IA no WhatsApp e automações para empresas de serviço, como instalação de ar-condicionado e conserto de eletrodomésticos. A gente indica a solução para o seu problema. Comece pelo diagnóstico gratuito.
 
 **Longo:** use a descrição de `perfil-do-google.md`.
 

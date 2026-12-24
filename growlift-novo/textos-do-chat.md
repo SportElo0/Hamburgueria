@@ -15,7 +15,7 @@ Apague a linha "Como começa" antiga e coloque: O diagnóstico é grátis. A pes
 ## Perguntas e respostas
 
 - **O diagnóstico é pago?** Não. O diagnóstico é grátis e sem compromisso. Você só paga se quiser começar.
-- **Quanto custa?** Depende do que a sua empresa precisa. Você contrata só os serviços que quiser, com cobrança mensal. A gente fala o valor na conversa, e só começa se você aprovar.
+- **Quanto custa?** Depende do que a sua empresa precisa. A gente vê onde você está perdendo cliente e indica a solução para o seu problema, com cobrança mensal. A gente fala o valor na conversa, e só começa se você aprovar.
 - **Como peço o diagnóstico?** Pelo formulário do site: você conta da empresa e já escolhe o dia da conversa pelo Google Meet.
 - **Quanto tempo demora?** Você escolhe o dia e a hora da conversa no próprio site. (Entra no lugar de "Em quanto tempo chega o plano?")
 - **Quem lê o diagnóstico?** Gente: o Lucas e o Antônio leem cada diagnóstico. Quem conversa com você é quem faz.

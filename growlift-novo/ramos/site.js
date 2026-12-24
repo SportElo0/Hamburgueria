@@ -285,3 +285,5 @@
     button.textContent = 'Pedir diagnóstico grátis';
   });
 })();
+// a janelinha do chat acompanha o teclado do celular
+(() => { const v = window.visualViewport, h = document.documentElement; if (!v) return; const mede = () => { const t = v.scale > 1.05 ? 0 : Math.max(0, Math.round(window.innerHeight - v.height - v.offsetTop)); h.style.setProperty('--teclado', (t > 80 ? t : 0) + 'px'); h.style.setProperty('--altura-vista', Math.round(v.scale > 1.05 ? window.innerHeight : v.height) + 'px'); h.toggleAttribute('data-teclado', t > 80); }; v.addEventListener('resize', mede); v.addEventListener('scroll', mede); mede(); })();

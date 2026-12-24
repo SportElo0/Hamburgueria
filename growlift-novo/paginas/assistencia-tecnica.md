@@ -29,7 +29,7 @@ Nenhum desses é falta de técnica. É falta de alguém cuidando da conversa enq
 
 **[Reativação](/servicos/reativacao-de-clientes).** Quem aceitou receber mensagens lembra de você quando outro aparelho der problema.
 
-Você contrata só o que precisar.
+A gente indica a solução para o seu problema.
 
 ## Uma conversa de exemplo
 

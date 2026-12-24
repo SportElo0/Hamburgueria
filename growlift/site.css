@@ -328,3 +328,8 @@ section { padding: clamp(80px, 10vw, 136px) 0; }
 .lp-foot a { color: var(--neon-l); }
 .form > .group + .group { margin-top: 0; }
 .lp .field { margin-top: 12px; }
+
+/* o chat abre numa janelinha embaixo, à direita, no computador e no celular: nunca troca a tela inteira. --teclado sobe a janelinha quando o teclado do celular abre */
+#growlift-chat-quadro { left: auto !important; right: 12px !important; bottom: calc(12px + var(--teclado, 0px)) !important; width: min(380px, calc(100vw - 24px)) !important; height: min(500px, calc(var(--altura-vista, 100dvh) * .6)) !important; border-radius: 22px !important; }
+html[data-teclado] #growlift-chat-quadro { height: min(520px, calc(var(--altura-vista, 100dvh) - 24px)) !important; }
+@media (min-width: 481px) { #growlift-chat-quadro { right: 20px !important; bottom: calc(20px + var(--teclado, 0px)) !important; } }

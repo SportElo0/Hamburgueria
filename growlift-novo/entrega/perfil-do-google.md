@@ -19,7 +19,7 @@ Se vocês não recebem clientes na Rua Barão de Monte Mor, escondam o endereço
 
 ## Descrição (cabe no limite de 750 letras)
 
-> A Growlift é uma empresa de São Paulo que monta sites, atendentes de IA no WhatsApp e automações para empresas que atendem clientes pelo WhatsApp. São cinco serviços, e você contrata só o que precisar: site preparado para as buscas do Google, atendente de IA no WhatsApp, retorno de ligação perdida, pedido de avaliação no Google e reativação de clientes antigos. Os serviços são para empresas de instalação e limpeza de ar-condicionado, conserto de eletrodomésticos, energia solar, clínicas, pousadas, restaurantes e lojas. Quem conversa com você é quem faz: o Lucas e o Antônio. Comece pelo diagnóstico gratuito, uma conversa pelo Google Meet.
+> A Growlift é uma empresa de São Paulo que monta sites, atendentes de IA no WhatsApp e automações para empresas que atendem clientes pelo WhatsApp. São cinco serviços, e a gente indica a solução para o seu problema: site preparado para as buscas do Google, atendente de IA no WhatsApp, retorno de ligação perdida, pedido de avaliação no Google e reativação de clientes antigos. Os serviços são para empresas de instalação e limpeza de ar-condicionado, conserto de eletrodomésticos, energia solar, clínicas, pousadas, restaurantes e lojas. Quem conversa com você é quem faz: o Lucas e o Antônio. Comece pelo diagnóstico gratuito, uma conversa pelo Google Meet.
 
 ## Serviços
 

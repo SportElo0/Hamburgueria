@@ -287,6 +287,8 @@ class Component extends DCLogic {
     return v;
   }
 }
+// a janelinha do chat acompanha o teclado do celular
+(() => { const v = window.visualViewport, h = document.documentElement; if (!v) return; const mede = () => { const t = v.scale > 1.05 ? 0 : Math.max(0, Math.round(window.innerHeight - v.height - v.offsetTop)); h.style.setProperty('--teclado', (t > 80 ? t : 0) + 'px'); h.style.setProperty('--altura-vista', Math.round(v.scale > 1.05 ? window.innerHeight : v.height) + 'px'); h.toggleAttribute('data-teclado', t > 80); }; v.addEventListener('resize', mede); v.addEventListener('scroll', mede); mede(); })();
 
 const nos=[];for(const[d,a]of[['classe','class'],['marcada','aria-checked'],['ref','ref'],['toque','toque']])document.querySelectorAll(`[data-${d}]`).forEach(n=>nos.push([n,a,n.dataset[d]]));
 const comp=new Component({});function pinta(){const v=comp.renderVals();nos.forEach(([n,a,k])=>{if(a==='ref')v[k].current=n;else if(a==='toque')n.onclick=v[k];else if(n.getAttribute(a)!==v[k])n.setAttribute(a,v[k])})}
