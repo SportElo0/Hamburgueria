@@ -118,7 +118,7 @@ const D = [
     () => svc2(3, 'Ligação perdida', 'Ninguém atendeu? Segue no WhatsApp.', visual.ligacao()),
     () => svc2(4, 'Pedido de avaliação', 'Depois do serviço, o mesmo convite pra todo cliente que aceitou receber.', visual.avaliacao()),
     () => svc2(5, 'Reativação de clientes', 'Quem aceitou receber volta a ser lembrado.', visual.base()),
-    () => st(`<div class="an" style="font-size:160px;color:#fff;line-height:.98">Qual desses resolve o seu <span style="color:${YEL}">problema?</span></div><div class="hand" style="font-size:78px;margin-top:44px;transform:rotate(-2deg)">o valor a gente combina na conversa</div>${toque()}`, BLUE, '#fff'),
+    () => st(`<div class="an" style="font-size:160px;color:#fff;line-height:.98">Qual desses resolve o seu <span style="color:${YEL}">problema?</span></div><div class="hand" style="font-size:78px;margin-top:44px;transform:rotate(-2deg)">a gente descobre com você na conversa</div>${toque()}`, BLUE, '#fff'),
   ]},
   { slug: 'por-dentro', glifo: 'olho', s: [
     () => st(`<div class="an" style="font-size:164px;color:#fff;line-height:1.12">Não acredite só na conversa. <span style="color:${YEL}">Olhe por dentro.</span></div><div class="hand" style="font-size:86px;margin-top:56px;transform:rotate(-3deg)">as telas são do nosso trabalho</div>`, INK, '#fff'),
@@ -130,7 +130,7 @@ const D = [
   { slug: 'como-comeca', glifo: 'caminho', s: [
     () => passo(1, 'A gente conversa', 'Pelo Google Meet, com o Lucas ou o Antônio. É grátis.', cartao('Conversa com a Growlift', [['Onde', 'Google Meet'], ['Quando', 'você escolhe'], ['Quanto custa', 'nada']])),
     () => passo(2, 'A gente olha o seu atendimento', 'Por onde o cliente chega e onde ele se perde.', ticket('DIAGNÓSTICO', [['Site', '?'], ['WhatsApp', '?'], ['Ligações', '?'], ['Google', '?'], ['Clientes antigos', '?']], 1.2)),
-    () => passo(3, 'Você escolhe as partes', 'A proposta vem por escrito, com um valor pra cada parte.', cartao('Exemplo de proposta', [['Site inteligente', '✓ quero'], ['Atendente no WhatsApp', '✓ quero'], ['Ligação perdida', 'agora não'], ['Pedido de avaliação', '✓ quero'], ['Reativação', 'agora não']])),
+    () => passo(3, 'A gente indica o que resolve', 'Só o que o seu caso pede. A proposta vem por escrito.', cartao('Exemplo de indicação', [['Ninguém atende o telefone', 'Retorno de ligação'], ['Mensagem à noite', 'Atendente de IA'], ['Poucas avaliações', 'Pedido de avaliação']])),
     () => passo(4, 'Tudo em contrato', 'Com empresa registrada e tudo combinado no papel.', `<div class="paper" style="padding:48px 52px 36px;transform:rotate(-1.2deg);font-family:Inter;font-size:42px;line-height:1.35;font-weight:500"><div style="font-size:48px;font-weight:800;margin-bottom:26px">Contrato de serviço</div><div style="display:flex;justify-content:space-between;padding:20px 0;border-top:3px solid #ece7da"><span style="color:#666">Growlift, CNPJ</span><b>69.611.450/0001-17</b></div><div style="display:flex;justify-content:space-between;padding:20px 0;border-top:3px solid #ece7da"><span style="color:#666">Pra desistir</span><b>até 7 dias, sem multa</b></div><div style="display:flex;justify-content:flex-end;margin-top:18px">${assinatura}</div></div>`),
     () => st(`<div class="an" style="font-size:176px;color:#fff;line-height:.97">Nada começa sem <span style="color:${YEL}">o seu ok.</span></div><div class="hand" style="font-size:78px;margin-top:44px;transform:rotate(-2deg)">marque a sua conversa</div>${toque()}`, BLUE, '#fff'),
   ]},

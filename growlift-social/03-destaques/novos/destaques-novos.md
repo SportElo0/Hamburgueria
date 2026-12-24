@@ -9,7 +9,7 @@ Nicho: instalação de ar-condicionado e conserto de eletrodomésticos. Gerar de
 | Quem somos | `capas/quem-somos.png` | 5 | Lucas, Antônio, quem conversa é quem monta, o que a gente não faz |
 | Serviços | `capas/servicos.png` | 7 | As 5 partes do sistema, com uma tela para cada |
 | Por dentro | `capas/por-dentro.png` | 5 | Telas reais: o site, a marcação e o sistema (com clientes de exemplo), e as ferramentas grátis |
-| Como começa | `capas/como-comeca.png` | 5 | Conversa, diagnóstico, proposta, contrato e o ok do cliente |
+| Como começa | `capas/como-comeca.png` | 5 | Conversa, diagnóstico, o que a gente indica, contrato e o ok do cliente |
 
 **Adesivos de link** (a arte deixa espaço livre embaixo da seta):
 
