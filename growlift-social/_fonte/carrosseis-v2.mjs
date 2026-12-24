@@ -1124,7 +1124,9 @@ if (process.argv.includes('--json')) {
   console.log(JSON.stringify(CARROSSEIS.map((c) => ({ slug: c.slug, titulo: c.titulo, legenda: c.legenda, alt: c.alt, count: c.slides.length }))));
   process.exit(0);
 }
-const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+// Sem número, gera só os que continuam em uso (os de restaurante e clínica foram apagados em 24/12/2026).
+const PEDIDOS = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const ONLY = PEDIDOS.length ? PEDIDOS : ['21', '23'];
 const SCALE = Number(process.env.ESCALA || 2);
 const browser = await chromium.launch({ executablePath: CHROME });
 const pg = await (await browser.newContext({ deviceScaleFactor: SCALE })).newPage();
