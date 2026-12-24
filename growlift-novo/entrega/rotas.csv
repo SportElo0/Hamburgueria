@@ -1,0 +1,64 @@
+﻿Endereço;Situação;Aparece no Google;Título no Google
+/;já existia;sim;Growlift: atendente de IA no WhatsApp e site para empresas
+/ar-condicionado;nova;sim;Site e sistema para empresa de ar-condicionado | Growlift
+/assistencia-tecnica;nova;sim;Site e sistema para assistência técnica | Growlift
+/blog;nova;sim;Blog da Growlift: Google, WhatsApp e atendimento
+/ferramentas;nova;sim;Ferramentas grátis para ar-condicionado e assistência
+/ferramentas/link-e-qr-code;nova;sim;QR Code do WhatsApp e da avaliação no Google, grátis
+/ferramentas/mensagens-prontas;nova;sim;Mensagens prontas de WhatsApp para assistência técnica
+/ferramentas/orcamento-pelo-whatsapp;nova;sim;Montar orçamento de serviço para o WhatsApp, grátis
+/ferramentas/pedidos-perdidos;nova;sim;Calculadora de pedidos perdidos para empresa de serviço
+/ferramentas/teste-do-perfil-no-google;nova;sim;Teste do perfil da empresa no Google: 12 pontos
+/glossario;nova;sim;Glossário: WhatsApp oficial, IA, avaliação e Google
+/servicos;nova;sim;Serviços da Growlift: site, IA no WhatsApp e avaliações
+/servicos/atendente-de-ia-no-whatsapp;nova;sim;Atendente de IA no WhatsApp para empresas | Growlift
+/servicos/avaliacoes-no-google;nova;sim;Pedido de avaliação no Google para empresas | Growlift
+/servicos/ligacao-perdida;nova;sim;Retorno de ligação perdida no WhatsApp | Growlift
+/servicos/reativacao-de-clientes;nova;sim;Reativação de clientes antigos no WhatsApp | Growlift
+/servicos/site-para-empresas;nova;sim;Site para empresas de serviço | Growlift
+/sobre;nova;sim;Sobre a Growlift: quem somos, o que fazemos e contato
+/blog/agenda-de-visitas-tecnicas;nova;sim;Agenda de visitas técnicas: como organizar o dia
+/blog/aparecer-no-google-ar-condicionado;nova;sim;Como aparecer no Google com empresa de ar-condicionado
+/blog/atendente-de-ia-no-whatsapp-como-funciona;nova;sim;Atendente de IA no WhatsApp: como funciona
+/blog/atender-telefone-durante-o-servico;nova;sim;Telefone toca durante o serviço: como não perder
+/blog/categoria-e-servicos-no-perfil-do-google;nova;sim;Categoria certa no perfil do Google para assistência
+/blog/cliente-nao-estava-em-casa;nova;sim;Cliente não estava em casa: como evitar
+/blog/cliente-nao-respondeu-o-orcamento;nova;sim;Cliente não respondeu o orçamento: o que mandar
+/blog/cliente-pergunta-quanto-custa-no-whatsapp;nova;sim;"Cliente pergunta ""quanto custa?"": o que responder"
+/blog/como-aparecer-no-chatgpt;nova;sim;Como aparecer no ChatGPT e na IA do Google
+/blog/como-pedir-avaliacao-no-google;nova;sim;Como pedir avaliação no Google: modelos prontos
+/blog/desconto-em-troca-de-avaliacao;nova;sim;Desconto por avaliação no Google: pode ou não?
+/blog/fotos-para-o-perfil-do-google;nova;sim;Fotos para o perfil do Google: quais funcionam
+/blog/lembrete-de-limpeza-de-ar-condicionado;nova;sim;Lembrete de limpeza de ar-condicionado: modelos
+/blog/ligacao-perdida-o-que-responder;nova;sim;Ligação perdida de cliente: o que mandar no WhatsApp
+/blog/link-e-qr-code-de-avaliacao-do-google;nova;sim;Link e QR Code de avaliação do Google: como pegar
+/blog/mensagem-de-ausencia-whatsapp-modelos;nova;sim;Mensagem de ausência para assistência técnica: 7 modelos
+/blog/o-que-a-atendente-de-ia-nao-deve-fazer;nova;sim;IA no WhatsApp: o que ela não deve fazer
+/blog/o-que-perguntar-antes-da-visita-tecnica;nova;sim;O que perguntar antes da visita técnica (lista)
+/blog/orcamento-pelo-whatsapp-modelo;nova;sim;Orçamento de conserto pelo WhatsApp: modelo e regras
+/blog/organizar-lista-de-clientes;nova;sim;Lista de clientes: como organizar em uma planilha
+/blog/pagina-para-cada-servico-e-cidade;nova;sim;Uma página por serviço e por cidade: vale a pena?
+/blog/perfil-do-google-trabalhando-em-casa;nova;sim;Perfil no Google sem mostrar o endereço de casa
+/blog/preparar-atendimento-para-o-verao;nova;sim;Ar-condicionado no verão: prepare o atendimento
+/blog/quantos-pedidos-a-empresa-perde;nova;sim;Quantos pedidos a sua empresa perde por semana?
+/blog/reativar-clientes-antigos-whatsapp;nova;sim;Reativar clientes antigos: modelos para assistência
+/blog/responder-avaliacao-negativa;nova;sim;Avaliação negativa no Google: como responder
+/blog/respostas-rapidas-whatsapp-assistencia-tecnica;nova;sim;12 respostas rápidas de WhatsApp para assistência
+/blog/site-de-assistencia-tecnica-o-que-colocar;nova;sim;Site de assistência técnica: o que não pode faltar
+/blog/site-ou-instagram-para-empresa-de-servico;nova;sim;Site ou Instagram: do que a sua empresa precisa?
+/blog/whatsapp-business-ou-api-oficial;nova;sim;WhatsApp Business ou API oficial: qual a diferença?
+/clinicas;já existia;sim;Atendimento com IA no WhatsApp para clínicas | Growlift
+/restaurantes;já existia;sim;WhatsApp com IA e pedidos com Pix para restaurantes | Growlift
+/imobiliarias;já existia;sim;Carteira em dia e WhatsApp com IA para imobiliárias | Growlift
+/outros;já existia;sim;Pousadas e serviços: WhatsApp com IA e retomada | Growlift
+/termos.html;já existia;sim;Termos de uso · Growlift
+/privacidade.html;já existia;sim;Política de privacidade · Growlift
+/clinicas.html;manda para sempre para /clinicas;não;
+/restaurantes.html;manda para sempre para /restaurantes;não;
+/imobiliarias.html;manda para sempre para /imobiliarias;não;
+/outros.html;manda para sempre para /outros;não;
+/diagnostico.html;manda por enquanto para /#contato;não;
+/en;manda por enquanto para /;não;
+/en/:path*;manda por enquanto para /;não;
+/whatsapp.html;mantida;não;
+/404.html;nova;não;
