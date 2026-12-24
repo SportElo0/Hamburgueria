@@ -1,0 +1,67 @@
+{
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'self' https://growlift-sistema.vercel.app/chat.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://growlift-sistema.vercel.app; frame-src https://growlift-sistema.vercel.app; manifest-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/clinicas",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/restaurantes",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/imobiliarias",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/outros",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/diagnostico.html",
+      "destination": "/#contato",
+      "permanent": false
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}

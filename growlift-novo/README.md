@@ -2,9 +2,13 @@
 
 O desenho aprovado tela por tela em 23/12/2026: “Fechado, mas atendendo.”, a peça azul que desce pelas cinco funções, a chave com o formulário e o calendário, Quem somos, Dúvidas e rodapé. **O site no ar continua sendo o `growlift/`.** Só publicar depois do ok do Lucas e do Antônio.
 
-- `pagina.html`: textos e visual. `logica.js`: movimento, formulário e marcação da conversa. `img/`: imagens.
+- `pagina.html`: textos e visual. `logica.js`: movimento, formulário, marcação da conversa, chat e aviso de cookies. `img/`: imagens da página.
+- `publico/`: o que vai junto sem mudar (privacidade, termos, fonte Onest com a licença, imagem do link, `vercel.json` com a proteção e os redirecionamentos, `whatsapp.html` para links antigos).
 - O formulário curto e o calendário ficam na mesma tela, com um botão só (pedido deles, 23/12/2026). O vídeo antes do calendário está parado a pedido deles (23/12/2026). O lugar dele está no commit 16a41c9, se voltar.
-- `python3 monta.py`: gera `pronto/index.html` em demonstração (nada sai da página).
-- `python3 monta.py https://growlift-sistema.vercel.app`: gera a versão de verdade (pedido e reunião vão para o sistema da Growlift; ver “Conversa pelo Google Meet” em `comercial/README.md`).
+- O chat ("Tirar dúvidas") é o `chat.js` do sistema, carregado só no primeiro toque; se não abrir, aparece o WhatsApp. A contagem de visitas só carrega depois do "Pode".
+- `python3 monta.py`: gera `pronto/` em demonstração (nada sai da página).
+- `python3 monta.py https://growlift-sistema.vercel.app`: gera a versão de verdade (pedido, reunião e chat no sistema da Growlift; ver “Conversa pelo Google Meet” em `comercial/README.md`).
 
-**Falta antes de publicar:** ligar o Google (passo a passo no README do `comercial/`); o chat de verdade no botão “Tirar dúvidas”; as páginas de privacidade e termos (já adaptadas no artefato “Site Growlift”, falta trazer para cá; os termos ainda falam em plano e em diagnóstico pelo WhatsApp em até 2 dias úteis); a fonte Onest guardada no próprio site; contagem de visitas só depois do “Pode”; teste em um iPhone; e os revisores de segurança e legal.
+**Para publicar:** a pasta `pronto/` inteira entra no lugar da pasta `growlift/`. Os endereços antigos (`/clinicas`, `/diagnostico.html`, `/en/...`) passam a abrir a página nova; o redirecionamento é temporário, para dar para voltar atrás. Guardar antes a versão que está no ar (branch `growlift-no-ar`).
+
+**Falta antes de publicar:** o ok do Lucas e do Antônio; a marcação de teste com convite de verdade; trocar os textos do chat no painel (`textos-do-chat.md`); e um teste em um iPhone de verdade.

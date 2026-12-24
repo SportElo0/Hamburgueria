@@ -3,10 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Growlift, primeira tela</title>
+<title>Growlift · Fechado, mas atendendo</title>
+<meta name="description" content="A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde. Marque uma conversa grátis.">
+<link rel="canonical" href="https://growlift.com.br/">
+<meta name="google-site-verification" content="uA71JsxA_Q6Hf0R76XfH8MPfSOCQmLszTLmuUSwGw8M">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Growlift">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://growlift.com.br/">
+<meta property="og:title" content="Growlift · Fechado, mas atendendo">
+<meta property="og:description" content="A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde. Marque uma conversa grátis.">
+<meta property="og:image" content="https://growlift.com.br/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Growlift: fechado, mas atendendo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1f2f5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <!--HELMET-->
 <meta name="format-detection" content="telephone=no, address=no, email=no">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap">
+<link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/onest.css">
 <style>
 @property --cauda { syntax: "<angle>"; inherits: true; initial-value: 30deg; }
 body { margin: 0; background: #f1f2f5; }
@@ -242,7 +259,7 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 .duvidas { position: fixed; z-index: 20; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: flex-end; gap: 12px; font-family: "Onest", "Helvetica Neue", Arial, sans-serif; color: #0b1020; -webkit-font-smoothing: antialiased; transition: opacity .25s, visibility 0s; }
 .duvidas > button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 24px; background: #0865fe; color: #fff; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; box-shadow: 0 10px 24px rgba(8,60,160,.22); transition: background-color .25s, transform .25s; } .duvidas > button:hover { background: #0b1020; } .duvidas > button:active { transform: scale(.98); }
 .duvidas button:focus-visible, .duvidas a:focus-visible { outline: 3px solid #0865fe; outline-offset: 3px; }
-.conversa { box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 22px; border-radius: 26px; background: #fff; box-shadow: 0 18px 48px rgba(24,36,72,.18), 0 2px 6px rgba(24,36,72,.08); } .conversa[hidden] { display: none; }
+.conversa { box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 22px; border-radius: 26px; background: #fff; box-shadow: 0 18px 48px rgba(24,36,72,.18), 0 2px 6px rgba(24,36,72,.08); } .conversa[hidden] { display: none; } #growlift-chat-botao { display: none !important; }
 .conversa b { font-size: 18px; font-weight: 600; letter-spacing: -.02em; } .conversa p { margin: 8px 0 14px; font-size: 16px; line-height: 1.5; color: #586074; } .conversa a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 23px; background: #0b1020; color: #fff; font-size: 15px; font-weight: 500; text-decoration: none; } .conversa a:hover { background: #0865fe; color: #fff; }
 .duvidas.fora, body:has(#pedido input:not([type="checkbox"]):focus) .duvidas { opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s .25s; }
 @container (max-width: 980px) { .pe-cima { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pe-cima > :first-child { grid-column: 1 / -1; } }
@@ -366,7 +383,7 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
               <div class="lado-agenda">
                 <fieldset class="{{ hora }}"><legend class="titulo-dia" aria-live="polite">Horário</legend><div class="horas"></div><small class="falta">Escolha um horário.</small></fieldset>
                 <div class="fecha">
-                  <div class="{{ aceite }}"><label><input type="checkbox" name="aceite"><span>Autorizo a Growlift a me chamar no WhatsApp para falar do diagnóstico. Veja a <a href="Privacidade.dc.html">política de privacidade</a>.</span></label><small>Marque a autorização para a gente poder chamar você.</small></div>
+                  <div class="{{ aceite }}"><label><input type="checkbox" name="aceite"><span>Autorizo a Growlift a me chamar no WhatsApp para falar do diagnóstico. Veja a <a href="privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.</span></label><small>Marque a autorização para a gente poder chamar você.</small></div>
                   <button class="enviar" type="button" onClick="{{ marca }}">Marcar conversa</button>
                 </div>
                 <p class="aviso-envio" role="alert"></p>
@@ -406,18 +423,18 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
       <nav aria-label="Rodapé"><h2>Navegue</h2><ul><li><a href="#solucoes">O que a gente faz</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Diagnóstico grátis</a></li></ul></nav>
     </div>
     <div class="pe-base">
-      <p>© 2026 Growlift · 69.611.450 LUCAS CORREA ENNSER · CNPJ 69.611.450/0001-17 · Rua Barão de Monte Mor, 55, Real Parque, São&nbsp;Paulo/SP, <span class="junto">CEP 05687-010</span> · <a href="Privacidade.dc.html">Política de privacidade</a> · <a href="Termos.dc.html">Termos de uso</a> · <a href="Termos.dc.html#cancelamento">Cancelamento e reembolso</a> · <button type="button" class="abre-aviso">Cookies</button></p>
+      <p>© 2026 Growlift · 69.611.450 LUCAS CORREA ENNSER · CNPJ 69.611.450/0001-17 · Rua Barão de Monte Mor, 55, Real Parque, São&nbsp;Paulo/SP, <span class="junto">CEP 05687-010</span> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · <a href="termos.html#cancelamento">Cancelamento e reembolso</a> · <button type="button" class="abre-aviso">Cookies</button></p>
     </div>
   </footer>
 
 </div>
 </div>
 <div class="duvidas fora" ref="{{ duvidas }}">
-  <div class="conversa" id="conversa" hidden><b>Aqui abre o chat</b><p>É o mesmo chat do site de hoje. Nesta prévia ele ainda não responde, mas o WhatsApp já funciona.</p><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <div class="conversa" id="conversa" hidden><b>Tire a sua dúvida</b><p>O chat não abriu agora, mas a gente responde pelo WhatsApp.</p><a href="https://wa.me/5511942279336?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Growlift%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
   <button type="button" aria-expanded="false" aria-controls="conversa">Tirar dúvidas</button>
 </div>
 <div class="licenca fora" role="region" aria-label="Aviso de cookies" ref="{{ aviso }}">
-  <p><b>Podemos contar a sua visita?</b> Sem cookies. <a href="Privacidade.dc.html">Saiba mais</a></p>
+  <p><b>Podemos contar a sua visita?</b> Sem cookies. <a href="privacidade.html">Saiba mais</a></p>
   <div><button type="button">Pode</button><button type="button">Não</button></div>
 </div>
 <!--/CORPO-->

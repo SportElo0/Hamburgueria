@@ -73,20 +73,34 @@ class Component extends DCLogic {
     this.pedido.current.addEventListener('input', (e) => this.confere(e));
     this.pedido.current.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('.campo-pedido input')) { e.preventDefault(); this.marca(); } });
   }
-  // o botão de dúvidas abre e fecha um cartão; no site no ar ele abre o chat de verdade
+  // o botão de dúvidas abre o chat de verdade, que só é carregado no primeiro toque; se ele não abrir (ou na demonstração), aparece o cartão do WhatsApp
   montaDuvidas() {
     const d = this.duvidas.current, b = d.lastElementChild, c = d.firstElementChild, vendo = new Map(), muda = (abre) => { c.hidden = !abre; b.setAttribute('aria-expanded', String(abre)); b.textContent = abre ? 'Fechar' : 'Tirar dúvidas'; };
-    b.addEventListener('click', () => muda(c.hidden)); d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !c.hidden) { muda(false); b.focus(); } });
+    b.addEventListener('click', () => { if (!c.hidden) return muda(false); this.abreChat(b).catch(() => muda(true)); }); d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !c.hidden) { muda(false); b.focus(); } });
     this.mostraDuvidas = () => { const depois = vendo.get(this.pe.current) || vendo.get(this.mais.current), sim = depois || (vendo.get(this.ligaTela.current) && !this.state.ligada); d.classList.toggle('fora', !sim); if (!sim) muda(false);
       const livre = this.pediuAviso || !vendo.get(this.ligaTela.current); this.aviso.current.classList.toggle('fora', !(this.pergunta && livre)); };
     const anota = (e) => { e.forEach((x) => vendo.set(x.target, x.isIntersecting)); this.mostraDuvidas(); };
     this.vistaLiga = new IntersectionObserver(anota, { rootMargin: '0px 0px -45% 0px' }); this.vistaLiga.observe(this.ligaTela.current);
     this.vistaPe = new IntersectionObserver(anota, { rootMargin: '0px 0px -84px 0px' }); this.vistaPe.observe(this.pe.current); this.vistaPe.observe(this.mais.current);
   }
-  // cookies: pergunta quando a pessoa começa a descer; no site no ar, a resposta fica guardada no navegador e a contagem de visitas só carrega com o "Pode"
+  async abreChat(b) {
+    const s = document.querySelector('meta[name="sistema"]')?.content; if (!s) throw new Error('demonstração');
+    if (this.chamando) return; this.chamando = true; b.textContent = 'Abrindo…';
+    try {
+      if (!document.getElementById('growlift-chat-botao')) await new Promise((ok, erro) => {
+        const e = document.createElement('script'), desiste = setTimeout(erro, 8000); e.src = `${s}/chat.js`; e.dataset.chave = 'pk_growlift_site'; e.dataset.texto = 'Tirar dúvidas'; e.dataset.cor = '#0865fe';
+        e.onload = () => { clearTimeout(desiste); ok(); }; e.onerror = () => { clearTimeout(desiste); e.remove(); erro(); }; document.head.append(e);
+        // ao fechar o chat, o foco volta para o botão do site
+        window.addEventListener('message', (m) => { if (m.origin === s && m.data?.growlift === 'fechar') setTimeout(() => b.focus({ preventScroll: true })); });
+      });
+      document.getElementById('growlift-chat-botao').click(); setTimeout(() => document.getElementById('growlift-chat-quadro')?.focus());
+    } finally { this.chamando = false; b.textContent = 'Tirar dúvidas'; }
+  }
+  // cookies: pergunta quando a pessoa começa a descer; a resposta fica guardada no navegador, e a contagem de visitas (sem cookies) só carrega com o "Pode"
   montaAviso() {
-    const a = this.aviso.current, [sim, nao] = a.querySelectorAll('button'), responde = (r) => { this.contagem = r; this.pergunta = this.pediuAviso = false; this.mostraDuvidas(); };
+    const a = this.aviso.current, [sim, nao] = a.querySelectorAll('button'), guarda = 'growlift-contagem', conta = () => { if (!document.querySelector('meta[name="sistema"]') || document.getElementById('contagem')) return; const e = document.createElement('script'); e.id = 'contagem'; e.src = '/_vercel/insights/script.js'; e.defer = true; document.head.append(e); }, responde = (r) => { const era = this.contagem; this.contagem = r; try { localStorage.setItem(guarda, r); } catch {} if (r === 'sim') conta(); else if (era === 'sim') return location.reload(); this.pergunta = this.pediuAviso = false; this.mostraDuvidas(); };
     sim.addEventListener('click', () => responde('sim')); nao.addEventListener('click', () => responde('nao'));
+    try { this.contagem = { sim: 'sim', nao: 'nao' }[localStorage.getItem(guarda)]; } catch {} if (this.contagem === 'sim') conta();
     this.desceu = () => { if (this.contagem || this.pergunta || !this.rola || window.scrollY < window.innerHeight * 0.35) return; this.pergunta = true; this.mostraDuvidas(); };
     window.addEventListener('scroll', this.desceu, { passive: true });
     this.pe.current.querySelector('.abre-aviso').addEventListener('click', () => { this.pergunta = this.pediuAviso = true; this.mostraDuvidas(); sim.focus({ preventScroll: true }); });
