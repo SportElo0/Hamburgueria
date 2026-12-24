@@ -44,6 +44,16 @@ E os **30 textos do blog**.
 
 As ferramentas funcionam no aparelho de quem usa. Nada do que a pessoa digita vem para a Growlift.
 
+## Rodada do Bing e das respostas de IA (24/12/2026, com o site no ar)
+
+O painel do Bing (AI Performance) mostra quantas vezes o Copilot e parceiros citaram o site. Começou em zero. O que mudou no site:
+
+1. **Quem faz, escrito na página.** Quatro das cinco páginas de serviço não diziam "Growlift" no texto. Agora as cinco e as duas de ramo dizem quem é, onde fica e quem atende.
+2. **Três textos de quem está perto de contratar:** quanto custa, contratar ou montar sozinho, e como escolher para ar-condicionado. Sem o preço da Growlift. O único preço é o da Meta, com data e fonte.
+3. **Seis tabelas novas:** quatro nos textos novos e duas nos que já comparavam opções.
+
+**Para conferir a cada trimestre** (a Meta pode mudar a tabela em 1º de janeiro, abril, julho e outubro): os valores de `blog/quanto-custa-atendente-de-ia-no-whatsapp.md` e a linha de preço da tabela de `blog/whatsapp-business-ou-api-oficial.md`. Mudou? Trocar o número e pôr `mudou: AAAA-MM-DD` no começo do arquivo.
+
 ## Medidas da página inicial
 
 Medidas neste computador de teste, com o Lighthouse. No ar os números podem mudar.

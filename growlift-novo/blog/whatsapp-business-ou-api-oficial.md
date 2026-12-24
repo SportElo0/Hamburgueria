@@ -6,9 +6,20 @@ resumo: Para uma ou duas pessoas atendendo, o aplicativo WhatsApp Business costu
 veja: atendente-de-ia-no-whatsapp-como-funciona, mensagem-de-ausencia-whatsapp-modelos, respostas-rapidas-whatsapp-assistencia-tecnica
 fonte: WhatsApp: baixar o WhatsApp Business | https://faq.whatsapp.com/665643701880397/?locale=pt_BR
 fonte: Meta: preços da Plataforma do WhatsApp Business | https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+fonte: WhatsApp: sobre o Meta Business Agent | https://faq.whatsapp.com/291930066973116/?locale=pt_BR
 fonte: WhatsApp: política de mensagens comerciais | https://business.whatsapp.com/policy
 ---
 São três coisas com nomes parecidos, e a confusão custa dinheiro: tem gente pagando por sistema sem precisar e gente perdendo cliente porque continua no aplicativo comum.
+
+## Os três, lado a lado
+
+| | WhatsApp comum | WhatsApp Business | Plataforma oficial |
+| --- | --- | --- | --- |
+| Para quem | Uso pessoal | Negócio pequeno, com uma ou duas pessoas atendendo | Várias pessoas ou um sistema no mesmo número |
+| Preço | Gratuito | Gratuito | Por mensagem (1.000 respostas grátis por mês em cada número), mais o sistema que você usar |
+| Horário, etiquetas e respostas rápidas | Não tem | Tem | Depende do sistema ligado ao número |
+| Atendente de IA | Não | A da Meta, liberada aos poucos | Sim, a que a empresa escolher |
+| Chamar quem não escreveu nas últimas 24 horas | Só quem autorizou | Só quem autorizou | Só quem autorizou, com modelo aprovado pela Meta |
 
 ## 1. WhatsApp comum
 
@@ -34,7 +45,7 @@ Algumas regras mudam:
 
 - **Janela de 24 horas.** Quando o cliente escreve, você pode responder livremente por 24 horas. Depois disso, só com um modelo de mensagem aprovado pela Meta.
 - **Autorização.** Para chamar alguém, a pessoa precisa ter aceitado receber mensagens da sua empresa. E quem pede para sair tem que sair.
-- **Custo por mensagem.** A Meta cobra por mensagem, e o valor depende do tipo. Segundo a documentação dela, desde outubro de 2026 até as respostas a quem chamou entram na conta, com uma cota mensal gratuita por número. Confira sempre a tabela atual antes de decidir.
+- **Custo por mensagem.** A Meta cobra por mensagem, e o valor depende do tipo. Segundo a documentação dela, desde outubro de 2026 até as respostas a quem chamou entram na conta, com uma cota mensal gratuita por número. A conta, com exemplos, está em [quanto custa uma atendente de IA](/blog/quanto-custa-atendente-de-ia-no-whatsapp). Confira sempre a tabela atual antes de decidir.
 
 ## Como saber que chegou a hora de mudar
 

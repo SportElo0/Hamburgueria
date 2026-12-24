@@ -30,6 +30,10 @@ Quem já comprou de você confia em você. Só que o tempo passa, e a pessoa esq
 - Não insiste com quem pediu para sair.
 - Não promete quantos clientes vão voltar.
 
+## Quem faz
+
+A reativação é um dos cinco [serviços da Growlift](/servicos), empresa de São Paulo que atende negócios do Brasil inteiro, a distância. Combina com serviço que se repete, como a [limpeza de ar-condicionado](/ar-condicionado). O Lucas e o Antônio organizam a lista com você, e nada é mandado sem a sua aprovação. [Conheça a Growlift](/sobre).
+
 ## Dúvidas comuns
 
 ### E se eu não tiver a autorização dos meus clientes?

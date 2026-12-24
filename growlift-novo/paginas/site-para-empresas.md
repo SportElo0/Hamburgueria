@@ -34,6 +34,10 @@ A pessoa está com um problema e pesquisa no Google. Se o seu site não aparece,
 
 Posição no Google. Ninguém controla isso. O que a gente controla é o site ser rápido, claro e fácil de ler para as pessoas e para os buscadores.
 
+## Quem faz
+
+O Lucas e o Antônio, da Growlift, em São Paulo. A gente faz sites para empresas de serviço do Brasil inteiro, como [ar-condicionado](/ar-condicionado) e [assistência técnica de eletrodomésticos](/assistencia-tecnica), e conversa com você do primeiro texto até o site no ar. [Conheça a Growlift](/sobre).
+
 ## Dúvidas comuns
 
 ### Já tenho site. Precisa trocar?

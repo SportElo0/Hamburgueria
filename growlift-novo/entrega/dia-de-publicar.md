@@ -5,7 +5,7 @@ Só começa depois do ok do Lucas e do Antônio.
 ## Antes
 
 - [x] Textos das páginas novas e do blog aprovados (24/12/2026).
-- [ ] Marcação de teste de verdade: o convite chega no e-mail e na agenda.
+- [x] Marcação de teste de verdade: o convite chega no e-mail e na agenda (24/12).
 - [ ] Textos do chat trocados no painel (`textos-do-chat.md`).
 - [ ] Site testado em um iPhone de verdade.
 - [ ] `NO_AR` em `monta.py` com a data do dia, e `python3 monta.py https://growlift-sistema.vercel.app` e `python3 confere.py` rodados de novo.
@@ -15,7 +15,7 @@ Só começa depois do ok do Lucas e do Antônio.
 
 ## Publicar
 
-- [ ] A pasta `pronto/` entra no lugar da pasta `growlift/` (com o Claude, pela skill `/publicar`).
+- [x] A pasta `pronto/` entra no lugar da pasta `growlift/` (com o Claude, pela skill `/publicar`).
 
 ## Logo depois (10 minutos)
 
@@ -25,10 +25,10 @@ Só começa depois do ok do Lucas e do Antônio.
 
 ## Avisar os buscadores (20 minutos, quem tem a senha)
 
-- [ ] **Google Search Console** (search.google.com/search-console): em Sitemaps, enviar `sitemap.xml`.
+- [x] **Google Search Console** (search.google.com/search-console): em Sitemaps, enviar `sitemap.xml`.
 - [ ] Ainda lá, em Inspeção de URL, pedir indexação de: `/`, `/servicos`, `/ar-condicionado`, `/assistencia-tecnica`, `/ferramentas`, `/blog`.
-- [ ] **Bing Webmaster Tools** (bing.com/webmasters): enviar o mesmo `sitemap.xml`. O site já tem o arquivo que comprova o dono.
-- [ ] Rodar `python3 avisa-buscadores.py --enviar`, que avisa o Bing e outros buscadores das páginas novas. O Google não participa desse aviso.
+- [ ] **Bing Webmaster Tools** (bing.com/webmasters): enviar o mesmo `sitemap.xml`. O site foi verificado em 24/12; falta confirmar o envio do mapa.
+- [x] Rodar `python3 avisa-buscadores.py --enviar`, que avisa o Bing e outros buscadores das páginas novas. O Google não participa desse aviso.
 
 ## Na semana
 

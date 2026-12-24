@@ -44,6 +44,10 @@ Você contrata só o que precisar.
 - [Orçamento para o WhatsApp](/ferramentas/orcamento-pelo-whatsapp), com o total somado.
 - [Teste do perfil no Google](/ferramentas/teste-do-perfil-no-google), em doze pontos.
 
+## Quem é a Growlift
+
+A Growlift é uma empresa de São Paulo que monta o atendimento de assistências técnicas de geladeira, máquina de lavar e outros eletrodomésticos: site, atendente de IA no WhatsApp, retorno de ligação perdida, pedido de avaliação e reativação. Atende o Brasil inteiro, a distância. Quem conversa com você é quem faz: o Lucas e o Antônio. [Conheça a Growlift](/sobre).
+
 ## Dúvidas comuns
 
 ### A IA dá diagnóstico do defeito?

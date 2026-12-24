@@ -5,8 +5,8 @@ frase: Você fechou, e o cliente é atendido mesmo assim.
 titulo: Atendente de IA no WhatsApp para a sua empresa
 google: Atendente de IA no WhatsApp para empresas | Growlift
 descricao: A atendente de IA responde no WhatsApp da sua empresa de dia, à noite e no fim de semana, tira dúvidas, marca horário e chama a equipe quando precisa.
-resumo: A atendente de IA responde no WhatsApp da sua empresa a qualquer hora, tira dúvidas e marca horário. Ela usa só as informações que você passou e chama alguém da equipe quando não sabe.
-blog: atendente-de-ia-no-whatsapp-como-funciona, o-que-a-atendente-de-ia-nao-deve-fazer, whatsapp-business-ou-api-oficial
+resumo: A atendente de IA da Growlift responde no WhatsApp da sua empresa a qualquer hora, tira dúvidas e marca horário. Ela usa só as informações que você passou e chama alguém da equipe quando não sabe.
+blog: quanto-custa-atendente-de-ia-no-whatsapp, contratar-ou-montar-atendente-de-ia, atendente-de-ia-no-whatsapp-como-funciona
 ---
 ## O que ela resolve
 
@@ -39,7 +39,15 @@ O cliente escreve às 22h, no domingo ou quando você está no meio de um servi�
 - Não manda propaganda para quem não aceitou receber.
 - Não cobra dívida.
 
+## Quem monta
+
+A Growlift é uma empresa de São Paulo que monta atendentes de IA no WhatsApp para empresas de serviço, como [instalação e limpeza de ar-condicionado](/ar-condicionado) e [assistência técnica de eletrodomésticos](/assistencia-tecnica). Atende o Brasil inteiro, a distância. Quem monta é o Lucas e o Antônio, os mesmos que conversam com você. [Conheça a Growlift](/sobre).
+
 ## Dúvidas comuns
+
+### Quanto custa?
+
+Depende do que ela vai fazer e de quantas conversas chegam. A gente fala o valor na conversa, e só começa se você aprovar. O que entra na conta, até a parte da Meta, está em [quanto custa uma atendente de IA](/blog/quanto-custa-atendente-de-ia-no-whatsapp).
 
 ### Ela pode ter um nome?
 

@@ -6,7 +6,7 @@ titulo: Sistema para empresas de instalação e limpeza de ar-condicionado
 google: Site e sistema para empresa de ar-condicionado | Growlift
 descricao: Site, atendente de IA no WhatsApp, retorno de ligação perdida, avaliação e lembrete de limpeza para empresas de instalação e manutenção de ar-condicionado.
 resumo: Você instala, a gente cuida do cliente. A Growlift monta o atendimento da sua empresa de ar-condicionado: do primeiro contato no WhatsApp ao lembrete da próxima limpeza.
-blog: aparecer-no-google-ar-condicionado, preparar-atendimento-para-o-verao, lembrete-de-limpeza-de-ar-condicionado
+blog: como-escolher-atendente-de-ia-ar-condicionado, aparecer-no-google-ar-condicionado, preparar-atendimento-para-o-verao, lembrete-de-limpeza-de-ar-condicionado
 ---
 ## O seu dia, do jeito que ele é
 
@@ -40,6 +40,12 @@ Você contrata só o que precisar.
 - [Mensagens prontas de WhatsApp](/ferramentas/mensagens-prontas), para copiar já com o nome da sua empresa.
 - [Orçamento para o WhatsApp](/ferramentas/orcamento-pelo-whatsapp), com o total somado.
 - [Teste do perfil no Google](/ferramentas/teste-do-perfil-no-google), em doze pontos.
+
+## Quem é a Growlift
+
+A Growlift é uma empresa de São Paulo que monta site, atendente de IA no WhatsApp, retorno de ligação perdida, pedido de avaliação e reativação para empresas de instalação, limpeza e conserto de ar-condicionado, na capital, no litoral e no resto do Brasil. Quem conversa com você é quem faz: o Lucas e o Antônio. [Conheça a Growlift](/sobre).
+
+Antes de contratar qualquer empresa, inclusive a gente, veja [como escolher uma atendente de IA para ar-condicionado](/blog/como-escolher-atendente-de-ia-ar-condicionado).
 
 ## Dúvidas comuns
 

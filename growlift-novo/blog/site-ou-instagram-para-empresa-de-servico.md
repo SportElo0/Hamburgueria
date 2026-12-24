@@ -13,6 +13,13 @@ A gente faz sites, então seria fácil responder "precisa" e pronto. Mas a respo
 
 **No Google**, a pessoa está com o problema agora. Ela digita "máquina de lavar vazando" e escolhe entre os primeiros nomes que inspiram confiança. Aí o que conta é ter a resposta escrita e o contato à mão.
 
+| | Instagram | Site | Perfil da empresa no Google |
+| --- | --- | --- | --- |
+| Quem encontra você | Quem já segue ou viu um vídeo seu | Quem pesquisa o serviço ou recebeu o seu link | Quem procura no Google e no mapa |
+| Serve melhor para | Mostrar o trabalho e ser lembrado | Explicar o que você faz, onde atende e como pedir | Telefone, horário, fotos e avaliações |
+| De quem é | Da plataforma, com as regras dela | Seu, se o domínio estiver no seu nome | Do Google, administrado por você |
+| Preço | Gratuito | Pago | Gratuito |
+
 ## Quando o Instagram basta por enquanto
 
 - A agenda está cheia só com indicação.

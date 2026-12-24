@@ -30,6 +30,10 @@ Você faz um bom trabalho, o cliente agradece no portão, e ninguém fica sabend
 - Não escreve nem compra avaliação.
 - Não promete nota nem posição.
 
+## Quem organiza
+
+A Growlift, de São Paulo, monta o pedido de avaliação para empresas de serviço do Brasil inteiro: prepara a mensagem, o link e o QR Code e deixa o convite ligado ao fim de cada serviço. Serve para quem vai até a casa do cliente, como [ar-condicionado](/ar-condicionado) e [assistência técnica](/assistencia-tecnica). [Conheça a Growlift](/sobre).
+
 ## Dúvidas comuns
 
 ### E se vier uma avaliação ruim?

@@ -33,7 +33,7 @@ Quem vende IA costuma falar só do que ela faz. A lista do que ela **não** faz 
 - Onde ficam os dados dos meus clientes, e o que acontece com eles se eu sair?
 - O que eu pago para vocês e o que pago direto à Meta?
 
-Se a pessoa enrolar em alguma, peça a resposta por escrito.
+Se a pessoa enrolar em alguma, peça a resposta por escrito. Quem trabalha com climatização tem uma lista própria em [como escolher uma atendente de IA para ar-condicionado](/blog/como-escolher-atendente-de-ia-ar-condicionado).
 
 ## Teste antes de colocar no ar
 
