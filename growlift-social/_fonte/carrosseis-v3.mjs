@@ -70,7 +70,39 @@ const zap = (nome, linhas) =>
     .map(([k, tx, h]) => (k === 'dia' ? `<div class="dia">${tx}</div>` : `<div class="b ${k}">${tx}<small>${h}${k === 'out' ? ' ✓✓' : ''}</small></div>`))
     .join('')}</div></div>`;
 
+// Tela de bloqueio com uma notificação (24/12/2026).
+const bloqueio = (hora, ic, cor, app, tit, txt) => `<div style="margin-top:34px;background:linear-gradient(165deg,#35506b,#1b2733 50%,#0d1319);border-radius:56px;padding:44px 34px 38px;color:#fff"><div style="text-align:center;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1">${hora}</div><div style="background:rgba(255,255,255,.2);border-radius:34px;padding:26px 30px;margin-top:34px"><div style="display:flex;align-items:center;gap:16px;font-size:26px;opacity:.92"><span style="width:44px;height:44px;border-radius:12px;background:${cor};display:grid;place-items:center;font-weight:800;font-size:24px">${ic}</span><span style="flex:1">${app}</span><span>${hora}</span></div><b style="display:block;font-size:36px;margin-top:14px">${tit}</b><div style="font-size:34px;line-height:1.28;margin-top:4px">${txt}</div></div></div>`;
+const estrelas = `<div class="g" style="text-align:center;padding:30px"><div style="font-size:34px;font-weight:700">Avalie Frio Certo Climatização</div><div style="font-size:92px;line-height:1.1;letter-spacing:.06em;color:#9aa0a6">☆☆☆☆☆</div></div>`;
+const socios = `<div style="display:flex;gap:28px;margin-top:44px">${['lucas', 'antonio'].map((f, i) => `<div style="flex:1"><img src="${pathToFileURL(path.join(HERE, 'assets', 'fontes', `${f}.webp`)).href}" style="width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 40%;border-radius:36px;display:block"><div style="font-size:38px;font-weight:800;margin-top:18px">${['Lucas', 'Antônio'][i]}</div></div>`).join('')}</div>`;
+const partes = `<div style="margin-top:38px;border:2px solid #d9dde1;border-radius:32px;overflow:hidden">${[['Site inteligente', 1], ['Atendente no WhatsApp', 1], ['Ligação perdida', 0], ['Pedido de avaliação', 1], ['Reativação de clientes', 0]].map(([t, on], i) => `<div style="display:flex;align-items:center;justify-content:space-between;padding:24px 34px;font-size:40px;font-weight:600;${i ? 'border-top:2px solid #eceff1' : ''}"><span>${t}</span><span style="width:96px;height:54px;border-radius:99px;background:${on ? BLUE : '#cfd6dc'};padding:6px;display:flex;justify-content:${on ? 'flex-end' : 'flex-start'}"><i style="width:42px;height:42px;border-radius:50%;background:#fff"></i></span></div>`).join('')}</div>`;
+const duv = (n, p, r, vis = '') => `<div class="n">Dúvida ${n}</div><div class="t">${p}</div><div class="p">${r}</div>${vis}`;
+
 const CARROSSEIS = [
+  // 26 e 27: fixados no perfil, junto com o 24 (ordem no 09-carrosseis/fixados.md).
+  {
+    slug: '26-historia-do-marcos',
+    slides: [
+      () => `<div class="t" style="font-size:104px">21h. O ar do Marcos <em>parou de gelar.</em></div><div class="p">Como um pedido desses vira serviço, avaliação e cliente de novo, sem você largar a ferramenta.</div>`,
+      () => `<div class="n">21h05 · Ele pesquisa</div><div class="t" style="font-size:68px">Abre o seu site e entende rápido o que você faz.</div><div class="g"><div class="gb">conserto de ar-condicionado perto de mim</div><div class="gr"><div class="u">Site com WhatsApp</div><div class="ti">Frio Certo Climatização</div><div class="d">Instalação, limpeza e conserto · Chamar no WhatsApp</div></div></div>${etq}`,
+      () => `<div class="n">21h12 · Ele chama</div><div class="t" style="font-size:64px">A resposta chega na hora, com o pedido anotado.</div>${zap('Frio Certo Climatização', [['out', 'Boa noite, meu ar parou de gelar. Atendem amanhã?', '21:12'], ['in', 'Boa noite! Aqui é a assistente virtual da Frio Certo. Qual a marca e os BTUs? Já passo pra equipe confirmar o horário.', '21:12']])}${etq}`,
+      () => `<div class="n">No outro dia · Ele liga</div><div class="t" style="font-size:64px">Você está na escada. Ele continua no WhatsApp.</div>${bloqueio('14:02', 'W', '#25d366', 'WhatsApp', 'Frio Certo Climatização', 'Oi! Vimos a sua ligação. A equipe está em atendimento. Pode falar por aqui?')}<div class="p" style="margin-top:26px;font-size:38px">Na ligação, ele escolhe receber a mensagem.</div>${etq}`,
+      () => `<div class="n">17h40 · Serviço feito</div><div class="t" style="font-size:64px">Ele recebe o convite pra avaliar no Google.</div>${zap('Frio Certo Climatização', [['in', 'Oi, Marcos! O ar já está gelando bem? Se puder, conta como foi o atendimento.', '17:40']])}${estrelas}${etq}`,
+      () => `<div class="n">Um ano depois</div><div class="t" style="font-size:64px">Ele é lembrado da limpeza e marca de novo.</div>${zap('Frio Certo Climatização', [['in', 'Oi, Marcos! Já faz 1 ano do conserto do seu ar. Quer marcar a limpeza antes do calor? (Pra não receber mais avisos, responda SAIR.)', '10:15'], ['out', 'Quero! Tem na sexta?', '10:21']])}${etq}`,
+      () => `<div class="t" style="font-size:104px">E você? <em>Só fez o serviço.</em></div><div class="p">Do resto, o sistema cuidou. Quer ver como ele ficaria na sua empresa?</div><div class="btn">Link na bio: marcar conversa</div>`,
+    ],
+  },
+  {
+    slug: '27-cinco-duvidas',
+    slides: [
+      () => `<div class="t" style="font-size:112px">Vai marcar? Tire <em>5 dúvidas</em> antes.</div><div class="p">O que todo dono de empresa deveria perguntar antes de falar com a gente.</div>`,
+      () => duv(1, 'Com quem eu vou falar?', 'Com o Lucas ou o Antônio, pelo Google Meet. <b>Quem conversa é quem monta.</b>', socios),
+      () => duv(2, 'Preciso entender de tecnologia?', '<b>Não.</b> A gente monta, deixa pronto e te mostra como usar.'),
+      () => duv(3, 'Tenho que pegar tudo?', '<b>Não.</b> São 5 partes e você liga só as que quiser.', partes + etq),
+      () => duv(4, 'Quanto custa?', 'Depende das partes que você escolher. O valor a gente passa na conversa, <b>que é grátis</b>, e nada começa sem o seu ok.'),
+      () => `<div class="n">Dúvida 5</div><div class="t" style="font-size:66px">E se o sistema não souber responder?</div><div class="p">Ele passa a conversa <b>pra alguém da sua equipe.</b></div>${zap('Frio Certo Climatização', [['out', 'Vocês consertam câmara fria?', '15:20'], ['in', 'Vou confirmar com a equipe e já te respondem por aqui, tá?', '15:20']])}${etq}`,
+      () => `<div class="t" style="font-size:104px">Ficou <em>outra dúvida?</em></div><div class="p">Chama no direct. Ou marque a conversa e pergunte direto pra gente.</div><div class="btn">Link na bio: marcar conversa</div>`,
+    ],
+  },
   {
     slug: '24-cinco-lugares',
     slides: [
@@ -100,7 +132,9 @@ const CARROSSEIS = [
 const browser = await chromium.launch();
 const pg = await (await browser.newContext({ deviceScaleFactor: 1 })).newPage();
 let count = 0;
-for (const c of CARROSSEIS) {
+// Só alguns: node carrosseis-v3.mjs 26 27
+const so = process.argv.slice(2);
+for (const c of CARROSSEIS.filter((x) => !so.length || so.includes(x.slug.slice(0, 2)))) {
   const total = c.slides.length;
   for (let i = 0; i < total; i++) {
     const html = wrap(c.slides[i](), i + 1, total);

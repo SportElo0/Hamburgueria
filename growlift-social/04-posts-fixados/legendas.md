@@ -1,5 +1,7 @@
 # Posts fixados: legendas e ordem
 
+> **Fora de uso desde 24/12/2026.** Os fixados de agora estão em `09-carrosseis/fixados.md`.
+
 Três carrosséis no formato 4:5 do feed, em alta definição (2160×2700), prontos em `1-quem-somos/`, `2-portfolio/` e `3-servicos/`.
 
 ## Ordem de publicação

@@ -1,19 +1,24 @@
-# Destaques e stories novos (23/12/2026), RASCUNHO para aprovação
+# Destaques (revisão de 24/12/2026)
 
-Nicho: instalação de ar-condicionado e conserto de eletrodomésticos. Substituem os destaques antigos (restaurante, site e a versão para clínicas).
-Gerar de novo: `node growlift-social/_fonte/destaques-v5.mjs`. Sem preço, sem resultado inventado, sem plano.
+Nicho: instalação de ar-condicionado e conserto de eletrodomésticos. Gerar de novo: `node growlift-social/_fonte/destaques-v5.mjs`. Sem preço, sem resultado inventado, sem plano.
 
-| Destaque | Capa | Stories | Conteúdo |
+**O que mudou:** saíram Comece aqui, Onde perde e Teste 5 min. Repetiam o destaque Serviços e os carrosséis 24 e 25. Entraram três que mostram quem faz, o trabalho pronto e como começa.
+
+| Destaque | Capa | Stories | Para que serve |
 | --- | --- | --- | --- |
-| Comece aqui | `capas/comece-aqui.png` | 5 | Quem somos (Lucas e Antônio), "calor forte, telefone tocando", para quem é, as 5 partes do sistema, "quem responde primeiro fecha o serviço" com o botão Marcar conversa |
-| Onde perde | `capas/onde-perde.png` | 6 | Ligação perdida, mensagem das 21h, busca no Google, avaliação, cliente antigo (limpeza do ar) |
-| Teste 5 min | `capas/teste-5-min.png` | 6 | O teste de 5 minutos passo a passo |
-| Serviços | `capas/servicos.png` | 7 | As 5 partes do sistema, cada uma com uma tela diferente: site (navegador com chat), atendente de IA (conversa + pedido anotado), ligação perdida (chamada perdida vira mensagem), pedido de avaliação (mensagem + estrelas do Google), reativação de base (lista de clientes + mensagem) |
+| Quem somos | `capas/quem-somos.png` | 5 | Lucas, Antônio, quem conversa é quem monta, o que a gente não faz |
+| Serviços | `capas/servicos.png` | 7 | As 5 partes do sistema, com uma tela para cada |
+| Por dentro | `capas/por-dentro.png` | 5 | Telas reais: o site, a marcação e o sistema (com clientes de exemplo), e as ferramentas grátis |
+| Como começa | `capas/como-comeca.png` | 5 | Conversa, diagnóstico, proposta, contrato e o ok do cliente |
 
-**Visual:** pôster com letra condensada (Anton), ordem de serviço em papel térmico (Courier Prime), anotação à mão (Caveat), telas de celular e WhatsApp simuladas com a etiqueta "Exemplo ilustrativo". Fontes com licença livre (OFL). Capas: desenho à mão em traço branco sobre o azul da marca.
-**Avaliação:** o texto fala só em pedir avaliação a todo cliente atendido depois do serviço. Não filtra quem avalia.
+**Adesivos de link** (a arte deixa espaço livre embaixo da seta):
 
-**Links (adesivo de link no app, não vai desenhado na arte):**
-- Último story de Serviços e último de Comece aqui: https://calendar.app.google/4qCr5EH53uhESZPf6 ("Marcar conversa"). O destaque Contato saiu: repetia esse botão e o link da bio.
+| Story | Texto do adesivo | Link |
+| --- | --- | --- |
+| Serviços 07 | Marcar conversa | https://calendar.app.google/4qCr5EH53uhESZPf6 |
+| Por dentro 05 | Ver as ferramentas | https://growlift.com.br/ferramentas |
+| Como começa 05 | Marcar conversa | https://calendar.app.google/4qCr5EH53uhESZPf6 |
 
-**Ordem no perfil:** o Instagram põe na frente o destaque criado por último. Criem Serviços primeiro e Comece aqui por último.
+**Ordem no perfil:** o Instagram põe na frente o destaque criado por último. Criem nesta ordem: Como começa, Por dentro, Serviços, Quem somos.
+
+**Telas reais** em `_fonte/assets/telas/`. A do calendário mostra dezembro e janeiro: vale trocar de tempos em tempos.
