@@ -10,8 +10,8 @@ Material para o Instagram e o WhatsApp Business da Growlift. Segue a mesma ident
 | --- | --- |
 | `01-identidade/` | Sistema visual (`sistema-visual.png`) e guia de cores, tipografia, margens, ícones e tom de voz |
 | `02-instagram-perfil/` | Foto de perfil e textos do perfil: nome, @, bio conferida, categoria, link e contato |
-| `03-destaques/` | Capas (direção A escolhida, B de registro) e stories de Projetos (6), Serviços (6) e Contato (2), mais o modelo de Clientes **sem publicar** |
-| `04-posts-fixados/` | Três carrosséis prontos (Quem somos, Portfólio, Serviços), com legendas e ordem para fixar |
+| `03-destaques/novos/` | Os 4 destaques (Como começa, Por dentro, Serviços, Quem somos), com capas, adesivos de link e ordem |
+| `04-posts-fixados/` | Os 3 posts para fixar (5 dúvidas, A história do Marcos, 5 lugares), com legendas e ordem |
 | `05-reels/` | Os Reels prontos em vídeo (MP4 vertical, com capa), com roteiro e legenda de cada um; os narrados têm também a versão `-mudo` (sem voz, para usar com música do app), que fica só no repositório: o painel mostra a versão narrada, porque o pacote dele tem limite de tamanho na Vercel |
 | `06-whatsapp-business/` | Perfil, saudação, ausência, 8 respostas rápidas, etiquetas e guia de conversa (Chris Voss) |
 | `07-planejamento/` | Pilares, ritmo, calendário de 4 semanas e o que medir |
@@ -58,5 +58,5 @@ O Reel 8 sobe o painel (`plataforma/`) nesta máquina, com uma loja de demonstra
 Para conferir as capas no tamanho real do perfil:
 
 ```
-node growlift-social/_fonte/simular-perfil.mjs growlift-social/03-destaques/capas/direcao-A saida.png
+node growlift-social/_fonte/simular-perfil.mjs growlift-social/03-destaques/novos/capas saida.png
 ```

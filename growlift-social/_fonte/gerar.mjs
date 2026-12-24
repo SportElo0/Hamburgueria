@@ -23,7 +23,8 @@ const phone = (src, w = 520, crop = '') => `<div class="phone" style="width:${w}
 const photos = (h = 520) => `<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">${[['lucas.webp', 'Lucas'], ['antonio.webp', 'Antônio']].map(([f, n]) => `<figure><img src="${f}" style="width:100%;height:${h}px;object-fit:cover;border-radius:28px;border:1px solid rgba(255,255,255,.1)"><figcaption style="margin-top:16px;font-size:32px;font-weight:700">${n}</figcaption></figure>`).join('')}</div>`;
 
 const pieces = [];
-const add = (file, html, w, h) => pieces.push({ file, html, w, h });
+// Destaques e fixados antigos foram apagados em 24/12/2026: os de agora saem de destaques-v5.mjs e carrosseis-v3.mjs.
+const add = (file, html, w, h) => { if (!/^0[34]-/.test(file)) pieces.push({ file, html, w, h }); };
 
 // --- 02 Profile photo ---------------------------------------------------------------------
 add('02-instagram-perfil/foto-perfil.png', P.profilePhoto(), 1080, 1080);

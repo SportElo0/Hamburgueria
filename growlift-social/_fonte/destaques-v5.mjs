@@ -16,6 +16,8 @@ const { chromium } = require(path.join(execSync('npm root -g').toString().trim()
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const OUT = path.join(ROOT, '03-destaques', 'novos');
+// Pasta numerada na ordem de criar no Instagram (o último criado fica na frente).
+const pasta = (slug) => `${['como-comeca', 'por-dentro', 'servicos', 'quem-somos'].indexOf(slug) + 1}-${slug}`;
 const F = (n) => pathToFileURL(path.join(HERE, 'assets', 'fontes', n)).href;
 const BLUE = '#0865fe', INK = '#14161c', CREAM = '#f1ebdd', KRAFT = '#d9c9a8', YEL = '#ffe14d', RED = '#e5432f', HOT = '#ff5a1f';
 
@@ -150,7 +152,7 @@ const G = {
 
 const browser = await chromium.launch();
 const pg = await (await browser.newContext({ deviceScaleFactor: 1 })).newPage();
-for (const d of D.map((x) => x.slug).concat('capas', 'comece-aqui', 'onde-perde', 'teste-5-min')) await fs.rm(path.join(OUT, d), { recursive: true, force: true });
+for (const d of D.map((x) => pasta(x.slug)).concat('capas')) await fs.rm(path.join(OUT, d), { recursive: true, force: true });
 await fs.mkdir(path.join(OUT, 'capas'), { recursive: true });
 for (const d of D) {
   for (let i = 0; i < d.s.length; i++) {
@@ -162,13 +164,13 @@ for (const d of D) {
     await pg.evaluate(() => document.fonts.ready);
     const over = await pg.evaluate(() => { const s = document.querySelector('.safe'); return s.scrollHeight > s.clientHeight + 4; });
     if (over) console.warn(`${d.slug}/${i + 1}: passa da área segura`);
-    await fs.mkdir(path.join(OUT, d.slug), { recursive: true });
-    await pg.screenshot({ path: path.join(OUT, d.slug, `${String(i + 1).padStart(2, '0')}.png`) });
+    await fs.mkdir(path.join(OUT, pasta(d.slug)), { recursive: true });
+    await pg.screenshot({ path: path.join(OUT, pasta(d.slug), `${String(i + 1).padStart(2, '0')}.png`) });
   }
   const cp = path.join(HERE, 'html', 'destaques-v5', `capa-${d.slug}.html`);
   await fs.writeFile(cp, page(1080, 1920, `<div class="abs" style="inset:0;background:${BLUE}"></div><svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="-540 -960 1080 1920"><g fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-6)">${G[d.glifo]}</g></svg>`, CSS));
   await pg.goto(cp.startsWith('/') ? pathToFileURL(cp).href : cp, { waitUntil: 'networkidle' });
-  await pg.screenshot({ path: path.join(OUT, 'capas', `${d.slug}.png`) });
+  await pg.screenshot({ path: path.join(OUT, 'capas', `${pasta(d.slug)}.png`) });
 }
 await browser.close();
 console.log('ok');

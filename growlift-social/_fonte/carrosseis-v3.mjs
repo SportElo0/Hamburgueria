@@ -133,6 +133,8 @@ const browser = await chromium.launch();
 const pg = await (await browser.newContext({ deviceScaleFactor: 1 })).newPage();
 let count = 0;
 // Só alguns: node carrosseis-v3.mjs 26 27
+// Os três fixados moram em 04-posts-fixados, na ordem de publicar; o 24 também fica em 09-carrosseis, por causa da Agenda.
+const FIXADOS = { 27: '1-cinco-duvidas', 26: '2-historia-do-marcos', 24: '3-cinco-lugares' };
 const so = process.argv.slice(2);
 for (const c of CARROSSEIS.filter((x) => !so.length || so.includes(x.slug.slice(0, 2)))) {
   const total = c.slides.length;
@@ -149,9 +151,12 @@ for (const c of CARROSSEIS.filter((x) => !so.length || so.includes(x.slug.slice(
       return [...document.querySelectorAll('.mid > *')].filter((el) => el.getBoundingClientRect().bottom > w.bottom + 2 || el.scrollHeight > el.clientHeight + 2 && el.classList.contains('wa')).length + (document.querySelector('.wrap').scrollHeight > document.querySelector('.wrap').clientHeight + 2 ? 1 : 0);
     });
     if (over) console.warn(`${c.slug}/${i + 1}: conteúdo passando da área segura`);
-    const out = path.join(ROOT, '09-carrosseis', c.slug, `${String(i + 1).padStart(2, '0')}.png`);
-    await fs.mkdir(path.dirname(out), { recursive: true });
-    await pg.screenshot({ path: out });
+    const n = c.slug.slice(0, 2), nome = `${String(i + 1).padStart(2, '0')}.png`;
+    const saidas = [n !== '26' && n !== '27' && ['09-carrosseis', c.slug], FIXADOS[n] && ['04-posts-fixados', FIXADOS[n]]].filter(Boolean);
+    for (const s of saidas) {
+      await fs.mkdir(path.join(ROOT, ...s), { recursive: true });
+      await pg.screenshot({ path: path.join(ROOT, ...s, nome) });
+    }
     count++;
   }
 }
