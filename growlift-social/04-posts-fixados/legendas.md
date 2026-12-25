@@ -41,7 +41,7 @@ Quer ver como ficaria na sua empresa? Marque uma conversa pelo link da bio.
 
 ## 3 · 5 lugares onde você perde serviço
 
-`3-cinco-lugares/` (7 imagens). Também está na Agenda para 26/12: se postarem antes à mão, não aprovem lá, para não sair duas vezes.
+`3-cinco-lugares/` (7 imagens). Postado à mão em 24/12/2026 e tirado da Agenda.
 
 ```
 No calor, o cliente que está sem ar não espera. Ele chama quem responde primeiro. E responder primeiro não é só atender o telefone.

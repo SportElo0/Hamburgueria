@@ -2,24 +2,6 @@
  "sobre": "Posts preparados para a agenda do painel (Conteúdos > Agenda). Só vão ao ar depois de aprovados lá. Horários de São Paulo. | 22/12/2026: agenda reiniciada para o foco em empresas de serviço (posts antigos em agenda-arquivo-restaurante.json).",
  "itens": [
   {
-   "id": "2026-12-26-carrossel-5-lugares",
-   "titulo": "Carrossel · 5 lugares onde você perde serviço sem ver",
-   "tipo": "carrossel",
-   "arquivos": [
-    "09-carrosseis/24-cinco-lugares/01.png",
-    "09-carrosseis/24-cinco-lugares/02.png",
-    "09-carrosseis/24-cinco-lugares/03.png",
-    "09-carrosseis/24-cinco-lugares/04.png",
-    "09-carrosseis/24-cinco-lugares/05.png",
-    "09-carrosseis/24-cinco-lugares/06.png",
-    "09-carrosseis/24-cinco-lugares/07.png"
-   ],
-   "capa": "09-carrosseis/24-cinco-lugares/01.png",
-   "legenda": "No calor, o cliente que está sem ar não espera. Ele chama quem responde primeiro. E responder primeiro não é só atender o telefone.\n\nEstes são 5 pontos onde quem instala ar-condicionado e conserta eletrodoméstico perde serviço sem perceber:\n1. A ligação que ninguém atendeu\n2. A mensagem das 21h\n3. A busca no Google\n4. A avaliação que ninguém pediu\n5. O cliente antigo parado\n\nQual deles acontece com você? Conta nos comentários.\n\nQuer conversar sobre como resolver isso? Marque pelo link da bio.\n\n(As telas dos slides são exemplos ilustrativos.)\n\n#arcondicionado #instalacaodearcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado",
-   "quando": "2026-12-26T12:00:00-03:00",
-   "ia": false
-  },
-  {
    "id": "2026-12-28-carrossel-teste-5-min",
    "titulo": "Carrossel · Teste de 5 minutos: peça orçamento pra sua própria empresa",
    "tipo": "carrossel",
