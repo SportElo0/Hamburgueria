@@ -1,6 +1,6 @@
 # Site da Growlift (no ar em growlift.com.br desde 24/12/2026)
 
-O desenho aprovado tela por tela em 23/12/2026: “Fechado, mas atendendo.”, a peça azul que desce pelas cinco funções, a chave com o formulário e o calendário, Quem somos, Dúvidas e rodapé. Esta pasta é a fonte; a pasta `growlift/` é a cópia pronta que vai para o ar. Mudança nova só entra depois do ok deles.
+O desenho aprovado tela por tela em 23/12/2026: “Do primeiro oi ao cliente de volta.” (trocou “Fechado, mas atendendo.” em 24/12/2026, a pedido deles), a peça azul que desce pelas cinco funções, a chave com o formulário e o calendário, Quem somos, Dúvidas e rodapé. Esta pasta é a fonte; a pasta `growlift/` é a cópia pronta que vai para o ar. Mudança nova só entra depois do ok deles.
 
 - `pagina.html`: textos e visual. `logica.js`: movimento, formulário, marcação da conversa, chat e aviso de cookies. `img/`: imagens da página.
 - `publico/`: o que vai junto sem mudar (privacidade, termos, fonte Onest com a licença, imagem do link, `vercel.json` com a proteção e os redirecionamentos, `whatsapp.html` para links antigos).

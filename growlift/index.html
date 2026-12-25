@@ -11,12 +11,12 @@
 <meta property="og:site_name" content="Growlift">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://growlift.com.br/">
-<meta property="og:title" content="Growlift · Fechado, mas atendendo">
-<meta property="og:description" content="A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde. Marque uma conversa grátis.">
+<meta property="og:title" content="Growlift · Do primeiro oi ao cliente de volta">
+<meta property="og:description" content="A Growlift monta o sistema que ajuda o cliente a te achar no Google, responde no WhatsApp, pede avaliação e chama de volta quem já comprou. Marque uma conversa grátis.">
 <meta property="og:image" content="https://growlift.com.br/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Growlift: fechado, mas atendendo.">
+<meta property="og:image:alt" content="Growlift: do primeiro oi ao cliente de volta.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f1f2f5">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -46,11 +46,11 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
 .menu { display: flex; gap: 36px; }
 .menu a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; text-decoration: none; }
 .texto { position: absolute; left: var(--lado); top: 0; bottom: calc(var(--h) * .04); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; width: min(560px, 44cqw); }
-.titulo { margin: 0; font-size: clamp(44px, 5.4cqw, 92px); line-height: 1.04; font-weight: 600; letter-spacing: -.045em; white-space: nowrap; }
+.titulo { margin: 0; font-size: clamp(42px, calc(6.6cqw - 24px), 92px); line-height: 1.04; font-weight: 600; letter-spacing: -.045em; white-space: nowrap; }
 .titulo span { display: block; position: relative; }
-.fechado { color: #7d869a; font-weight: 500; }
+.claro { color: #7d869a; font-weight: 500; }
 .botao, .frase { position: relative; z-index: 2; }
-.frase { margin: 28px 0 0; max-width: 25em; font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: balance; }
+.frase { margin: 28px 0 0; max-width: min(25em, 36cqw); font-size: clamp(17px, 1.3cqw, 20px); line-height: 1.5; color: var(--cinza); text-wrap: balance; }
 .botao { margin-top: 36px; display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: 28px; background: var(--tinta); color: #fff; font-size: 16px; font-weight: 500; text-decoration: none; transition: background-color .25s, transform .25s; }
 .botao:hover { background: var(--azul); color: #fff; } .botao:active { transform: scale(.98); }
 .folha a:focus-visible, .folha button:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-radius: 28px; }
@@ -98,8 +98,8 @@ a { color: #0b1020; } a:hover { color: #0865fe; }
   .folha { --lado: 24px; --anel: max(540px, 142cqw); --cx: 50%; --topo: max(384px, calc(var(--h) * .49)); --foco: 0deg; }
   .barra { padding-top: 14px; } .menu { gap: 20px; } .menu .so-grande { display: none; }
   .texto { top: 84px; bottom: auto; width: auto; right: var(--lado); }
-  .titulo { font-size: clamp(36px, 12.2cqw, 72px); }
-  .frase { margin-top: 16px; font-size: 17px; line-height: 1.45; }
+  .titulo { font-size: clamp(30px, 10.5cqw, 68px); }
+  .frase { max-width: 25em; margin-top: 16px; font-size: 17px; line-height: 1.45; }
   .botao { margin-top: 22px; min-height: 52px; }
   .dentro { inset: 13.6% 21.5% auto; margin-top: max(0px, calc(var(--h) * .1 - 66px)); }
   .hora { margin-bottom: 8px; font-size: clamp(50px, calc(var(--h) * .084), 76px); }
@@ -300,8 +300,8 @@ body:has(#growlift-chat-quadro[data-aberto="1"]) .duvidas > button { visibility:
   </header>
 
   <div class="texto" id="conteudo" tabindex="-1">
-    <h1 class="titulo" id="t-inicio"><span class="fechado">Fechado,</span> <span>mas atendendo.</span></h1>
-    <p class="frase entra">A Growlift cuida do seu WhatsApp quando a sua empresa fecha. O cliente chama, a atendente de IA responde.</p>
+    <h1 class="titulo" id="t-inicio"><span class="claro">Do primeiro oi</span> <span>ao cliente de volta.</span></h1>
+    <p class="frase entra">A Growlift monta o sistema que ajuda o cliente a te achar no Google, responde no WhatsApp, pede avaliação e chama de volta quem já comprou.</p>
     <a class="botao entra" href="#contato">Diagnóstico gratuito</a>
   </div>
 
