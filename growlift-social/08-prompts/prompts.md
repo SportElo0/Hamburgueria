@@ -119,3 +119,11 @@ Modelo `nano_banana_3`, 4:5, 2k, 0,75 crédito cada. Ninguém nas fotos é real.
 ```
 Cinematic documentary photograph, night in a Brazilian neighborhood street. An air conditioning technician, Brazilian man around 38, plain navy work shirt with no logo, sits on the open rear of his white work van, tools and a copper pipe coil behind him, looking down at his smartphone, face lit by the phone glow. Warm streetlight, deep blue shadows. He occupies the lower right part of the frame; the upper 45 percent is dark empty space. 35mm lens, natural skin texture, slight film grain, realistic. No text, no logos, no brand marks, no license plate.
 ```
+
+## Reel 36 "Guerra do 17" (26/12/2026)
+
+Higgsfield, vídeo `magi_2`, 1080p, 9:16, com som, 2,5 créditos por segundo (abertura de 7 s, briga de 9 s, ar quebrando de 8 s). Imagens de apoio a 0,75 crédito cada (casal, controle na mão dele e dela, celular com tela verde). Ninguém é real. Os vídeos originais estão em `_fonte/reels/reel36/`. O que manteve o casal igual em todas as cenas: usar a primeira imagem como referência e repetir a mesma descrição de roupa e de sala em cada pedido.
+
+```
+Comedy film scene, locked camera, realistic acting, calm timing. The couple sits on the feather covered floor looking up in shock at the broken air conditioner above the sofa, which sputters, lets out a small puff of smoke and goes completely dead and silent. A beat of silence. They slowly lower their eyes, look at each other, hold it for a moment, then both burst into genuine warm laughter, leaning on each other. Still laughing, the man drops the remote, picks up the smartphone from the floor beside him and starts typing with his thumb while the woman leans in to look at the screen. Nobody speaks. No music, no text on screen.
+```

@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
+const box=(top,s)=>`<style>body{margin:0;background:transparent;font-family:Inter;font-weight:800}div{position:absolute;left:0;right:0;top:${top}px;text-align:center;font-size:${s}px;line-height:1.5}span{background:#fff;color:#0b0d10;padding:.12em .42em .16em;border-radius:.28em;-webkit-box-decoration-break:clone;letter-spacing:-.02em}</style><div><span>Ele quer 17. Ela quer 23.</span><br><span>Olha no que deu 😂</span></div>`;
+for(const [n,t,s] of [['gancho',112,60],['gcapa',1330,76]]){await p.setContent(box(t,s));await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:n+'.png',omitBackground:true})}await b.close()})()
