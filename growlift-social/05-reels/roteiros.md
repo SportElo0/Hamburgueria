@@ -712,7 +712,7 @@ Reel "Skill da Semana, episódio 3": a pergunta "Pergunta pro ChatGPT quem é o 
 ```
 
 ## 36. Guerra do 17
-- **Formato:** ceninha de humor sem fala. Em cima, até a briga começar (12,7 s) e também na capa: "Ele quer 17. Ela quer 23. Olha no que deu 😂". Um casal briga pelo controle do ar (ele no 17, ela no 23), o ar quebra de tanto apertarem, os dois riem e pedem conserto pelo celular. A empresa responde na hora, às 21h47.
+- **Formato:** ceninha de humor sem fala. Em cima, só nos primeiros 5 segundos, e também na capa: "Todo casal já teve essa briga." (escolha dos sócios: letra branca, sem caixa e sem emoji). Um casal briga pelo controle do ar (ele no 17, ela no 23), o ar quebra de tanto apertarem, os dois riem e pedem conserto pelo celular. A empresa responde na hora, às 21h47.
 - **Como foi feito:** as três cenas do casal são vídeo gerado com IA (Higgsfield, `magi_2`); o zoom no controle, a conversa no celular e o final são código (`_fonte/reels/novos/reel36.mjs`), e a montagem com os sons é `_fonte/reels/reel36/monta.py`. Ninguém no vídeo é real, e a empresa é fictícia (selo "Exemplo ilustrativo").
 - **Ao postar:** marcar como feito com IA e escolher uma música em alta no Instagram, em volume baixo.
 

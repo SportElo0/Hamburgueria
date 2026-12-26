@@ -1,3 +1,5 @@
-const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
-const box=(top,s)=>`<style>body{margin:0;background:transparent;font-family:Inter;font-weight:800}div{position:absolute;left:0;right:0;top:${top}px;text-align:center;font-size:${s}px;line-height:1.5}span{background:#fff;color:#0b0d10;padding:.12em .42em .16em;border-radius:.28em;-webkit-box-decoration-break:clone;letter-spacing:-.02em}</style><div><span>Ele quer 17. Ela quer 23.</span><br><span>Olha no que deu 😂</span></div>`;
-for(const [n,t,s] of [['gancho',112,60],['gcapa',1330,76]]){await p.setContent(box(t,s));await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:n+'.png',omitBackground:true})}await b.close()})()
+// Frase do começo (gancho.png) e da capa (gcapa.png): node txt.cjs <hanken.woff2>
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
+const f=fs.readFileSync(process.argv[2]).toString('base64');
+const h=(top,s)=>`<style>@font-face{font-family:HG;src:url(data:font/woff2;base64,${f});font-weight:100 900}body{margin:0;background:transparent}div{position:absolute;left:0;right:0;top:${top}px;text-align:center;color:#fff;font:700 ${s}px/1.16 HG;letter-spacing:-.015em;text-shadow:0 2px 20px rgba(0,0,0,.35)}</style><div>Todo casal já teve<br>essa briga.</div>`;
+for(const [n,t,s] of [['gancho',118,78],['gcapa',1370,104]]){await p.setContent(h(t,s));await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:n+'.png',omitBackground:true})}await b.close()})()

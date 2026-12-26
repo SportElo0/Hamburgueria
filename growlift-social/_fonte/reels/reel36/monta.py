@@ -14,8 +14,8 @@ for i,(a,x,y,v,c) in enumerate(S):
     inp+=['-i',a]; d=round((y-x)/v*30)/30; T.append((t,d)); t+=d
     f.append(f"[{i}:v]trim={x}:{y},setpts=(PTS-STARTPTS)/{v}{c},setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=1,trim=0:{d:.4f},setpts=PTS-STARTPTS[v{i}]")
 n=len(S); f.append(''.join(f'[v{i}]' for i in range(n))+f'concat=n={n}:v=1:a=0[vv]')
-# Frase do começo, em cima, até a briga começar.
-f.append(f"[vv][{n+1}:v]overlay=0:0:enable='lt(t,{T[11][0]:.3f})',format=yuv420p[v]")
+# Frase do começo, em cima, só nos primeiros 5 segundos (sai na troca de cena).
+f.append(f"[vv][{n+1}:v]overlay=0:0:enable='lt(t,{T[3][0]-.01:.3f})',format=yuv420p[v]")
 # Efeitos feitos aqui: bipes do controle, ar morrendo, toque das mensagens.
 SR=48000;N=int(t*SR);b=[0.0]*N
 def tom(s,fr,d,v,f2=None,k=5):
