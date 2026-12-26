@@ -111,3 +111,11 @@ Editorial surf action photograph, vertical 2:3. Turquoise-blue ocean on a sunny 
 ## Reel 23, narração (14/11/2026)
 - Higgsfield, modelo `elevenlabs_v4` (agora com o campo `dialogue`), voz preset "Andre" (`f1e8226e-2248-4d5f-b43c-0a79e9949dbf`), stability 0,35, similarity 0,8. Custo conferido antes: 2,53 créditos (aprovado pelo Antônio). Texto em `05-reels/roteiros.md` e `_fonte/reels/novos/falas.json`.
 - Vídeo feito em código (`_fonte/reels/novos/reel23.mjs`), sem imagem ou vídeo gerado no Higgsfield.
+
+## Fotos do carrossel "Teste de 5 minutos" (26/12/2026)
+
+Modelo `nano_banana_3`, 4:5, 2k, 0,75 crédito cada. Ninguém nas fotos é real. Ficam em `_fonte/assets/fotos/25-teste/`; o texto entra por cima em código (`_fonte/carrossel-25.mjs`). Base para repetir o estilo, trocando a cena:
+
+```
+Cinematic documentary photograph, night in a Brazilian neighborhood street. An air conditioning technician, Brazilian man around 38, plain navy work shirt with no logo, sits on the open rear of his white work van, tools and a copper pipe coil behind him, looking down at his smartphone, face lit by the phone glow. Warm streetlight, deep blue shadows. He occupies the lower right part of the frame; the upper 45 percent is dark empty space. 35mm lens, natural skin texture, slight film grain, realistic. No text, no logos, no brand marks, no license plate.
+```

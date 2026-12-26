@@ -115,18 +115,7 @@ const CARROSSEIS = [
       () => `<div class="t" style="font-size:88px">Qual desses acontece na <em>sua</em> empresa?</div><div class="p">Conta nos comentários. E manda pra um colega que instala ar ou conserta eletrodoméstico.</div><div class="btn">Link na bio: marcar conversa</div>`,
     ],
   },
-  {
-    slug: '25-teste-5-minutos',
-    slides: [
-      () => `<div class="t" style="font-size:90px">Teste de 5 minutos: peça um orçamento <em>pra sua própria empresa.</em></div><div class="p">De graça, no seu celular, hoje à noite.</div>`,
-      () => `<div class="n">1. Use outro número</div><div class="t" style="font-size:64px">Depois das 19h, mande uma mensagem de um número que não é seu.</div>${zap('Sua empresa', [['out', 'Oi, quanto custa instalar um split?', '19:48']])}${etq}`,
-      () => `<div class="n">2. Anote a hora</div><div class="t" style="font-size:64px">Quando mandou. Quando chegou a primeira resposta.</div><div class="nt"><h4>Teste</h4><div class="l"><i>•</i><span>Mandei às <u>19:48</u></span></div><div class="l"><i>•</i><span>Primeira resposta às <u>__:__</u></span></div><div class="l"><i>•</i><span>Se ninguém respondeu até de manhã, anota também.</span></div></div>${etq}`,
-      () => `<div class="n">3. Pesquise sua empresa no Google</div><div class="t">No celular, como cliente novo.</div><div class="p">Tem site? Tem avaliações? O telefone e o horário estão certos?</div>`,
-      () => `<div class="n">4. Ligue com todo mundo ocupado</div><div class="t">O cliente recebe alguma resposta quando ninguém atende?</div><div class="p">Se a ligação cai no vazio, <b>ele liga pro próximo.</b></div>`,
-      () => `<div class="n">5. Leia as anotações</div><div class="t">Se você fosse o cliente com pressa, teria esperado?</div><div class="p">Esses são os buracos por onde o cliente sai sem você ver.</div>`,
-      () => `<div class="t" style="font-size:84px">Quer fechar esses buracos?</div><div class="p">A Growlift cria um site inteligente que atende o seu cliente no WhatsApp. Salva este post pra fazer o teste.</div><div class="btn">Link na bio: marcar conversa</div>`,
-    ],
-  },
+  // O 25 (Teste de 5 minutos) agora é com foto e tem gerador próprio: carrossel-25.mjs.
 ];
 
 const browser = await chromium.launch();

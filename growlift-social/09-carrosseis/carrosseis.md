@@ -2,7 +2,7 @@
 
 Os carrosséis de novembro sobre restaurante, clínica e marmita foram apagados em 24/12/2026, a pedido dos sócios: a Growlift agora fala com quem instala ar-condicionado e conserta eletrodoméstico. Os três fixados estão em `04-posts-fixados/`.
 
-Gerar de novo: `node growlift-social/_fonte/carrosseis-v3.mjs 24 25` ou `node growlift-social/_fonte/carrosseis-v2.mjs 21 23`.
+Gerar de novo: `node growlift-social/_fonte/carrosseis-v3.mjs 24`, `node growlift-social/_fonte/carrossel-25.mjs` (com fotos) ou `node growlift-social/_fonte/carrosseis-v2.mjs 21 23`.
 
 ## Sugestão: junto com o Reel 23 · A ligação que você não conseguiu atender
 
