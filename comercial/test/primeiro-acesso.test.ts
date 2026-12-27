@@ -2,7 +2,9 @@ import { afterAll, describe, expect, it } from 'vitest';
 import { contextoDe } from '@/server/contexto';
 import { fecharPool, um } from '@/server/db';
 import { empresaPorId } from '@/server/empresas';
-import { CAMPOS_GROWLIFT, CHAVE_SITE_GROWLIFT, CONHECIMENTO_GROWLIFT, RASCUNHO_1_GROWLIFT, atualizarGrowlift, prepararPrimeiroAcesso } from '@/server/primeiro-acesso';
+import { CONHECIMENTO_GROWLIFT } from '@/server/conhecimento-growlift';
+import { RASCUNHO_1_GROWLIFT, TEXTOS_ANTIGOS_GROWLIFT } from '@/server/conhecimento-growlift-antigo';
+import { CAMPOS_GROWLIFT, CHAVE_SITE_GROWLIFT, atualizarGrowlift, prepararPrimeiroAcesso } from '@/server/primeiro-acesso';
 import { empresaPorChave } from '@/server/empresas';
 import { q } from '@/server/db';
 import { receberPedido } from '@/server/pedidos';
@@ -59,7 +61,7 @@ describe('primeiro acesso a um banco de produção novo', () => {
     const k = (await um<{ dados: unknown }>('select dados from conhecimento where empresa_id = $1 and versao = 2', [e.empresa.id]))!.dados;
     expect(Conhecimento.parse(k).faq.length).toBe(CONHECIMENTO_GROWLIFT.faq.length);
     expect(Conhecimento.safeParse(CONHECIMENTO_GROWLIFT).success).toBe(true);
-    expect(JSON.stringify(CONHECIMENTO_GROWLIFT)).not.toMatch(/R\$/); // no price until it is on the site
+    expect(JSON.stringify(CONHECIMENTO_GROWLIFT)).not.toMatch(/R\$|dias úteis|cardápio|3 perguntas/); // no price, and nothing the site no longer says
 
     // What growlift.com.br sends when someone asks for the diagnostic: a request with an alert for the team, no WhatsApp.
     const pedido = {
@@ -111,5 +113,25 @@ describe('primeiro acesso a um banco de produção novo', () => {
     }
     expect((await um<{ n: number }>('select count(*)::int as n from conhecimento where empresa_id = $1', [e.empresa.id]))!.n).toBe(3);
     await q(`${aposentar} where id = $1`, [e.empresa.id]);
+  });
+
+  it('troca sozinho um texto antigo que ninguém mexeu e não toca no que a equipe escreveu', async () => {
+    const e = await novaEmpresa('Growlift Textos');
+    await q(`update empresas set slug = 'x-' || id, chave_publica = 'pk_' || replace(id::text, '-', '') where slug = 'growlift'`);
+    await q(`update empresas set slug = 'growlift' where id = $1`, [e.empresa.id]);
+    const ultimo = async () => (await um<{ versao: number; dados: unknown }>('select versao, dados from conhecimento where empresa_id = $1 order by versao desc limit 1', [e.empresa.id]))!;
+    for (const antigo of TEXTOS_ANTIGOS_GROWLIFT) {
+      expect(Conhecimento.parse(antigo)).toEqual(antigo); // saving it in the panel without changes keeps it recognizable
+      await q('delete from conhecimento where empresa_id = $1', [e.empresa.id]);
+      await q('insert into conhecimento (empresa_id, versao, dados) values ($1, 2, $2)', [e.empresa.id, JSON.stringify(antigo)]);
+      expect(await atualizarGrowlift()).toMatch(/conhecimento versão 3/);
+      expect(await ultimo()).toEqual({ versao: 3, dados: CONHECIMENTO_GROWLIFT });
+      expect(await atualizarGrowlift()).toBe('growlift: nada a atualizar');
+    }
+    const daEquipe = { ...TEXTOS_ANTIGOS_GROWLIFT[1], horarios: 'Seg a sex, 9h às 18h' };
+    await q('insert into conhecimento (empresa_id, versao, dados) values ($1, 4, $2)', [e.empresa.id, JSON.stringify(daEquipe)]);
+    expect(await atualizarGrowlift()).toBe('growlift: nada a atualizar');
+    expect(await ultimo()).toEqual({ versao: 4, dados: daEquipe });
+    await q(`update empresas set slug = 'x-' || id, chave_publica = 'pk_' || replace(id::text, '-', '') where id = $1`, [e.empresa.id]);
   });
 });
