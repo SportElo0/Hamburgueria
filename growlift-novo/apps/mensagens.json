@@ -1,0 +1,25 @@
+{
+ "campos": {
+  "empresa": ["Nome da empresa", "Ex.: Clima Exemplo", "nome da empresa"],
+  "voce": ["Seu nome", "Ex.: Carlos", "seu nome"],
+  "cliente": ["Nome do cliente", "Ex.: Maria", "nome do cliente"],
+  "hora": ["Hora em que você volta a responder", "Ex.: 8h", "hora"],
+  "dia": ["Dia da visita", "Ex.: terça, dia 14", "dia"],
+  "periodo": ["Período da visita", "Ex.: 9h e 11h", "hora e hora"],
+  "endereco": ["Endereço da visita", "Ex.: Rua Exemplo, 10", "endereço"],
+  "minutos": ["Minutos até chegar", "Ex.: 20", "minutos"],
+  "mes": ["Mês do último serviço", "Ex.: março", "mês"],
+  "link": ["Link de avaliação do Google", "Ex.: https://g.page/r/...", "link de avaliação"]
+ },
+ "situacoes": [
+  {"id": "ausencia", "nome": "Fora do horário", "texto": "Oi! Aqui é da {empresa}. A gente responde a partir das {hora}. Para adiantar, me manda o modelo do aparelho, o que está acontecendo e o seu bairro. Assim já volto com o horário da visita.", "dica": "Só escreva uma hora que você cumpre."},
+  {"id": "ligacao", "nome": "Perdi a ligação", "texto": "Oi! Aqui é {voce}, da {empresa}. Vi que você ligou e eu estava em um serviço. Em que posso ajudar?", "dica": "Mande uma só. Se a pessoa não responder, não insista."},
+  {"id": "marcada", "nome": "Visita marcada", "texto": "Marcado: {dia}, entre {periodo}, em {endereco}. Precisa ter um adulto em casa. Se mudar, me avisa até a véspera que a gente troca sem problema.", "dica": "Prometa um período, não uma hora exata."},
+  {"id": "vespera", "nome": "Véspera da visita", "texto": "Oi, {cliente}! Amanhã, entre {periodo}, a gente passa aí para ver o aparelho. Está confirmado? Se não puder, me fala agora que eu encaixo em outro dia.", "dica": "Se não vier resposta até o fim do dia, ligue."},
+  {"id": "caminho", "nome": "A caminho", "texto": "{cliente}, estou saindo para aí. Chego em uns {minutos} minutos.", "dica": "Mande parado, antes de sair com o carro."},
+  {"id": "orcamento", "nome": "Orçamento sem resposta", "texto": "Oi, {cliente}! Aqui é da {empresa}. Conseguiu ver o orçamento? Ficou alguma dúvida no que está incluído?", "dica": "Pergunte sobre a dúvida, não sobre a decisão."},
+  {"id": "avaliacao", "nome": "Pedir avaliação", "texto": "Oi, {cliente}! A {empresa} agradece a confiança. Se puder contar como foi o atendimento, leva um minuto: {link}", "dica": "Peça a todos os clientes que aceitaram receber mensagens, sem oferecer nada em troca."},
+  {"id": "limpeza", "nome": "Época da limpeza", "texto": "Oi, {cliente}! Aqui é da {empresa}. A última limpeza do seu ar foi em {mes}. Quer que eu veja um horário para a próxima? Se não quiser mais receber esses avisos, responda SAIR.", "dica": "Só para quem aceitou receber mensagens da sua empresa."},
+  {"id": "antigo", "nome": "Cliente antigo", "texto": "Oi, {cliente}! Aqui é {voce}, da {empresa}. A gente fez um serviço aí em {mes}. Está tudo certo com o aparelho? Se preferir não receber mais mensagens, responda SAIR.", "dica": "Só para quem aceitou receber mensagens da sua empresa."}
+ ]
+}
