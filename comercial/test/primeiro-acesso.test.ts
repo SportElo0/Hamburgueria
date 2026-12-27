@@ -103,7 +103,7 @@ describe('primeiro acesso a um banco de produção novo', () => {
     // The team edits the knowledge and shortens the retention; the next builds keep it.
     await q('insert into conhecimento (empresa_id, versao, dados) values ($1, 3, $2)', [e.empresa.id, JSON.stringify({ ...CONHECIMENTO_GROWLIFT, horarios: 'Seg a sex, 9h às 18h' })]);
     await q(`update empresas set config = jsonb_set(config, '{dados,guarda_meses}', '6') where id = $1`, [e.empresa.id]);
-    expect(await atualizarGrowlift()).toBe('growlift: nada a atualizar');
+    expect(await atualizarGrowlift()).toMatch(/^growlift: nada a atualizar; conhecimento versão 3 é da equipe e ficou como está/);
     expect((await empresaPorId(e.empresa.id))!.config.dados.guarda_meses).toBe(6);
     // Longer than the site's policy promises (or never deleting) goes back to 12 months.
     for (const meses of [24, 0]) {
@@ -120,8 +120,10 @@ describe('primeiro acesso a um banco de produção novo', () => {
     await q(`update empresas set slug = 'x-' || id, chave_publica = 'pk_' || replace(id::text, '-', '') where slug = 'growlift'`);
     await q(`update empresas set slug = 'growlift' where id = $1`, [e.empresa.id]);
     const ultimo = async () => (await um<{ versao: number; dados: unknown }>('select versao, dados from conhecimento where empresa_id = $1 order by versao desc limit 1', [e.empresa.id]))!;
-    for (const antigo of TEXTOS_ANTIGOS_GROWLIFT) {
-      expect(Conhecimento.parse(antigo)).toEqual(antigo); // saving it in the panel without changes keeps it recognizable
+    // Saved in the panel without changes: the browser sends the line breaks as \r\n.
+    const salvoNoPainel = { ...TEXTOS_ANTIGOS_GROWLIFT[1], servicos: TEXTOS_ANTIGOS_GROWLIFT[1].servicos.replaceAll('\n', '\r\n') };
+    expect(salvoNoPainel).not.toEqual(TEXTOS_ANTIGOS_GROWLIFT[1]);
+    for (const antigo of [...TEXTOS_ANTIGOS_GROWLIFT, salvoNoPainel]) {
       await q('delete from conhecimento where empresa_id = $1', [e.empresa.id]);
       await q('insert into conhecimento (empresa_id, versao, dados) values ($1, 2, $2)', [e.empresa.id, JSON.stringify(antigo)]);
       expect(await atualizarGrowlift()).toMatch(/conhecimento versão 3/);
@@ -130,7 +132,7 @@ describe('primeiro acesso a um banco de produção novo', () => {
     }
     const daEquipe = { ...TEXTOS_ANTIGOS_GROWLIFT[1], horarios: 'Seg a sex, 9h às 18h' };
     await q('insert into conhecimento (empresa_id, versao, dados) values ($1, 4, $2)', [e.empresa.id, JSON.stringify(daEquipe)]);
-    expect(await atualizarGrowlift()).toBe('growlift: nada a atualizar');
+    expect(await atualizarGrowlift()).toMatch(/^growlift: nada a atualizar; conhecimento versão 4 é da equipe .*do de novembro em: horarios\)$/);
     expect(await ultimo()).toEqual({ versao: 4, dados: daEquipe });
     await q(`update empresas set slug = 'x-' || id, chave_publica = 'pk_' || replace(id::text, '-', '') where id = $1`, [e.empresa.id]);
   });

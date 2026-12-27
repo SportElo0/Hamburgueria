@@ -1,7 +1,7 @@
 import { criarUsuario } from './auth';
 import { CONHECIMENTO_GROWLIFT } from './conhecimento-growlift';
-import { TEXTOS_ANTIGOS_GROWLIFT } from './conhecimento-growlift-antigo';
-import { type Campo, SEGMENTOS, lerConfig } from './config';
+import { NOVEMBRO_GROWLIFT, TEXTOS_ANTIGOS_GROWLIFT } from './conhecimento-growlift-antigo';
+import { type Campo, Conhecimento, SEGMENTOS, lerConfig } from './config';
 import { q, tx, um } from './db';
 import { criarEmpresa, empresaPorId, salvarConfig } from './empresas';
 
@@ -60,6 +60,14 @@ const SITE_GROWLIFT = {
   link_privacidade: 'https://growlift.com.br/privacidade.html',
 };
 
+/** The fields in which a saved knowledge differs from `texto`. Saving it in the panel turns every \n into \r\n. */
+function camposMudados(salvo: unknown, texto: Conhecimento): string[] {
+  const r = Conhecimento.safeParse(salvo);
+  if (!r.success) return ['formato'];
+  const igual = (v: unknown) => JSON.stringify(v).replaceAll('\\r\\n', '\\n');
+  return (Object.keys(texto) as (keyof Conhecimento)[]).filter((k) => igual(r.data[k]) !== igual(texto[k]));
+}
+
 /**
  * Keeps the Growlift company ready for growlift.com.br, at every build. The public key must always match the site.
  * So must the data retention: at most the 12 months its privacy policy promises. The rest is applied once, while the
@@ -78,13 +86,10 @@ export async function atualizarGrowlift(): Promise<string> {
       feito.push('chave do site');
     }
     const c = lerConfig(e.config);
-    const ultima = await um<{ versao: number; antigo: boolean }>(
-      'select versao, dados = any($2::jsonb[]) as antigo from conhecimento where empresa_id = $1 order by versao desc limit 1',
-      [e.id, TEXTOS_ANTIGOS_GROWLIFT.map((t) => JSON.stringify(t))],
-      db,
-    );
+    const ultima = await um<{ versao: number; dados: unknown }>('select versao, dados from conhecimento where empresa_id = $1 order by versao desc limit 1', [e.id], db);
+    const antigo = !!ultima && TEXTOS_ANTIGOS_GROWLIFT.some((t) => camposMudados(ultima.dados, t).length === 0);
     const camposPadrao = JSON.stringify(c.campos) === JSON.stringify(SEGMENTOS['servicos-gerais'].campos);
-    if (camposPadrao || ultima?.antigo) {
+    if (camposPadrao || antigo) {
       if (camposPadrao) c.campos = CAMPOS_GROWLIFT;
       for (const [k, v] of Object.entries(SITE_GROWLIFT) as [keyof typeof SITE_GROWLIFT, string][]) if (!c.site[k]) c.site[k] = v;
       await q('update empresas set config = $2 where id = $1', [e.id, JSON.stringify(c)], db);
@@ -95,10 +100,13 @@ export async function atualizarGrowlift(): Promise<string> {
       await q(`update empresas set config = jsonb_set(config, '{dados,guarda_meses}', '12') where id = $1`, [e.id], db);
       feito.push('guarda de 12 meses (política do site)');
     }
-    if (ultima?.antigo) {
+    if (ultima && antigo) {
       await q('insert into conhecimento (empresa_id, versao, dados) values ($1, $2, $3)', [e.id, ultima.versao + 1, JSON.stringify(CONHECIMENTO_GROWLIFT)], db);
       feito.push(`conhecimento versão ${ultima.versao + 1}`);
     }
-    return feito.length ? `growlift: atualizado (${feito.join(', ')})` : 'growlift: nada a atualizar';
+    // The team's own text stays. The log says so, with the fields and never the content.
+    const daEquipe = ultima && !antigo ? camposMudados(ultima.dados, CONHECIMENTO_GROWLIFT) : [];
+    const aviso = daEquipe.length ? `; conhecimento versão ${ultima!.versao} é da equipe e ficou como está (diferente do texto novo em: ${daEquipe.join(', ')}; do de novembro em: ${camposMudados(ultima!.dados, NOVEMBRO_GROWLIFT).join(', ')})` : '';
+    return (feito.length ? `growlift: atualizado (${feito.join(', ')})` : 'growlift: nada a atualizar') + aviso;
   });
 }
