@@ -5,6 +5,7 @@ import { empresaPorId, membroAtivo, type Empresa } from './empresas';
 import { ErroDeUso, NaoAutorizado, NaoEncontrado } from './erros';
 import { agendar, cancelarPendentes } from './fila';
 import { ETAPAS_MOVIVEIS, dispararFluxos } from './fluxos';
+import { apagarEventosDoContato } from './reunioes';
 
 export interface Oportunidade {
   id: string;
@@ -391,6 +392,7 @@ export async function exportarContatos(ctx: Ctx): Promise<string> {
 export async function excluirContato(ctx: Ctx, contatoId: string): Promise<void> {
   if (ctx.papel !== 'admin') throw new NaoAutorizado('Só o administrador da empresa exclui contatos.');
   exigirNaoVisitante(ctx);
+  await apagarEventosDoContato(ctx.empresaId, contatoId);
   await tx(async (db) => {
     const c = await um('select id from contatos where empresa_id = $1 and id = $2 for update', [ctx.empresaId, contatoId], db);
     if (!c) throw new NaoEncontrado('Contato não encontrado.');
