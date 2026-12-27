@@ -135,3 +135,15 @@ Fotos do carrossel "Você instala. A IA atende.": `nano_banana_3`, 4:5, 2k, 0,75
 ```
 Comedy film scene, locked camera, realistic. The proud man in the yellow shirt smiles at the camera and gives a confident pat on the taped refrigerator. Immediately the refrigerator door falls off with a loud crash onto the floor, a few sparks pop from the loose wires, the small fan drops. The man freezes, still smiling with his thumb up, only his eyes slowly move to the fridge. Nobody speaks. Sound: pat, metal crash, electric crackle, silence. No music, no text on screen.
 ```
+
+## Carrosséis 27 e 28 (28/12/2026)
+
+Fotos: `nano_banana_3`, 4:5, 2k. Primeiro uma foto-base de cada história; as outras usam a base como referência ("same room, same camera position, same family, same box"), e é isso que mantém a sala e as pessoas iguais. Ninguém é real. Bases:
+
+```
+Comedy film still, realistic photograph, 35mm, natural light. A very hot afternoon in a modest, lived-in Brazilian living room: mint-green painted wall, patterned ceramic tile floor, old brown fabric sofa. In the exact center, on the floor, like the main character, stands one big plain brown cardboard box with only 'this side up' arrows and a snowflake. Behind it on the sofa a family melts from the heat, staring at the box. Upper third is calm empty wall. No text, no logos.
+```
+
+```
+Realistic photograph, locked frontal camera, eye level, 35mm. A simple Brazilian bedroom wall painted deep blue, with a brand-new white split air conditioner mounted high on the wall. Below it, a wooden chest of drawers with a small plant and a lamp. Beside it, an AC technician around 40 in a dark grey polo and a happy woman around 38 with curly hair feeling the cold air. No brand, no text.
+```

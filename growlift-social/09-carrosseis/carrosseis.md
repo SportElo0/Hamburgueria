@@ -79,7 +79,7 @@ A Growlift não é afiliada nem patrocinada pela Anthropic, dona do Claude, nem 
 Carrossel "Skill da Semana, episódio 1", no formato de post de texto da Growlift: "Pare de pedir faz um post pra mim pra IA"; por que pedido genérico dá resposta genérica e o que é uma skill; a skill "social", do Corey Haines, gratuita no GitHub (licença MIT, coleção marketingskills com cerca de 62 mil estrelas em 23/11/2026); as perguntas que ela faz; o que ela monta (temas, ganchos, calendário, roteiros de Reels, carrosséis); a lista do que ela evita escrever; como instalar no Claude (a conta precisa ter skills liberadas); e o convite "Comenta POSTS".
 ```
 
-## Dom 27/12 · Você instala. A IA atende.
+## Ter 29/12 · Você instala. A IA atende.
 
 Pasta `26-ia-atende/` (7 slides). Fonte: `_fonte/carrossel-26.mjs`. Um dia do técnico: a atendente com IA responde, marca a visita, atende às 21h52 e passa para ele o que não sabe. A primeira versão ("5 mensagens prontas") foi recusada pelos sócios: ensinava a pessoa a responder na mão, e o que a Growlift vende é ela não precisar responder.
 
@@ -99,4 +99,51 @@ Quer ver como ficaria na sua empresa? Marque uma conversa pelo link da bio.
 (As conversas são exemplos ilustrativos e as fotos foram feitas com IA.)
 
 #arcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado #eletrodomesticos
+```
+
+## Seg 28/12, 12h · Você instalou esse ar em 2024. Olha ele hoje.
+
+Pasta `28-olha-ele-hoje/` (8 slides). Fonte: `_fonte/carrosseis-27-28.mjs`. Serviço: reativação de base. A mesma parede em 2024, 2025 e 2026: o ar suja, a cliente não acha mais o número e chama outro.
+
+**Legenda**
+
+```
+Quantos aparelhos você já instalou e nunca mais viu? 👀
+
+O cliente gostou do serviço. Só que o tempo passou, ele perdeu o seu número e, quando precisou de limpeza, chamou outro.
+
+Isso vale pra ar, geladeira, máquina de lavar: quem já confiou em você uma vez pode precisar de novo.
+
+A Growlift monta o sistema que chama esse cliente de volta na hora certa, pelo WhatsApp, e só fala com quem aceitou receber. É a reativação de base.
+
+Quer ver como ficaria na sua empresa? Marque uma conversa pelo link da bio.
+
+(História e telas são exemplos ilustrativos, e as fotos foram feitas com IA.)
+
+#arcondicionado #limpezadearcondicionado #assistenciatecnica #refrigeracao #eletrodomesticos
+```
+
+## Seg 28/12, 18h · Diário de um ar na caixa
+
+Pasta `27-ar-na-caixa/` (8 slides). Mesma fonte. Serviço: site que atrai cliente. Quem conta a história é o ar, preso na caixa na sala enquanto a família procura um instalador.
+
+**Legenda**
+
+```
+Dia 1: cheguei, todo mundo comemorou.
+Dia 2: virei mesa de centro. 📦
+
+Neste calor, tem muito ar comprado parado na sala, esperando alguém que instale. E quem compra vai procurar no celular.
+
+Se a sua empresa não aparece, ou aparece sem foto, sem avaliação e sem telefone, a pessoa chama outra.
+
+A Growlift faz o site da sua empresa, pensado pra quem procura instalação e conserto na sua região encontrar você e pedir orçamento.
+
+Marque uma conversa pelo link da bio.
+
+E manda pra quem está com um ar na caixa até hoje 😂
+
+(História e telas são exemplos ilustrativos, e as fotos foram feitas com IA.)
+
+#arcondicionado #instalacaodearcondicionado #refrigeracao #assistenciatecnica #calor
 ```
