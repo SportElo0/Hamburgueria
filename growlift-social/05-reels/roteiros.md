@@ -735,3 +735,27 @@ Se você instala ou conserta ar: quem responde o seu cliente às 21h47? Link na 
 ```
 Reel de humor: um casal no sofá briga pelo controle do ar-condicionado, ele coloca no 17 e ela no 23, até a briga virar guerra de travesseiro e o ar parar de funcionar. Os dois riem e pedem conserto pelo celular, e a empresa responde na hora, às 21h47.
 ```
+
+## 37. O que o cliente fala e o que eu encontro
+- **Formato:** humor sem fala. O cliente manda uma mensagem e, em seguida, a realidade: "Tá só fazendo um barulhinho" (a lavadora anda sozinha), "Esse ar nunca precisou de limpeza!" (a poeira cai toda no técnico), "Meu primo já deu uma olhada" (a porta da geladeira cai), "É rapidinho, né?" (o técnico no meio das peças, de noite). No fim, um cliente novo chama às 21h52 e o sistema responde. A frase de cima fica só nos primeiros 5 segundos.
+- **Como foi feito:** quatro cenas de 4 s geradas com IA (Higgsfield, `magi_2`); celular, conversa e final em código (`_fonte/reels/novos/reel37.mjs` e `_fonte/reels/reel37/partes.mjs`), montagem em `_fonte/reels/reel37/monta.py`. Ninguém no vídeo é real.
+
+**Legenda**
+```
+"É só um barulhinho" 🫠
+
+Qual dessas você mais ouve? Conta nos comentários.
+
+Marca aquele amigo que conserta tudo e já ouviu "meu primo já deu uma olhada" 😂
+
+E quem responde o cliente novo enquanto você está no conserto? Link na bio pra entender.
+
+(Cenas feitas com IA. Pessoas e conversas são exemplos ilustrativos.)
+
+#assistenciatecnica #arcondicionado #eletrodomesticos #refrigeracao #humor
+```
+
+**Texto alternativo**
+```
+Reel de humor sobre consertos: o cliente diz que é só um barulhinho e a lavadora anda sozinha soltando espuma; diz que o ar nunca precisou de limpeza e a poeira cobre o técnico; diz que o primo já olhou e a porta da geladeira cai. No fim, um cliente novo chama às 21h52 e recebe resposta na hora.
+```

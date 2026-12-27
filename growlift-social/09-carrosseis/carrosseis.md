@@ -2,7 +2,7 @@
 
 Os carrosséis de novembro sobre restaurante, clínica e marmita foram apagados em 24/12/2026, a pedido dos sócios: a Growlift agora fala com quem instala ar-condicionado e conserta eletrodoméstico. Os três fixados estão em `04-posts-fixados/`.
 
-Gerar de novo: `node growlift-social/_fonte/carrosseis-v3.mjs 24`, `node growlift-social/_fonte/carrossel-25.mjs` (com fotos) ou `node growlift-social/_fonte/carrosseis-v2.mjs 21 23`.
+Gerar de novo: `node growlift-social/_fonte/carrosseis-v3.mjs 24`, `node growlift-social/_fonte/carrossel-25.mjs` e `carrossel-26.mjs` (com fotos) ou `node growlift-social/_fonte/carrosseis-v2.mjs 21 23`.
 
 ## Sugestão: junto com o Reel 23 · A ligação que você não conseguiu atender
 
@@ -77,4 +77,26 @@ A Growlift não é afiliada nem patrocinada pela Anthropic, dona do Claude, nem 
 
 ```
 Carrossel "Skill da Semana, episódio 1", no formato de post de texto da Growlift: "Pare de pedir faz um post pra mim pra IA"; por que pedido genérico dá resposta genérica e o que é uma skill; a skill "social", do Corey Haines, gratuita no GitHub (licença MIT, coleção marketingskills com cerca de 62 mil estrelas em 23/11/2026); as perguntas que ela faz; o que ela monta (temas, ganchos, calendário, roteiros de Reels, carrosséis); a lista do que ela evita escrever; como instalar no Claude (a conta precisa ter skills liberadas); e o convite "Comenta POSTS".
+```
+
+## Dom 27/12 · 5 mensagens prontas pra copiar
+
+Pasta `26-mensagens-prontas/` (7 slides). Fonte: `_fonte/carrossel-26.mjs`. Uma mensagem por slide, por cima da cena em que ela é usada; em amarelo, o que a pessoa troca. O pedido de avaliação vai para todo cliente e o aviso de limpeza só para quem aceitou, com opção SAIR.
+
+**Legenda**
+
+```
+5 mensagens pra deixar salvas no seu celular 📲
+
+Cliente novo, orçamento parado, aviso de chegada, pedido de avaliação e limpeza do ar. É só trocar o que está em amarelo pelo seu.
+
+Dois cuidados: peça avaliação pra todo cliente, não só pra quem elogiou, e sem dar desconto em troca. E aviso de limpeza só pra quem aceitou receber.
+
+Salva este post e manda pra um colega do ramo.
+
+Não sobra tempo de responder todo mundo? Marque uma conversa pelo link da bio.
+
+(As mensagens são exemplos ilustrativos e as fotos foram feitas com IA.)
+
+#arcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado #eletrodomesticos
 ```
