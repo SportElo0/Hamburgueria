@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/conteudos.mjs && next build",
+    "build": "node scripts/conteudos.mjs && next build && node scripts/despertador.mjs",
     "conteudos": "node scripts/conteudos.mjs",
     "start": "next start",
     "lint": "eslint",
