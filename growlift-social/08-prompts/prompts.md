@@ -130,7 +130,7 @@ Comedy film scene, locked camera, realistic acting, calm timing. The couple sits
 
 ## Carrossel 26 e Reel 37 (27/12/2026)
 
-Fotos do carrossel "5 mensagens prontas": `nano_banana_3`, 4:5, 2k, 0,75 crédito cada, mesmo estilo do carrossel 25 (`_fonte/assets/fotos/26-mensagens/`). Reel "O que o cliente fala": quatro imagens 9:16 (a do ar e a da lavadora em `seedream_5_5`) animadas no `magi_2`, 4 s, 1080p, com som, 10 créditos cada. Ninguém é real. Exemplo:
+Fotos do carrossel "Você instala. A IA atende.": `nano_banana_3`, 4:5, 2k, 0,75 crédito cada, mesmo estilo do carrossel 25 (`_fonte/assets/fotos/26-ia-atende/`). Reel "O que o cliente fala": quatro imagens 9:16 (a do ar e a da lavadora em `seedream_5_5`) animadas no `magi_2`, 4 s, 1080p, com som, 10 créditos cada. Ninguém é real. Exemplo:
 
 ```
 Comedy film scene, locked camera, realistic. The proud man in the yellow shirt smiles at the camera and gives a confident pat on the taped refrigerator. Immediately the refrigerator door falls off with a loud crash onto the floor, a few sparks pop from the loose wires, the small fan drops. The man freezes, still smiling with his thumb up, only his eyes slowly move to the fridge. Nobody speaks. Sound: pat, metal crash, electric crackle, silence. No music, no text on screen.

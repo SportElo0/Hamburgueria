@@ -79,24 +79,24 @@ A Growlift não é afiliada nem patrocinada pela Anthropic, dona do Claude, nem 
 Carrossel "Skill da Semana, episódio 1", no formato de post de texto da Growlift: "Pare de pedir faz um post pra mim pra IA"; por que pedido genérico dá resposta genérica e o que é uma skill; a skill "social", do Corey Haines, gratuita no GitHub (licença MIT, coleção marketingskills com cerca de 62 mil estrelas em 23/11/2026); as perguntas que ela faz; o que ela monta (temas, ganchos, calendário, roteiros de Reels, carrosséis); a lista do que ela evita escrever; como instalar no Claude (a conta precisa ter skills liberadas); e o convite "Comenta POSTS".
 ```
 
-## Dom 27/12 · 5 mensagens prontas pra copiar
+## Dom 27/12 · Você instala. A IA atende.
 
-Pasta `26-mensagens-prontas/` (7 slides). Fonte: `_fonte/carrossel-26.mjs`. Uma mensagem por slide, por cima da cena em que ela é usada; em amarelo, o que a pessoa troca. O pedido de avaliação vai para todo cliente e o aviso de limpeza só para quem aceitou, com opção SAIR.
+Pasta `26-ia-atende/` (7 slides). Fonte: `_fonte/carrossel-26.mjs`. Um dia do técnico: a atendente com IA responde, marca a visita, atende às 21h52 e passa para ele o que não sabe. A primeira versão ("5 mensagens prontas") foi recusada pelos sócios: ensinava a pessoa a responder na mão, e o que a Growlift vende é ela não precisar responder.
 
 **Legenda**
 
 ```
-5 mensagens pra deixar salvas no seu celular 📲
+Você na escada, com as duas mãos ocupadas. O celular tocando no bolso. 📲
 
-Cliente novo, orçamento parado, aviso de chegada, pedido de avaliação e limpeza do ar. É só trocar o que está em amarelo pelo seu.
+Nessa hora, quem responde o seu cliente?
 
-Dois cuidados: peça avaliação pra todo cliente, não só pra quem elogiou, e sem dar desconto em troca. E aviso de limpeza só pra quem aceitou receber.
+A Growlift monta uma atendente com IA no WhatsApp da sua empresa. Ela responde de dia e de noite, pergunta o que precisa, marca a visita e, quando não sabe, passa pra você.
 
-Salva este post e manda pra um colega do ramo.
+Feita pra quem instala ar-condicionado e conserta eletrodoméstico.
 
-Não sobra tempo de responder todo mundo? Marque uma conversa pelo link da bio.
+Quer ver como ficaria na sua empresa? Marque uma conversa pelo link da bio.
 
-(As mensagens são exemplos ilustrativos e as fotos foram feitas com IA.)
+(As conversas são exemplos ilustrativos e as fotos foram feitas com IA.)
 
 #arcondicionado #assistenciatecnica #refrigeracao #tecnicodearcondicionado #eletrodomesticos
 ```
