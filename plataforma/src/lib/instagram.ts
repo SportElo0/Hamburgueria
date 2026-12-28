@@ -201,6 +201,17 @@ export async function createImage(input: { imageUrl: string; child?: boolean; ca
   return r.id;
 }
 
+/**
+ * A story with one photo. The API takes no caption and no stickers (link, poll) on stories, and its docs don't list the
+ * AI flag for them, so a story made with AI says so in the art itself.
+ */
+export async function createStory(input: { imageUrl: string }) {
+  const { doc } = await auth();
+  const { userId } = await account();
+  const r = await call<{ id: string }>('POST', `/${userId}/media`, { media_type: 'STORIES', image_url: input.imageUrl }, doc.token);
+  return r.id;
+}
+
 export async function createCarousel(input: ContainerInput & { children: string[] }) {
   const { doc } = await auth();
   const { userId } = await account();

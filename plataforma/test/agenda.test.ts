@@ -124,6 +124,23 @@ describe('agenda do Instagram', () => {
     expect((await agendaView()).find((i) => i.id === '2026-11-02-carrossel-servicos')!.status).toBe('postado');
   });
 
+  it('story: aprova sem legenda, manda só a foto em JPEG e publica', async () => {
+    const file = path.join(process.env.CONTEUDOS_GERADOS_DIR!, 'agenda.json');
+    const agenda = JSON.parse(fs.readFileSync(file, 'utf8'));
+    agenda.itens.push({ id: '2026-11-02-story', titulo: 'Story', tipo: 'story', arquivos: ['04-posts-fixados/3-servicos/01.png'], capa: null, legenda: '', quando: '2026-11-02T13:00:00-03:00', ia: true });
+    fs.writeFileSync(file, JSON.stringify(agenda));
+    const calls = fakeInstagram();
+    await approve('2026-11-02-story', { legenda: '', quando: '2026-11-02T12:30:00-03:00', ia: true }, 'Lucas', T0);
+    await runAgenda(ORIGIN, at(31));
+    const create = calls.find((c) => c.method === 'POST' && c.path.endsWith('/17841400000000/media'))!;
+    expect(create.body.media_type).toBe('STORIES');
+    expect(create.body.image_url).toContain('jpg=1');
+    expect(create.body.caption).toBeUndefined();
+    expect(create.body.is_ai_generated).toBeUndefined();
+    await runAgenda(ORIGIN, at(32));
+    expect((await agendaView()).find((i) => i.id === '2026-11-02-story')!.status).toBe('postado');
+  });
+
   it('erro do Instagram aparece no post e dá para tentar de novo', async () => {
     fakeInstagram({ fail: 'Formato de vídeo não suportado' });
     await approve('2026-11-02-reel-11', { legenda: 'Oi', quando: '2026-11-02T12:10:00-03:00', ia: false }, 'Lucas', T0);

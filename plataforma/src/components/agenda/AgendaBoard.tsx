@@ -6,7 +6,7 @@ import { approveAction, checkNowAction, publishNowAction, unscheduleAction } fro
 export interface AgendaCard {
   id: string;
   titulo: string;
-  tipo: 'reel' | 'carrossel' | 'imagem';
+  tipo: 'reel' | 'carrossel' | 'imagem' | 'story';
   legenda: string;
   quando: string;
   ia: boolean;
@@ -43,7 +43,7 @@ const STATUS: Record<AgendaCard['status'], { label: string; cls: string }> = {
   erro: { label: 'Deu erro', cls: 'bg-bad/10 text-bad' },
   atrasado: { label: 'Atrasado', cls: 'bg-warn/10 text-warn' },
 };
-const TIPO = { reel: 'Reel', carrossel: 'Carrossel', imagem: 'Foto' };
+const TIPO = { reel: 'Reel', carrossel: 'Carrossel', imagem: 'Foto', story: 'Story' };
 
 export function AgendaBoard({ cards, connected }: { cards: AgendaCard[]; connected: boolean }) {
   const [pending, start] = useTransition();
@@ -132,7 +132,7 @@ function Post({ card }: { card: AgendaCard }) {
   return (
     <article className="card grid gap-5 p-4 sm:grid-cols-[180px_1fr] sm:p-5">
       {viewer && <SlideViewer title={card.titulo} images={card.images} onClose={() => setViewer(false)} />}
-      <div className="relative mx-auto w-[180px] overflow-hidden rounded-xl bg-paper" style={{ aspectRatio: card.tipo === 'reel' ? '9 / 16' : '4 / 5' }}>
+      <div className="relative mx-auto w-[180px] overflow-hidden rounded-xl bg-paper" style={{ aspectRatio: card.tipo === 'reel' || card.tipo === 'story' ? '9 / 16' : '4 / 5' }}>
         {play && card.video ? (
           <video src={card.video} poster={card.thumb} controls autoPlay playsInline className="h-full w-full object-cover" />
         ) : (
@@ -143,6 +143,9 @@ function Post({ card }: { card: AgendaCard }) {
               <button type="button" onClick={() => setPlay(true)} className="absolute inset-0 grid place-items-center bg-ink/20 text-white" aria-label={`Assistir ${card.titulo}`}>
                 <span className="grid h-14 w-14 place-items-center rounded-full bg-white/90 text-2xl text-ink">▶</span>
               </button>
+            )}
+            {card.tipo === 'story' && (
+              <button type="button" onClick={() => setViewer(true)} className="absolute inset-0" aria-label={`Ver o story ${card.titulo} em tela cheia`} />
             )}
             {card.images.length > 1 && (
               <button type="button" onClick={() => setViewer(true)} className="absolute inset-0 flex items-end justify-center bg-gradient-to-t from-ink/60 via-transparent p-3 text-white" aria-label={`Ver as ${card.images.length} imagens de ${card.titulo}`}>
@@ -182,6 +185,10 @@ function Post({ card }: { card: AgendaCard }) {
           </div>
         </div>
 
+        {card.tipo === 'story' ? (
+          <p className="rounded-lg bg-paper px-3 py-2 text-sm text-ink-soft">Story não tem legenda e fica 24 horas no ar. O aviso de imagem feita com IA já está na arte. Para pôr adesivo de link ou enquete, só postando pelo celular.</p>
+        ) : (
+          <>
         <div>
           <label htmlFor={`l-${card.id}`} className="label">
             Legenda
@@ -198,6 +205,8 @@ function Post({ card }: { card: AgendaCard }) {
             <b>Rótulo de IA</b> (marque quando a voz ou a imagem foi gerada por computador)
           </span>
         </label>
+          </>
+        )}
 
         {(card.palavra || card.fixar) && (
           <ul className="space-y-1 rounded-lg bg-paper px-3 py-2 text-sm text-ink-soft">

@@ -147,3 +147,11 @@ Comedy film still, realistic photograph, 35mm, natural light. A very hot afterno
 ```
 Realistic photograph, locked frontal camera, eye level, 35mm. A simple Brazilian bedroom wall painted deep blue, with a brand-new white split air conditioner mounted high on the wall. Below it, a wooden chest of drawers with a small plant and a lamp. Beside it, an AC technician around 40 in a dark grey polo and a happy woman around 38 with curly hair feeling the cold air. No brand, no text.
 ```
+
+## Stories de 28 a 31/12/2026
+
+`nano_banana_3`, 9:16, 2k, 0,75 crédito cada. Uma cena forte por serviço, sempre com o terço de cima vazio para a frase; todo texto entra depois, em código (menos o 2026 da agenda). Exemplo (mãos ocupadas):
+
+```
+Realistic vertigo-inducing first-person photograph, 24mm wide lens, looking straight down from the top of a tall ladder outside a sunny Brazilian apartment building facade. The technician's own two hands in worn grey work gloves hold a heavy white air-conditioner outdoor unit against its wall bracket. Far below on the sunlit concrete patio, next to an open red toolbox, a smartphone lies face up with its screen brightly lit. No faces, no text, no logos.
+```

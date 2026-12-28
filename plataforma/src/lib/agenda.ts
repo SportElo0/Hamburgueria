@@ -8,6 +8,7 @@ import {
   createCarousel,
   createImage,
   createReel,
+  createStory,
   instagramConfigured,
   permalinkOf,
   publishContainer,
@@ -23,7 +24,7 @@ import {
  *   instagram/agenda.json   Record<post id, AgendaState>: only approved (or failed/posted) posts have an entry
  */
 
-export type AgendaTipo = 'reel' | 'carrossel' | 'imagem';
+export type AgendaTipo = 'reel' | 'carrossel' | 'imagem' | 'story';
 export type AgendaStatus = 'rascunho' | 'agendado' | 'processando' | 'postado' | 'erro' | 'atrasado';
 
 export interface AgendaDraft {
@@ -123,7 +124,8 @@ function checkCaption(legenda: string) {
 export async function approve(id: string, input: { legenda: string; quando: string; ia: boolean }, by: string, now = new Date()) {
   const draft = (await agendaDrafts()).find((d) => d.id === id);
   if (!draft) throw new AgendaError('Post não encontrado.');
-  const legenda = checkCaption(input.legenda);
+  // A story has no caption on Instagram.
+  const legenda = draft.tipo === 'story' ? '' : checkCaption(input.legenda);
   const at = Date.parse(input.quando);
   if (!Number.isFinite(at)) throw new AgendaError('Data ou hora inválida.');
   if (at < now.getTime() - 60_000) throw new AgendaError('Esse horário já passou. Escolha outro, ou use "Publicar agora".');
@@ -160,6 +162,7 @@ async function createContainers(d: AgendaDraft, s: AgendaState, origin: string) 
   if (d.tipo === 'reel') {
     return { containerId: await createReel({ videoUrl: url(d.arquivos[0]), coverUrl: d.capa ? url(d.capa, true) : undefined, caption: s.legenda, ai: s.ia }) };
   }
+  if (d.tipo === 'story') return { containerId: await createStory({ imageUrl: url(d.arquivos[0], true) }) };
   if (d.tipo === 'imagem') return { containerId: await createImage({ imageUrl: url(d.arquivos[0], true), caption: s.legenda, ai: s.ia }) };
   const childIds: string[] = [];
   for (const f of d.arquivos.slice(0, 20)) childIds.push(await createImage({ imageUrl: url(f, true), child: true }));
