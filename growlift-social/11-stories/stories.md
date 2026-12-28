@@ -6,23 +6,23 @@ Fonte: `_fonte/stories-28-31.mjs`. As fotos foram feitas com IA e o aviso está 
 
 ## 28/12, 20h30 · Ache o controle do ar em 5 segundos
 
-Arquivo `01-ache-o-controle.png`. Serviço: site que atrai cliente.
+Arquivo `01-ache-o-controle.jpg`. Serviço: site que atrai cliente.
 
 ## 29/12, 09h00 · Um cliente está ligando. Você solta o ar?
 
-Arquivo `02-maos-ocupadas.png`. Serviço: retorno de ligação perdida.
+Arquivo `02-maos-ocupadas.jpg`. Serviço: retorno de ligação perdida.
 
 ## 30/12, 09h00 · Esse elogio só a geladeira leu
 
-Arquivo `03-so-a-geladeira-leu.png`. Serviço: avaliação no Google.
+Arquivo `03-so-a-geladeira-leu.jpg`. Serviço: avaliação no Google.
 
 ## 30/12, 19h00 · Não joga fora essa agenda de 2026
 
-Arquivo `04-nao-joga-fora.png`. Serviço: reativação de base.
+Arquivo `04-nao-joga-fora.jpg`. Serviço: reativação de base.
 
 ## 31/12, 18h00 · 23h58. O ar de alguém parou.
 
-Arquivo `05-na-virada.png`. Serviço: atendimento com IA.
+Arquivo `05-na-virada.jpg`. Serviço: atendimento com IA.
 
 ## Resposta para quem achar o controle (story de 28/12)
 

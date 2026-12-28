@@ -77,7 +77,7 @@ await Promise.all(S.map(async (s, i) => {
   await pg.goto(pathToFileURL(f).href, { waitUntil: 'networkidle' });
   await pg.evaluate(() => document.fonts.ready);
   if (await pg.evaluate(() => !document.querySelector('.foto').naturalWidth)) throw new Error(`Falta a foto ${i + 1}`);
-  await pg.screenshot({ path: path.join(saida, `${s.arquivo}.png`) });
+  await pg.screenshot({ path: path.join(saida, `${s.arquivo}.jpg`), type: 'jpeg', quality: 93 });
 }));
 await br.close();
 console.log('stories prontos');

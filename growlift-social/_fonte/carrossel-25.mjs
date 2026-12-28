@@ -62,7 +62,7 @@ for (const [i, s] of SLIDES.entries()) {
   await pg.goto(pathToFileURL(arq).href, { waitUntil: 'networkidle' });
   await pg.evaluate(() => document.fonts.ready);
   if (await pg.evaluate(() => !document.querySelector('.foto').naturalWidth)) throw new Error(`Falta a foto ${i + 1}`);
-  await pg.screenshot({ path: path.join(saida, `${n}.png`) });
+  await pg.screenshot({ path: path.join(saida, `${n}.jpg`), type: 'jpeg', quality: 93 });
 }
 await br.close();
 console.log(`${SLIDES.length} telas geradas`);

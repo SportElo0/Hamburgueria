@@ -95,7 +95,7 @@ await Promise.all([['27', C27], ['28', C28]].filter(([n]) => !process.argv[2] ||
     await pg.goto(pathToFileURL(path.join(html, `${n}.html`)).href, { waitUntil: 'networkidle' });
     await pg.evaluate(() => document.fonts.ready);
     if (await pg.evaluate(() => !document.querySelector('.foto').naturalWidth)) throw new Error(`Falta a foto ${c.pasta}/${i + 1}`);
-    await pg.screenshot({ path: path.join(saida, `${n}.png`) });
+    await pg.screenshot({ path: path.join(saida, `${n}.jpg`), type: 'jpeg', quality: 93 });
   }
   console.log(`${c.pasta}: ${c.slides.length} telas`);
 }));
