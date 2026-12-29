@@ -63,49 +63,6 @@
       "ia": true
     },
     {
-      "id": "2026-12-28-carrossel-ar-na-caixa",
-      "titulo": "Carrossel · Diário de um ar na caixa",
-      "tipo": "carrossel",
-      "arquivos": [
-        "09-carrosseis/27-ar-na-caixa/01.jpg",
-        "09-carrosseis/27-ar-na-caixa/02.jpg",
-        "09-carrosseis/27-ar-na-caixa/03.jpg",
-        "09-carrosseis/27-ar-na-caixa/04.jpg",
-        "09-carrosseis/27-ar-na-caixa/05.jpg",
-        "09-carrosseis/27-ar-na-caixa/06.jpg",
-        "09-carrosseis/27-ar-na-caixa/07.jpg",
-        "09-carrosseis/27-ar-na-caixa/08.jpg"
-      ],
-      "capa": "09-carrosseis/27-ar-na-caixa/01.jpg",
-      "legenda": "Dia 1: cheguei, todo mundo comemorou.\nDia 2: virei mesa de centro. 📦\n\nNeste calor, tem muito ar comprado parado na sala, esperando alguém que instale. E quem compra vai procurar no celular.\n\nSe a sua empresa não aparece, ou aparece sem foto, sem avaliação e sem telefone, a pessoa chama outra.\n\nA Growlift faz o site da sua empresa, pensado pra quem procura instalação e conserto na sua região encontrar você e pedir orçamento.\n\nMarque uma conversa pelo link da bio.\n\nE manda pra quem está com um ar na caixa até hoje 😂\n\n(História e telas são exemplos ilustrativos, e as fotos foram feitas com IA.)\n\n#arcondicionado #instalacaodearcondicionado #refrigeracao #assistenciatecnica #calor",
-      "quando": "2026-12-28T18:00:00-03:00",
-      "ia": true
-    },
-    {
-      "id": "2026-12-28-story-ache-o-controle",
-      "titulo": "Story · Ache o controle do ar em 5 segundos",
-      "tipo": "story",
-      "arquivos": [
-        "11-stories/01-ache-o-controle.jpg"
-      ],
-      "capa": null,
-      "legenda": "",
-      "quando": "2026-12-28T20:30:00-03:00",
-      "ia": true
-    },
-    {
-      "id": "2026-12-29-story-maos-ocupadas",
-      "titulo": "Story · Um cliente está ligando. Você solta o ar?",
-      "tipo": "story",
-      "arquivos": [
-        "11-stories/02-maos-ocupadas.jpg"
-      ],
-      "capa": null,
-      "legenda": "",
-      "quando": "2026-12-29T09:00:00-03:00",
-      "ia": true
-    },
-    {
       "id": "2026-12-29-carrossel-ia-atende",
       "titulo": "Carrossel · Você instala. A IA atende.",
       "tipo": "carrossel",
@@ -124,6 +81,49 @@
       "ia": true
     },
     {
+      "id": "2026-12-28-story-ache-o-controle",
+      "titulo": "Story · Ache o controle do ar em 5 segundos",
+      "tipo": "story",
+      "arquivos": [
+        "11-stories/01-ache-o-controle.jpg"
+      ],
+      "capa": null,
+      "legenda": "",
+      "quando": "2026-12-29T20:30:00-03:00",
+      "ia": true
+    },
+    {
+      "id": "2026-12-29-story-maos-ocupadas",
+      "titulo": "Story · Um cliente está ligando. Você solta o ar?",
+      "tipo": "story",
+      "arquivos": [
+        "11-stories/02-maos-ocupadas.jpg"
+      ],
+      "capa": null,
+      "legenda": "",
+      "quando": "2026-12-30T09:00:00-03:00",
+      "ia": true
+    },
+    {
+      "id": "2026-12-28-carrossel-ar-na-caixa",
+      "titulo": "Carrossel · Diário de um ar na caixa",
+      "tipo": "carrossel",
+      "arquivos": [
+        "09-carrosseis/27-ar-na-caixa/01.jpg",
+        "09-carrosseis/27-ar-na-caixa/02.jpg",
+        "09-carrosseis/27-ar-na-caixa/03.jpg",
+        "09-carrosseis/27-ar-na-caixa/04.jpg",
+        "09-carrosseis/27-ar-na-caixa/05.jpg",
+        "09-carrosseis/27-ar-na-caixa/06.jpg",
+        "09-carrosseis/27-ar-na-caixa/07.jpg",
+        "09-carrosseis/27-ar-na-caixa/08.jpg"
+      ],
+      "capa": "09-carrosseis/27-ar-na-caixa/01.jpg",
+      "legenda": "Dia 1: cheguei, todo mundo comemorou.\nDia 2: virei mesa de centro. 📦\n\nNeste calor, tem muito ar comprado parado na sala, esperando alguém que instale. E quem compra vai procurar no celular.\n\nSe a sua empresa não aparece, ou aparece sem foto, sem avaliação e sem telefone, a pessoa chama outra.\n\nA Growlift faz o site da sua empresa, pensado pra quem procura instalação e conserto na sua região encontrar você e pedir orçamento.\n\nMarque uma conversa pelo link da bio.\n\nE manda pra quem está com um ar na caixa até hoje 😂\n\n(História e telas são exemplos ilustrativos, e as fotos foram feitas com IA.)\n\n#arcondicionado #instalacaodearcondicionado #refrigeracao #assistenciatecnica #calor",
+      "quando": "2026-12-30T12:00:00-03:00",
+      "ia": true
+    },
+    {
       "id": "2026-12-30-story-so-a-geladeira-leu",
       "titulo": "Story · Esse elogio só a geladeira leu",
       "tipo": "story",
@@ -132,7 +132,7 @@
       ],
       "capa": null,
       "legenda": "",
-      "quando": "2026-12-30T09:00:00-03:00",
+      "quando": "2026-12-30T19:00:00-03:00",
       "ia": true
     },
     {
@@ -144,7 +144,7 @@
       ],
       "capa": null,
       "legenda": "",
-      "quando": "2026-12-30T19:00:00-03:00",
+      "quando": "2026-12-31T09:00:00-03:00",
       "ia": true
     },
     {

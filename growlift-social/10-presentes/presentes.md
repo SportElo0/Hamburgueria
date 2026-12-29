@@ -136,3 +136,9 @@ Dica antes de mexer em qualquer coisa: abra seusite.com.br/robots.txt e veja se 
 
 Ela não garante posição (ninguém controla a resposta da IA): mostra o que melhorar. Qualquer dúvida, é só responder aqui. Para não receber mais mensagens nossas, responda SAIR.
 ```
+
+## Etiqueta do aparelho
+
+- **Arquivos:** `etiqueta-do-aparelho.jpg` (para mandar no direct) e `etiqueta-do-aparelho.pdf` (para imprimir, A4 com 8 etiquetas).
+- **Usado em:** story "Ache o controle do ar", 29/12/2026. A mensagem está em `11-stories/stories.md`.
+- **Para quem:** todo mundo que responder certo, sem sorteio e sem exigir seguir. A resposta é mandada à mão pela equipe.

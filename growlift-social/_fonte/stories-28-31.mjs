@@ -33,7 +33,7 @@ const S = [
   {
     arquivo: '01-ache-o-controle', som: 'linear-gradient(0deg,rgba(18,14,8,.93) 12%,rgba(18,14,8,.72) 21%,transparent 29%)',
     html: `<div class="t" style="top:470px;font-family:Pincel;font-weight:400;letter-spacing:0;font-size:138px;line-height:.92;color:#2c1d05">Ache o controle do ar em 5 segundos.</div>
-<div class="p" style="top:748px;color:#2c1d05;font-size:48px;font-weight:750">Achou? Responde aqui onde ele tá.</div>
+<div class="p" style="top:744px;color:#2c1d05;font-size:48px;line-height:1.16;font-weight:750">Achou? Manda aqui embaixo onde ele tá e ganha um presente.</div>
 <div class="p" style="top:1536px;font-size:48px">Fácil de achar tem que ser a sua empresa. A Growlift faz o site pra isso.</div>`,
   },
   {

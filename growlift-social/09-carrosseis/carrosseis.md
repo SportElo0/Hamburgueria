@@ -123,7 +123,7 @@ Quer ver como ficaria na sua empresa? Marque uma conversa pelo link da bio.
 #arcondicionado #limpezadearcondicionado #assistenciatecnica #refrigeracao #eletrodomesticos
 ```
 
-## Seg 28/12, 18h · Diário de um ar na caixa
+## Qua 30/12, 12h · Diário de um ar na caixa
 
 Pasta `27-ar-na-caixa/` (8 slides). Mesma fonte. Serviço: site que atrai cliente. Quem conta a história é o ar, preso na caixa na sala enquanto a família procura um instalador.
 
